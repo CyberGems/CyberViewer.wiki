@@ -13,4 +13,4 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberViewer/releases) · [Donate](https://github.com/CyberGems/CyberViewer#-donate) · [GitHub](https://github.com/CyberGems/CyberViewer)
+[Changelog](https://github.com/CyberGems/CyberViewer/releases) · [Donate](https://github.com/CyberGems/CyberViewer#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberViewer)
