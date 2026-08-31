@@ -10,7 +10,7 @@ General questions about CyberViewer features, configuration, and troubleshooting
 CyberViewer is a fast, lightweight image viewer for Windows with a cyberpunk aesthetic. It provides quick image viewing, folder browsing, light editing, and slideshow features.
 
 ### Is CyberViewer free?
-Yes. CyberViewer is free and open source under the MIT license.
+Yes. CyberViewer is free and open source under the MIT license. You can help keep it free [here](https://github.com/CyberGems/CyberViewer#-donate).
 
 ### What image formats are supported?
 JPEG, PNG, GIF (animated), WebP, BMP, and TIFF.
