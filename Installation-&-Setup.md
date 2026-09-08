@@ -38,6 +38,15 @@ This guide covers installing CyberViewer, building from source, and keeping it u
 2. Run directly — no installation needed
 3. Settings stored in application folder
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberViewer installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
 ---
 
 ## Building from Source
