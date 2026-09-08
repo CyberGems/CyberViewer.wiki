@@ -88,6 +88,9 @@ Press Delete to move the file to the Recycle Bin.
 
 ## Troubleshooting
 
+### Windows shows a SmartScreen warning on install
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+
 ### Images open slowly
 - Large images may take a moment to stream
 - Check if the thumbnail cache is full
