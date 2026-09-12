@@ -1,185 +1,188 @@
-# Installation & Setup
+# Installation and Setup
 
-This guide covers installing CyberViewer, building from source, and keeping it up to date.
+This guide covers installing CyberViewer on Windows, running it from source, managing integrations, and keeping it up to date.
 
 ---
 
 ## System Requirements
 
-| Requirement | Minimum |
+| Requirement | Supported setup |
 |---|---|
-| **OS** | Windows 10 (64-bit) or later |
-| **Architecture** | x64 |
-| **Runtime** | None (Electron bundles all dependencies) |
-| **Disk space** | ~150 MB |
-| **RAM** | 2 GB |
+| **Operating system** | Windows 10 or Windows 11. |
+| **Architecture** | 64-bit x64. |
+| **Installed runtime** | None. The installer and portable build include Electron. |
 
 ---
 
 ## Installation Methods
 
-### Installer (Recommended)
-1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberViewer/releases/latest)
-2. Run the `.exe` installer
-3. Follow the setup wizard
-4. Choose to set as default image viewer
-5. Launch CyberViewer
+### Windows Installer
 
-### What the Installer Does
-- Installs the application
-- Creates Start Menu shortcuts
-- Creates Desktop shortcut (optional)
-- Registers file associations (JPG, PNG, GIF, WebBP, BMP, TIFF)
-- Offers to set as default image viewer
-- Bilingual installer (English/Spanish)
+The installer is the recommended option for regular use:
 
-### Portable
-1. Download the portable `.exe` from releases
-2. Run directly — no installation needed
-3. Settings stored in application folder
+1. Download the latest `CyberViewer-Setup-<version>.exe` from [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
+2. Run the installer.
+3. Choose the installation directory and follow the setup wizard.
+4. On the default viewer page, leave the checkbox enabled if you want CyberViewer registered for supported image types.
+5. Finish the installation and launch CyberViewer.
 
-### Windows SmartScreen
+The default viewer option is enabled by default and writes per-user Windows associations. It can be changed later under **Windows Settings > Apps > Default apps**.
 
-Windows may show a SmartScreen warning the first time you run the CyberViewer installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+The installer also creates Start Menu and Desktop shortcuts, supports English and Spanish, and includes both the application and its Electron runtime.
 
-To continue:
+### Portable Build
+
+1. Download `CyberViewer-Portable-<version>.exe` from [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
+2. Store it in the folder where you want to keep the portable executable.
+3. Run it directly. No installation wizard is required.
+
+The portable build does not apply the installer's file associations automatically. Use Windows Default apps if you want to associate image types manually.
+
+---
+
+## Windows SmartScreen
+
+Windows may display a SmartScreen warning for a new installer or portable build while reputation is being established. This is expected for an unsigned release.
+
+To continue with a file you trust:
 
 1. Click **More info**.
 2. Click **Run anyway**.
+
+Only run a downloaded file after verifying that it came from the official [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases) page.
 
 ---
 
 ## Building from Source
 
 ### Prerequisites
-| Tool | Version |
-|---|---|
-| **Node.js** | LTS (v22 recommended) |
-| **npm** | Latest |
 
-### Setup
+| Tool | Requirement |
+|---|---|
+| **Windows** | Windows 10 or Windows 11, x64. |
+| **Node.js** | Current LTS release. |
+| **npm** | Included with Node.js. |
+
+### Development Setup
 
 ```powershell
-# Clone the repository
 git clone https://github.com/CyberGems/CyberViewer.git
 cd CyberViewer
-
-# Install dependencies
 npm install
-
-# Run in development mode
 npm start
 ```
 
-### Build for Production
+### Validation
 
 ```powershell
-# Build NSIS installer + portable
+npm test
+npm run lint
+npm run i18n:sync
+```
+
+`npm run i18n:sync` regenerates the runtime localization loader after changing `i18n/ui.json`.
+
+### Production Builds
+
+```powershell
+# Build the NSIS installer and portable executable
 npm run build
 
-# Build portable only
+# Build only the portable executable
 npm run build:portable
 ```
 
-### Build Outputs
-| Output | Location |
+Build artifacts are written to `dist/`:
+
+| Artifact | Description |
 |---|---|
-| **NSIS Installer** | `dist/CyberViewer-Setup-X.X.X.exe` |
-| **Portable** | `dist/CyberViewer-Portable-X.X.X.exe` |
-| **Updater manifest** | `dist/latest.yml` |
+| `CyberViewer-Setup-<version>.exe` | NSIS installer. |
+| `CyberViewer-Portable-<version>.exe` | Portable Windows executable. |
 
 ---
 
-## Auto-Start
+## Auto-Start with Windows
 
-CyberViewer can launch automatically when you sign in:
-
-### Enable/Disable
-- **Settings** → System → **Auto-start with Windows**
-- Or: Windows Settings → Apps → Startup → Toggle CyberViewer
+Open **Settings > System > Auto-start** to launch CyberViewer with Windows in a minimized state. The setting uses the current Windows user and can also be managed from **Windows Settings > Apps > Startup**.
 
 ---
 
-## Auto-Update
+## Auto-Updates
 
-### How It Works
-1. CyberViewer checks GitHub Releases on startup
-2. When an update is available, a notification appears
-3. Download with progress indicator
-4. Installer launches when complete
+Installed NSIS builds use the GitHub Releases update channel:
 
-### Update Settings
-| Setting | Description |
-|---|---|
-| **Check updates on startup** | Enable/disable update checking |
+1. CyberViewer checks for a new version at startup when **Check for updates on startup** is enabled in **About**.
+2. You can also choose **Help > Check for updates** or use **About > Check for Updates**.
+3. If an update is available, choose **Download update**.
+4. When the download is ready, choose **Install and restart**.
 
-### Manual Update
-1. Go to Settings → System → **Check for Updates**
-2. Or: Download the latest installer from releases
+The download and installation are always user-requested. Portable builds cannot self-update inside the app, so download a new portable executable from Releases instead.
 
 ---
 
 ## System Tray
 
-### Tray Features
-- Minimize to tray
-- Quick access menu
-- Close image on tray hide option
+Enable **Settings > System > Close to tray** to keep CyberViewer running in the notification area when the main window is closed.
 
-### Tray Menu
-Right-click the tray icon for:
-| Action | Description |
+The tray menu provides:
+
+| Action | Result |
 |---|---|
-| **Show/Hide** | Toggle viewer window |
-| **Open** | Open image file |
-| **Settings** | Open settings |
-| **About** | Show about dialog |
-| **Exit** | Close CyberViewer |
+| **Show / Hide** | Toggle the main viewer window. |
+| **Recent images** | Open one of up to 10 recent images or clear the list. |
+| **Settings** | Open CyberViewer settings. |
+| **Help and About** | Open documentation, FAQ, changelog, website, donations, or update controls. |
+| **Exit** | Quit CyberViewer completely. |
+
+The **Close image on tray hide** option unloads the current image while keeping its path in Recent images. The tray icon can be managed through Windows notification area settings if it is hidden in the overflow area.
 
 ---
 
-## Context Menu Integration
+## Explorer Context Menu
 
-### Explorer Context Menu
-Right-click images in Explorer:
-- **Open with CyberViewer** — Opens the image directly
-- Toggle in Settings → System → Context menu
+Open **Settings > System > Context menu** to add a CyberViewer action to the Windows Explorer right-click menu for supported image files. The integration is stored for the current Windows user and can be disabled from the same setting.
 
 ---
 
 ## File Associations
 
-### Set as Default Viewer
-During installation or via Windows Settings:
-1. Windows Settings → Default Apps
-2. Search for CyberViewer
-3. Set as default for image formats
+The installer can register CyberViewer as a viewer for these extensions:
 
-### Supported Formats
-| Format | Extension |
+| Format | Extensions |
 |---|---|
-| JPEG | .jpg, .jpeg |
-| PNG | .png |
-| GIF | .gif |
-| WebP | .webp |
-| BMP | .bmp |
-| TIFF | .tiff, .tif |
+| JPEG | `.jpg`, `.jpeg` |
+| PNG | `.png` |
+| GIF | `.gif` |
+| WebP | `.webp` |
+| BMP | `.bmp` |
+| TIFF | `.tif`, `.tiff` |
+| Icon | `.ico` |
+| AVIF | `.avif` |
+
+The registration is per user. Windows may require an explicit choice in **Settings > Apps > Default apps** before it changes the default viewer.
+
+---
+
+## Multiple Instances
+
+CyberViewer uses one application instance by default. Open file requests are forwarded to the existing window.
+
+Enable **Settings > System > Multiple Instances** to allow more than one window. The setting takes effect after the next launch. A window launched directly with an image file is independent when multiple instances are enabled.
 
 ---
 
 ## Uninstallation
 
 ### Standard Uninstall
-1. Windows Settings → Apps → Installed Apps
-2. Find CyberViewer → Click **Uninstall**
 
-### What Gets Removed
-- Program files
-- Start Menu shortcuts
-- File associations
-- Auto-start entry
+1. Open **Windows Settings > Apps > Installed apps**.
+2. Find **CyberViewer**.
+3. Choose **Uninstall**.
 
-### What Is Kept
-- Settings (in `%APPDATA%\CyberViewer`)
+The uninstaller removes the installed program, its shortcuts, the associations created by the installer, and the auto-start entry.
 
-> ⚠️ To remove all data, manually delete `%APPDATA%\CyberViewer` after uninstalling.
+### User Data
+
+Application settings and thumbnail data are stored separately from the program files, normally under `%APPDATA%\CyberViewer`. Uninstalling does not remove this user data.
+
+To remove it completely, close CyberViewer and delete that folder manually after uninstalling. This also removes saved preferences, favorites, recent history, and the thumbnail cache.
