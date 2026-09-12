@@ -1,50 +1,61 @@
-# Welcome to the CyberViewer Wiki!
+# Welcome to the CyberViewer Wiki
 
-**CyberViewer** is a fast, lightweight Windows image viewer with a modern neon aesthetic. It provides lightning-fast image viewing via a custom streaming protocol, folder browsing with thumbnails, and light editing tools including rotate, crop, resize, and color adjustments.
+**CyberViewer** is a fast, lightweight image viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, and includes practical editing tools for everyday work.
 
-Here you can learn about the functions and detailed usage of CyberViewer.
+CyberViewer is free and open source under the GPLv3 license. The interface is available in English and Spanish.
 
 ---
 
-## Key Features at a Glance
+## Features at a Glance
 
-| Feature | Description |
+| Area | What CyberViewer provides |
 |---|---|
-| **Fast Viewing** | Custom streaming protocol for instant open |
-| **Folder Browsing** | Thumbnail sidebar with lazy loading |
-| **Editing** | Rotate, crop, resize, color adjustments |
-| **Slideshow** | Timed presentation with loop mode |
-| **File Operations** | Save, copy, trash, export PDF, print |
-| **System Integration** | Tray, hotkey, context menu, file associations |
-| **Customization** | Accent colors, backgrounds, interface tweaks |
+| **Viewing** | Fast image loading, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
+| **Editing** | Rotate, crop, resize, flip, brightness, contrast, saturation, blur, grayscale, and invert |
+| **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
+| **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, and recent history |
+| **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations, and wallpaper styles |
+| **Customization** | Accent colors, transparency backgrounds, interface visibility, fullscreen behavior, and settings backup |
+
+Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF.
 
 ---
 
 ## Getting Started
 
-1. Download from [Releases](https://github.com/CyberGems/CyberViewer/releases/latest)
-2. Run the installer
-3. Open an image or folder
-4. Navigate with arrow keys or sidebar thumbnails
+1. Download the latest installer or portable build from [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
+2. Install CyberViewer, or run the portable build directly.
+3. Open an image or folder using the File menu, drag and drop, or `Ctrl+V` to paste an image.
+4. Navigate with the arrow keys, `A` / `D`, the sidebar thumbnails, or the slideshow.
+5. Open Settings to configure the interface, slideshow, system integration, and backup options.
 
 ---
 
-## Document Index
+## Documentation Index
 
 ### Core Features
-- [Viewing](Viewing) — Open, zoom, pan, fullscreen, GIF
-- [Editing](Editing) — Rotate, crop, resize, color adjustments
-- [Slideshow](Slideshow) — Timed presentation, loop mode
-- [File Operations](File-Operations) — Save, copy, trash, export, print
+
+- [Viewing](Viewing) : Open images and folders, navigate, zoom, pan, use fullscreen, and work with animated GIFs.
+- [Editing](Editing) : Rotate, crop, resize, adjust, and flip images.
+- [Slideshow](Slideshow) : Start presentations, configure timing, use loop mode, and control fullscreen behavior.
+- [File Operations](File-Operations) : Save, copy, delete, export, print, manage favorites, and set the desktop wallpaper.
 
 ### Configuration
-- [Settings](Settings) — All configurable options
-- [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
+
+- [Settings](Settings) : Configure appearance, interface behavior, slideshow options, system integration, and backup data.
+- [Keyboard Shortcuts](Keyboard-Shortcuts) : Complete keyboard and navigation reference.
+- [Installation & Setup](Installation-and-Setup) : Install, build, configure auto-start, and integrate with Windows.
 
 ### Reference
-- [FAQ](FAQ) — Frequently asked questions
-- [Changelog](https://github.com/CyberGems/CyberViewer/releases) — Release history
+
+- [FAQ](FAQ) : Frequently asked questions and troubleshooting.
+- [Changelog](https://github.com/CyberGems/CyberViewer/releases) : Release history and version notes.
+
+---
+
+## Need Help?
+
+Start with the [FAQ](FAQ), or check the [latest release notes](https://github.com/CyberGems/CyberViewer/releases/latest) for changes and known limitations. For source code, issues, and contributions, visit the [CyberViewer repository](https://github.com/CyberGems/CyberViewer).
 
 
 ---
