@@ -89,7 +89,7 @@ Press Delete to move the file to the Recycle Bin.
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### Images open slowly
 - Large images may take a moment to stream
