@@ -1,109 +1,121 @@
 # Settings
 
-CyberViewer provides extensive configuration options organized into tabs.
+CyberViewer groups its preferences into six settings tabs. Changes are applied and saved automatically while the configuration window is open. Press `Escape` or choose **Close** when you are finished.
+
+Open settings from the gear button in the title bar, or press `Ctrl+,`.
 
 ---
 
-## Settings Tabs
+## General
 
-### General
 | Setting | Description |
 |---|---|
-| **Language** | English / Spanish |
-| **Target monitor** | Auto or specific display |
-| **Animated GIFs** | Autoplay animated GIFs |
-| **Double-click behavior** | Fit-to-window or original size |
-| **Navigation zoom** | Reset or keep zoom on image change |
+| **Language** | Switch the interface between English and Spanish. |
+| **Opening monitor** | Use the last monitor or force a specific connected display when opening the app. |
 
 ---
 
-### Appearance
-| Setting | Description |
-|---|---|
-| **Accent color** | Cyan, Pink, Green, Orange |
-| **Background style** | Checker-dark, Checker-light, Solid |
+## Appearance
 
----
+### Accent Color
 
-### Interface
-| Setting | Description |
-|---|---|
-| **Sidebar** | Show thumbnail sidebar on start |
-| **Status bar** | Show status bar |
-| **Tooltips** | Show hover tooltips |
-| **Hints** | Show contextual hints |
-| **Auto-hide delay** | Delay before auto-hiding UI |
-| **Double-click behavior** | Toggle zoom mode |
-
----
-
-### Slideshow
-| Setting | Description |
-|---|---|
-| **Interval** | Time between images (2s, 3s, 5s, 10s) |
-| **Loop** | Repeat from beginning |
-| **Enter fullscreen** | Auto-enter fullscreen on start |
-
----
-
-### System
-| Setting | Description |
-|---|---|
-| **Close to tray** | Close button minimizes to tray |
-| **Close image on tray hide** | Close image when hiding to tray |
-| **Auto-start with Windows** | Launch at sign-in |
-| **Context menu** | Explorer context menu integration |
-| **Multiple instances** | Allow multiple windows |
-| **Toggle hotkey** | Global hotkey (default: Alt+Shift+V) |
-| **Check updates on startup** | Auto-check for updates |
-| **Factory reset** | Reset all settings to defaults |
-
----
-
-## Accent Colors
+Choose the accent used throughout the interface:
 
 | Color | Hex |
 |---|---|
-| **Cyan** | #00d4ff |
-| **Pink** | #ff2d78 |
-| **Green** | #a8ff3e |
-| **Orange** | #ffae00 |
+| **Cyan** | `#00d4ff` |
+| **Pink** | `#ff2d78` |
+| **Green** | `#a8ff3e` |
+| **Orange** | `#ffae00` |
+| **Violet** | `#b967ff` |
+| **Blue** | `#4d8dff` |
+| **Red** | `#ff5c6c` |
+| **Mint** | `#45e0c0` |
 
----
+### Transparency Background
 
-## Background Styles
+Choose how transparent pixels are shown:
 
 | Style | Description |
 |---|---|
-| **Checker-dark** | Dark transparency grid |
-| **Checker-light** | Light transparency grid |
-| **Solid** | Solid color background |
+| **Checker-dark** | Dark checkerboard behind transparent pixels. |
+| **Checker-light** | Light checkerboard behind transparent pixels. |
+| **Solid** | Use a solid background without a checkerboard. |
+
+### Image Outline
+
+Enable a subtle outline around the image shown in the viewer.
 
 ---
 
-## Settings Backup
+## Interface
 
-### Export Settings
-Backup your settings:
-1. Go to Settings → System
-2. Click **Export**
-3. Choose save location
-4. Settings exported as JSON
-
-### Import Settings
-Restore from backup:
-1. Go to Settings → System
-2. Click **Import**
-3. Select the JSON file
-4. Settings are restored
+| Setting | Description |
+|---|---|
+| **Sidebar** | Show the thumbnail panel when the app starts. |
+| **Status bar** | Show image dimensions, file size, zoom, and thumbnail scan status. |
+| **Animated GIFs** | Play animated GIFs in the viewer and thumbnail panel. |
+| **Show filename in fullscreen** | Display the current filename over the image in fullscreen. |
+| **Auto-hide fullscreen filename** | Hide the fullscreen filename after inactivity. |
+| **Auto-hide navigation buttons** | Hide the side navigation buttons after inactivity over the viewer. |
+| **Auto-hide delay** | Set the inactivity delay from 0.5 to 10 seconds. |
+| **Shortcut button** | Show or hide the quick keyboard shortcut guide in the title bar. |
+| **Disable tooltips** | Hide interface tooltips. |
+| **Double-click action** | Choose fullscreen, toggle zoom, fit to window, original size, or no action. |
+| **Navigation zoom** | Reset to the selected Fit or 1:1 view, or keep the current zoom when changing images. |
 
 ---
 
-## Factory Reset
+## Slideshow
 
-Reset all settings to defaults:
-1. Go to Settings → System
-2. Click **Factory Reset**
-3. Confirm the reset
+| Setting | Description |
+|---|---|
+| **Interval** | Time between images: 2, 3, 5, or 10 seconds. |
+| **Loop folder** | Return to the first image after reaching the end. Enabled by default. |
+| **Fullscreen on start** | Enter immersive fullscreen when a slideshow begins. Enabled by default. |
 
-> ⚠️ This clears all settings. Export first if needed.
+See [Slideshow](Slideshow) for playback controls and keyboard shortcuts.
+
+---
+
+## System
+
+| Setting | Description |
+|---|---|
+| **Close to tray** | Keep CyberViewer running in the notification area when the window is closed. |
+| **Close image on tray hide** | Unload the current image when hiding to the tray. It remains available through Recent images. |
+| **Recent images in tray** | Show the recent image list in the tray menu. The list can also be cleared here. |
+| **Auto-start** | Launch CyberViewer with Windows, minimized. |
+| **Context menu** | Add CyberViewer to the Windows Explorer context menu for supported images. |
+| **Multiple Instances** | Allow more than one CyberViewer window. Applies after the next launch. |
+| **Toggle hotkey** | Set the global shortcut used to show or hide CyberViewer. The default is `Alt+Shift+V`. |
+
+The context menu integration is managed per user. Multiple-instance windows opened directly with a file are independent from the resident tray launch.
+
+---
+
+## Backup & Data
+
+### Export and Import
+
+The **Export** action saves a JSON backup containing supported application settings and favorites. The **Import** action reads a compatible JSON backup and restores those values.
+
+Backup files are validated before they are applied. Favorites are sanitized and duplicate paths are removed.
+
+### Data and Diagnostics
+
+| Action | Result |
+|---|---|
+| **Open data folder** | Open the local folder where CyberViewer stores settings and thumbnail cache. |
+| **Clear thumbnail cache** | Remove generated thumbnails. They are recreated as needed. |
+| **Clear recent history** | Clear recent files and folders without changing favorites or real files. |
+
+### Restore Factory Settings
+
+**Restore** resets application preferences to their default values. Favorites and recent files are kept. Confirm the action in the dialog before continuing.
+
+---
+
+## Updates
+
+The update preference is located in the **About** panel rather than Settings. **Check for updates on startup** controls whether CyberViewer checks for a new version when it launches. You can also start a check manually from **Help > Check for updates**.
