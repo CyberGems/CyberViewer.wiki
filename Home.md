@@ -1,4 +1,8 @@
-# Welcome to the CyberViewer Wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberViewer/main/assets/icon.png" width="120" alt="CyberViewer logo" />
+</p>
+
+<h1 align="center">Welcome to the CyberViewer Wiki!</h1>
 
 **CyberViewer** is a fast, lightweight Windows image viewer with a modern neon aesthetic. It provides lightning-fast image viewing via a custom streaming protocol, folder browsing with thumbnails, and light editing tools including rotate, crop, resize, and color adjustments.
 
