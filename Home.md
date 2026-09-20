@@ -6,6 +6,8 @@
 
 **CyberViewer** is a fast, lightweight image viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, and includes practical editing tools for everyday work.
 
+> New here? Start with [How do you use CyberViewer?](How-Do-You-Use) for simple everyday examples.
+
 CyberViewer is free and open source under the GPLv3 license. The interface is available in English and Spanish.
 
 ---
@@ -36,6 +38,9 @@ Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and 
 ---
 
 ## Documentation Index
+
+### Start Here
+- [How Do You Use CyberViewer?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 
