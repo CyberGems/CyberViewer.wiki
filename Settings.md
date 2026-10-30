@@ -12,6 +12,7 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 |---|---|
 | **Language** | Switch the interface between English and Spanish. |
 | **Opening monitor** | Use the last monitor or force a specific connected display when opening the app. |
+| **Restore previous session** | Recover the previous tabs, views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
 
 ---
 
@@ -92,6 +93,8 @@ See [Slideshow](Slideshow) for playback controls and keyboard shortcuts.
 
 The context menu integration is managed per user. Multiple-instance windows opened directly with a file are independent from the resident tray launch.
 
+The first time you close the window while **Close to tray** is disabled, CyberViewer asks what to do: **Minimize to tray** keeps the app in the background so images open faster, and **Quit** closes it completely. Marking **Remember my choice** saves the answer so future closes follow it without asking; otherwise the question appears again on the next close.
+
 ---
 
 ## Backup & Data
@@ -101,6 +104,20 @@ The context menu integration is managed per user. Multiple-instance windows open
 The **Export** action saves a JSON backup containing supported application settings and favorites. The **Import** action reads a compatible JSON backup and restores those values.
 
 Backup files are validated before they are applied. Favorites are sanitized and duplicate paths are removed.
+
+### Scheduled Backups
+
+The **Automatic Backup** section saves settings and favorites on a schedule, enabled by default:
+
+| Setting | Description |
+|---|---|
+| **Scheduled backups** | Turn scheduled backups on or off. |
+| **Frequency** | Create a backup on every startup, hourly, daily, weekly, or monthly. Daily is the default. |
+| **Backups to keep** | Keep up to 50 backups; the oldest files beyond the limit are deleted. Five are kept by default. |
+| **Location** | Use the default app data folder or pick a custom folder. |
+| **Backup Now** | Create a backup immediately. |
+
+The **Available backups** list shows each file with its timestamp, and offers **Restore** and **Delete**. Restoring replaces current preferences and favorites with the chosen backup; a safety backup of the current state is saved automatically before restoring.
 
 ### Data and Diagnostics
 

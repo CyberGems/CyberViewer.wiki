@@ -1,6 +1,6 @@
 # Viewing
 
-CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes.
+CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes. Images open in tabs with optional session restore, and the same window plays local videos and isolated YouTube videos or playlists.
 
 ---
 
@@ -73,6 +73,30 @@ Images are sorted naturally, so names such as `image2` and `image10` appear in t
 - The active image receives priority over bulk thumbnail generation.
 - GIF and AVIF thumbnails use a browser decoder when native thumbnail support is unavailable.
 - Clear generated thumbnails from Settings > Backup & Data. They are recreated as needed.
+
+---
+
+## Image Tabs
+
+Multiple images open side by side in tabs:
+
+- Open more images through the file picker, drag and drop, or the thumbnail context menu.
+- Reorder tabs, search them by name or path, and reopen closed tabs with `Ctrl+Shift+T`.
+- Each tab keeps its own zoom, pan, and pending rotation.
+- Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
+- A tab with unsaved changes stays open when navigating to another image.
+
+Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
+
+---
+
+## Session Restore
+
+Enable **Settings > General > Restore previous session** to recover the previous session when CyberViewer starts:
+
+- Tab order, the active image, views, pending rotations, and pasted images come back.
+- Missing files stay in their tabs and can be located again.
+- Session data stays local and separate from settings backups; disabling the option removes the saved session.
 
 ---
 
@@ -150,6 +174,43 @@ The Navigation Zoom setting controls whether changing images resets to the selec
 |---|---|
 | **Animated GIFs** | Enable or disable animation in the viewer and sidebar. |
 | **Background style** | Choose the transparency background shown behind transparent image pixels. |
+
+---
+
+## Video Playback
+
+Open local videos in lightweight media tabs alongside images:
+
+| Format | Extensions |
+|---|---|
+| **MP4 / M4V** | `.mp4`, `.m4v` |
+| **WebM** | `.webm` |
+| **MOV** | `.mov` |
+| **Matroska** | `.mkv` |
+
+Support depends on the video and audio codecs inside each file and the computer's decoder capabilities.
+
+- Open videos through the file picker, drag and drop, folder navigation, or tabs.
+- Play and pause with `Space`, seek 5 seconds with `Left` / `Right`, and mute with `M`. `Up` / `Down` and `A` / `D` still navigate files.
+- Compact controls sit over the video and hide during playback after inactivity. The `...` menu provides loop, properties, open, and audio information.
+- Videos play automatically on open by default; turn **Autoplay on open** off in the `...` menu for manual playback. The preference is saved.
+- Use the fullscreen button or `Ctrl+F` for native fullscreen with the complete frame fitted to the screen. `Escape` returns to the window.
+- One active player keeps inactive tabs lightweight. Playback position survives tab changes and, when session restore is enabled, restarts.
+- Video thumbnails are static frames. Image editing, image copying, wallpaper, and print or export actions are disabled for videos, and slideshows show images only.
+- Unsupported codecs show an error. HEVC and multichannel audio are not universally supported; there is no bundled transcoder or external player dependency.
+
+---
+
+## YouTube Playback
+
+Choose **Open YouTube link** in the main menu or press `Ctrl+L` to paste a video, Shorts, live stream, or public playlist link. Links containing a video and a playlist retain that context; timestamps and playlist indexes are supported.
+
+- The official YouTube player provides playback, volume, captions, quality, and its playlist selector.
+- CyberViewer adds previous and next, playlist repeat, retry, opening the current video in YouTube, and native fullscreen (`Ctrl+F`, `Escape` to exit).
+- **Autoplay on open** in the link dialog shares the saved local-video preference.
+- One online player is active at a time; changing tabs or suspending the application releases it. Optional session restore retains the current item and playback position.
+- Internet access and permission to embed are required. Private, age-restricted, removed, region-blocked, and embedding-disabled items may be unavailable. Errors offer retry or opening in YouTube.
+- Remote content runs in a separate sandbox without access to CyberViewer's file or settings APIs. YouTube controls its stream, recommendations, advertising, and data processing under its own policies.
 
 ---
 

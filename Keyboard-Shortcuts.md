@@ -20,8 +20,9 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 
 | Shortcut | Action |
 |---|---|
-| `Ctrl+O` | Open an image. |
+| `Ctrl+O` | Open images or videos. |
 | `Ctrl+Shift+F` | Open a folder. |
+| `Ctrl+L` | Open the YouTube link dialog. |
 | `Ctrl+Shift+O` | Show the current image in its containing folder. |
 | `Ctrl+S` | Open **Save As** for the current image. |
 | `Ctrl+P` | Open the Print / Export PDF panel. |
@@ -32,13 +33,24 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 
 ---
 
+## Tabs
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+Tab` | Switch to the next tab. |
+| `Ctrl+Shift+Tab` | Switch to the previous tab. |
+| `Ctrl+W` | Close the current tab. |
+| `Ctrl+Shift+T` | Reopen the most recently closed tab. |
+
+---
+
 ## Navigation
 
 | Shortcut | Action |
 |---|---|
 | `Right Arrow` / `Down Arrow` / `D` | Show the next image. |
 | `Left Arrow` / `Up Arrow` / `A` | Show the previous image. |
-| `Space` | Show the next image during normal viewing. In a slideshow, pause or resume playback. |
+| `Space` | Show the next image during normal viewing, play or pause a video, and pause or resume a slideshow. |
 | `F` | Fit the image to the window. |
 | `0` | Fit the image to the window. |
 | `1` | Show the image at its calibrated 1:1 view. |
@@ -86,6 +98,21 @@ When a rotation preview is pending, `Enter` saves it and `Escape` discards it. W
 | `Ctrl+V` | Load an image from the clipboard. |
 | `Ctrl+D` | Add or remove the current image from Favorites. |
 | `Delete` | Move the current disk-backed image to the Windows Recycle Bin after confirmation. |
+
+---
+
+## Video Playback
+
+These shortcuts apply while a local video is the active tab:
+
+| Shortcut | Action |
+|---|---|
+| `Space` | Play or pause the video. |
+| `Left Arrow` / `Right Arrow` | Skip 5 seconds backward or forward. |
+| `M` | Mute or unmute. |
+| `Up Arrow` / `Down Arrow` / `A` / `D` | Navigate to the previous or next file. |
+| `Ctrl+F` | Enter native fullscreen with the complete frame fitted to the screen. |
+| `Escape` | Return to the window, or close the playback menu first. |
 
 ---
 

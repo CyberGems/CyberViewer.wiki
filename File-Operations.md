@@ -101,13 +101,13 @@ From the **File** menu or the image context menu, choose **Set as wallpaper** an
 | **Center** | Keep the image at its native size and center it. |
 | **Span** | Use the image across the desktop wallpaper area. |
 
-This feature is available for disk-backed images on Windows.
+This feature is available for disk-backed images on Windows. Pasted or dropped images can also be set as the wallpaper directly, without saving them to disk first.
 
 ---
 
 ## File Associations
 
-The Windows installer registers CyberViewer as a viewer for these image extensions:
+The Windows installer registers CyberViewer as a viewer for these image and video extensions:
 
 | Format | Extensions |
 |---|---|
@@ -119,6 +119,7 @@ The Windows installer registers CyberViewer as a viewer for these image extensio
 | TIFF | `.tiff`, `.tif` |
 | Icon | `.ico` |
 | AVIF | `.avif` |
+| Video | `.mp4`, `.m4v`, `.webm`, `.mov`, `.mkv` |
 
 Windows may still require you to choose CyberViewer in **Settings > Apps > Default apps** when changing the default viewer.
 

@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberViewer Wiki</h1>
 
-**CyberViewer** is a fast, lightweight image viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, and includes practical editing tools for everyday work.
+**CyberViewer** is a fast, lightweight image and video viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, plays local videos and YouTube videos or playlists in dedicated tabs, and includes practical editing tools for everyday work.
 
 > New here? Start with [How do you use CyberViewer?](How-Do-You-Use) for simple everyday examples.
 
@@ -16,14 +16,15 @@ CyberViewer is free and open source under the GPLv3 license. The interface is av
 
 | Area | What CyberViewer provides |
 |---|---|
-| **Viewing** | Fast image loading, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
+| **Viewing** | Fast image loading, tabbed browsing with optional session restore, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
+| **Video & YouTube** | Local video playback in media tabs (MP4, M4V, WebM, MOV, and MKV) and isolated YouTube video or playlist playback |
 | **Editing** | Rotate, crop, resize, flip, brightness, contrast, saturation, blur, grayscale, and invert |
 | **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
-| **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, and recent history |
-| **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations, and wallpaper styles |
+| **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, recent history, and wallpaper styles |
+| **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations, and scheduled automatic backups |
 | **Customization** | Accent colors, transparency backgrounds, interface visibility, fullscreen behavior, and settings backup |
 
-Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF.
+Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF. Videos open through MP4, M4V, WebM, MOV, and MKV files, with support depending on the codecs inside each file.
 
 ---
 
@@ -44,7 +45,7 @@ Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and 
 
 ### Core Features
 
-- [Viewing](Viewing) : Open images and folders, navigate, zoom, pan, use fullscreen, and work with animated GIFs.
+- [Viewing](Viewing) : Open images and folders, navigate, zoom, pan, use fullscreen, work with tabs and session restore, and play videos or YouTube content.
 - [Editing](Editing) : Rotate, crop, resize, adjust, and flip images.
 - [Slideshow](Slideshow) : Start presentations, configure timing, use loop mode, and control fullscreen behavior.
 - [File Operations](File-Operations) : Save, copy, delete, export, print, manage favorites, and set the desktop wallpaper.
