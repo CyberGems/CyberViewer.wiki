@@ -39,9 +39,12 @@ Choose how transparent pixels are shown:
 
 | Style | Description |
 |---|---|
+| **Auto** (default) | Follows the current theme: dark checkerboard for the CyberViewer and Gray themes, light checkerboard for the Light theme. |
 | **Checker-dark** | Dark checkerboard behind transparent pixels. |
 | **Checker-light** | Light checkerboard behind transparent pixels. |
 | **Solid** | Use a solid background without a checkerboard. |
+
+Installations updated from earlier versions keep their saved choice; the theme-following Auto style is only the starting point for new and migrated setups.
 
 ### Image Outline
 
@@ -92,6 +95,12 @@ See [Slideshow](Slideshow) for playback controls and keyboard shortcuts.
 | **Toggle hotkey** | Set the global shortcut used to show or hide CyberViewer. The default is `Alt+Shift+V`. |
 
 The context menu integration is managed per user. Multiple-instance windows opened directly with a file are independent from the resident tray launch.
+
+The **Toggle hotkey** row includes two icon buttons: the eraser clears the shortcut (no global hotkey), and the rotate arrow restores the default `Alt+Shift+V`. Both save immediately.
+
+### File Associations
+
+The **File associations** panel shows the current viewer for every supported image and video format, read live from the Windows registry. Formats where CyberViewer is the default viewer are highlighted; the panel is read-only — Windows manages the actual choice — and the buttons below it open the Windows default-apps settings or refresh the status. The installer offers optional default-viewer checkboxes for images and videos.
 
 The first time you close the window while **Close to tray** is disabled, CyberViewer asks what to do: **Minimize to tray** keeps the app in the background so images open faster, and **Quit** closes it completely. Marking **Remember my choice** saves the answer so future closes follow it without asking; otherwise the question appears again on the next close.
 

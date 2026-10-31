@@ -110,6 +110,7 @@ These shortcuts apply while a local video is the active tab:
 | `Space` | Play or pause the video. |
 | `Left Arrow` / `Right Arrow` | Skip 5 seconds backward or forward. |
 | `M` | Mute or unmute. |
+| `>` / `<` | Increase or decrease the playback speed in 0.05 steps (0.25×–3×). |
 | `Up Arrow` / `Down Arrow` / `A` / `D` | Navigate to the previous or next file. |
 | `Ctrl+F` | Enter native fullscreen with the complete frame fitted to the screen. |
 | `Escape` | Return to the window, or close the playback menu first. |

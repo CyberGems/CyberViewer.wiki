@@ -86,7 +86,23 @@ Multiple images open side by side in tabs:
 - Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
 - A tab with unsaved changes stays open when navigating to another image.
 
+The tab strip itself is full-featured: double-click the empty strip to open more files, right-click it for a context menu with reopen-closed-tab and close-all, use the edge arrows while the tabs overflow, and open the list button for a searchable switcher with a close-all footer.
+
 Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
+
+---
+
+## Playing Videos
+
+Videos play in the same window with compact overlay controls that hide during playback:
+
+- Click the video to pause or resume, and double-click it for fullscreen.
+- Use the previous and next buttons to jump between videos in the folder.
+- The speed panel in the **…** menu offers 0.25×–3× with a display, a slider, and presets; cycle it with `>` / `<`.
+- Hovering the seek bar shows a timestamp and a frame preview.
+- Loop, volume, mute, speed, and autoplay preferences persist between sessions.
+
+Video keyboard shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 ---
 

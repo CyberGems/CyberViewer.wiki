@@ -17,12 +17,12 @@ CyberViewer is free and open source under the GPLv3 license. The interface is av
 | Area | What CyberViewer provides |
 |---|---|
 | **Viewing** | Fast image loading, tabbed browsing with optional session restore, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
-| **Video & YouTube** | Local video playback in media tabs (MP4, M4V, WebM, MOV, and MKV) and isolated YouTube video or playlist playback |
+| **Video & YouTube** | Local video playback in media tabs (MP4, M4V, WebM, MOV, and MKV) with YouTube-style controls: prev/next video, click-to-pause, double-click fullscreen, a persistent speed panel, and a seek preview |
 | **Editing** | Rotate, crop, resize, flip, brightness, contrast, saturation, blur, grayscale, and invert |
 | **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
 | **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, recent history, and wallpaper styles |
-| **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations, and scheduled automatic backups |
-| **Customization** | Accent colors, transparency backgrounds, interface visibility, fullscreen behavior, and settings backup |
+| **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations with a per-format status panel, and scheduled automatic backups |
+| **Customization** | Appearance themes (dark, gray, and light), accent colors, theme-following transparency backgrounds, interface visibility, fullscreen behavior, and settings backup |
 
 Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF. Videos open through MP4, M4V, WebM, MOV, and MKV files, with support depending on the codecs inside each file.
 
