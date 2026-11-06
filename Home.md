@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberViewer Wiki</h1>
 
-**CyberViewer** is a fast, lightweight image and video viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, plays local videos and YouTube videos or playlists in dedicated tabs, and includes practical editing tools for everyday work.
+**CyberViewer** is a fast, lightweight image, video, and audio viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, plays local media and isolated YouTube videos or playlists in dedicated tabs, and includes practical editing tools for everyday work.
 
 > New here? Start with [How do you use CyberViewer?](How-Do-You-Use) for simple everyday examples.
 
@@ -17,14 +17,14 @@ CyberViewer is free and open source under the GPLv3 license. The interface is av
 | Area | What CyberViewer provides |
 |---|---|
 | **Viewing** | Fast image loading, tabbed browsing with optional session restore, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
-| **Video & YouTube** | Local video playback in media tabs (MP4, M4V, WebM, MOV, and MKV) with YouTube-style controls: prev/next video, click-to-pause, double-click fullscreen, a persistent speed panel, and a seek preview |
+| **Media playback** | Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, Opus, AAC) with shared controls and reactive visualizations, plus isolated YouTube video and playlist playback |
 | **Editing** | Rotate, crop, resize, flip, brightness, contrast, saturation, blur, grayscale, and invert |
 | **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
 | **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, recent history, and wallpaper styles |
 | **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations with a per-format status panel, and scheduled automatic backups |
 | **Customization** | Appearance themes (dark, gray, and light), accent colors, theme-following transparency backgrounds, interface visibility, fullscreen behavior, and settings backup |
 
-Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF. Videos open through MP4, M4V, WebM, MOV, and MKV files, with support depending on the codecs inside each file.
+Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF. Videos open through MP4, M4V, WebM, MOV, and MKV files; audio supports MP3, WAV, FLAC, Ogg, Opus, and AAC. Compatibility depends on the codecs inside each file.
 
 ---
 
@@ -32,7 +32,7 @@ Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and 
 
 1. Download the latest installer or portable build from [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
 2. Install CyberViewer, or run the portable build directly.
-3. Open an image or folder using the File menu, drag and drop, or `Ctrl+V` to paste an image.
+3. Open a supported media file or folder using the File menu, drag and drop, or `Ctrl+V` to paste an image.
 4. Navigate with the arrow keys, `A` / `D`, the sidebar thumbnails, or the slideshow.
 5. Open Settings to configure the interface, slideshow, system integration, and backup options.
 
@@ -45,10 +45,10 @@ Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and 
 
 ### Core Features
 
-- [Viewing](Viewing) : Open images and folders, navigate, zoom, pan, use fullscreen, work with tabs and session restore, and play videos or YouTube content.
+- [Viewing](Viewing) : Open images and folders, navigate, zoom, pan, use fullscreen, work with media tabs and session restore, and play local media or YouTube content.
 - [Editing](Editing) : Rotate, crop, resize, adjust, and flip images.
 - [Slideshow](Slideshow) : Start presentations, configure timing, use loop mode, and control fullscreen behavior.
-- [File Operations](File-Operations) : Save, copy, delete, export, print, manage favorites, and set the desktop wallpaper.
+- [File Operations](File-Operations) : Inspect media properties, save, copy, delete, export, print, manage favorites, and set the desktop wallpaper.
 
 ### Configuration
 

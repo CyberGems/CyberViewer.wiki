@@ -1,6 +1,6 @@
 # Viewing
 
-CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes. Images open in tabs with optional session restore, and the same window plays local videos and isolated YouTube videos or playlists.
+CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes. Images, local videos, and audio open in media tabs with optional session restore; YouTube videos and playlists use an isolated player.
 
 ---
 
@@ -85,6 +85,9 @@ Multiple images open side by side in tabs:
 - Each tab keeps its own zoom, pan, and pending rotation.
 - Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
 - A tab with unsaved changes stays open when navigating to another image.
+- Optional media type icons distinguish images, video, audio, and YouTube in the tab strip and switcher. Toggle them in **Settings > Interface**.
+- **Settings > General > Remember playback state between tabs** is enabled by default: a playing media tab resumes when you return, while a paused tab stays paused.
+- Center drops open files in new tabs by default; you can change this to replace the current tab. Dropping directly on the tab strip always opens files at the release position.
 
 The tab strip itself is full-featured: double-click the empty strip to open more files, right-click it for a context menu with reopen-closed-tab and close-all, use the edge arrows while the tabs overflow, and open the list button for a searchable switcher with a close-all footer.
 
@@ -103,6 +106,22 @@ Videos play in the same window with compact overlay controls that hide during pl
 - Loop, volume, mute, speed, and autoplay preferences persist between sessions.
 
 Video keyboard shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
+
+---
+
+## Playing Audio
+
+CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, and AAC files without conversion. Unusual codec profiles inside these containers may not be supported.
+
+- Audio shares the video player controls, keyboard shortcuts, volume, loop, and speed settings.
+- Previous and next stay within audio files and replace the current tab by default; use the player menu to open neighboring tracks in new tabs.
+- Choose a reactive visualization style in the player menu. The selected style is remembered, and visuals stop drawing while hidden.
+
+---
+
+## Media Properties
+
+Open **Properties** for images, local videos, audio, or YouTube items to inspect the source and relevant metadata. Local video previews use a frame from the file, and YouTube previews show the thumbnail when available. Playlist properties include the current position and total count when known. Copy actions are available for the source path or link and a concise summary.
 
 ---
 

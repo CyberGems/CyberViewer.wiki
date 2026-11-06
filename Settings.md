@@ -13,6 +13,8 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 | **Language** | Switch the interface between English and Spanish. |
 | **Opening monitor** | Use the last monitor or force a specific connected display when opening the app. |
 | **Restore previous session** | Recover the previous tabs, views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
+| **Remember playback state between tabs** | Enabled by default. A playing video, audio track, or YouTube item resumes when you return to its tab; a paused item stays paused. |
+| **When dropping files in the viewer** | Choose whether a drop in the viewer center opens new tabs (default) or replaces the current tab. Drops on the tab strip always open at the release position. |
 
 ---
 
@@ -58,6 +60,7 @@ Enable a subtle outline around the image shown in the viewer.
 |---|---|
 | **Sidebar** | Show the thumbnail panel when the app starts. |
 | **Status bar** | Show image dimensions, file size, zoom, and thumbnail scan status. |
+| **Media type icons in tabs** | Identify images, videos, audio, and YouTube in the tab strip and tab switcher. Enabled by default. |
 | **Animated GIFs** | Play animated GIFs in the viewer and thumbnail panel. |
 | **Show filename in fullscreen** | Display the current filename over the image in fullscreen. |
 | **Auto-hide fullscreen filename** | Hide the fullscreen filename after inactivity. |
@@ -100,7 +103,7 @@ The **Toggle hotkey** row includes two icon buttons: the eraser clears the short
 
 ### File Associations
 
-The **File associations** panel shows the current viewer for every supported image and video format, read live from the Windows registry. Formats where CyberViewer is the default viewer are highlighted; the panel is read-only — Windows manages the actual choice — and the buttons below it open the Windows default-apps settings or refresh the status. The installer offers optional default-viewer checkboxes for images and videos.
+The **File associations** panel shows the current viewer for every supported image, video, and audio format, read live from the Windows registry. Formats where CyberViewer is the default viewer are highlighted; the panel is read-only — Windows manages the actual choice — and the buttons below it open the Windows default-apps settings or refresh the status. The installer offers independent default-viewer checkboxes for images, videos, and audio.
 
 The first time you close the window while **Close to tray** is disabled, CyberViewer asks what to do: **Minimize to tray** keeps the app in the background so images open faster, and **Quit** closes it completely. Marking **Remember my choice** saves the answer so future closes follow it without asking; otherwise the question appears again on the next close.
 

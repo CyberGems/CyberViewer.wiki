@@ -23,10 +23,10 @@ The installer is the recommended option for regular use:
 1. Download the latest `CyberViewer-Setup-<version>.exe` from [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
 2. Run the installer.
 3. Choose the installation directory and follow the setup wizard.
-4. On the default viewer page, leave the checkbox enabled if you want CyberViewer registered for supported image types.
+4. On the default viewer page, select the independent image, video, or audio associations you want CyberViewer to register.
 5. Finish the installation and launch CyberViewer.
 
-The default viewer option is enabled by default and writes per-user Windows associations. It can be changed later under **Windows Settings > Apps > Default apps**.
+The installer writes per-user associations for the selected media types. You can change the default viewer later under **Windows Settings > Apps > Default apps**.
 
 The installer also creates Start Menu and Desktop shortcuts, supports English and Spanish, and includes both the application and its Electron runtime.
 
@@ -36,7 +36,7 @@ The installer also creates Start Menu and Desktop shortcuts, supports English an
 2. Store it in the folder where you want to keep the portable executable.
 3. Run it directly. No installation wizard is required.
 
-The portable build does not apply the installer's file associations automatically. Use Windows Default apps if you want to associate image types manually.
+The portable build does not apply the installer's file associations automatically. Use Windows Default apps if you want to associate image, video, or audio types manually.
 
 ---
 
@@ -158,6 +158,8 @@ The installer can register CyberViewer as a viewer for these extensions:
 | TIFF | `.tif`, `.tiff` |
 | Icon | `.ico` |
 | AVIF | `.avif` |
+| Video | `.mp4`, `.m4v`, `.webm`, `.mov`, `.mkv` |
+| Audio | `.mp3`, `.wav`, `.flac`, `.ogg`, `.oga`, `.opus`, `.aac`, `.m4a` |
 
 The registration is per user. Windows may require an explicit choice in **Settings > Apps > Default apps** before it changes the default viewer.
 

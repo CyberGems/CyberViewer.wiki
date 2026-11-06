@@ -1,6 +1,6 @@
 # File Operations
 
-CyberViewer handles the main file tasks around viewing images: opening files and folders, saving copies, using the clipboard, moving files to the Recycle Bin, printing, exporting PDFs, and opening a file's location.
+CyberViewer handles common tasks around viewing images and media: opening files and folders, inspecting properties, saving copies, using the clipboard, moving files to the Recycle Bin, printing, exporting PDFs, and opening a file's location.
 
 ---
 
@@ -15,7 +15,7 @@ Use the **File** menu or the following shortcuts:
 | **Open containing folder** | `Ctrl+Shift+O` | Open the current image's location in Windows Explorer. |
 | **Paste image** | `Ctrl+V` | Load an image from the clipboard. |
 
-You can also drag an image or folder into the viewer. Recently opened images and folders are available under **File > Recent** and **File > Recent folders**. Each list keeps up to 10 entries, and missing paths are removed when they are selected.
+You can also drag supported files or folders into the viewer. Center drops open files in new tabs by default or can replace the current tab. Dropping on the tab strip opens files at the position where you release them. Recently opened images and folders are available under **File > Recent** and **File > Recent folders**. Each list keeps up to 10 entries, and missing paths are removed when they are selected.
 
 See [Viewing](Viewing) for the complete list of supported formats and loading methods.
 
@@ -53,7 +53,7 @@ Use the top-level **Paste image** command or `Ctrl+V` to load an image from the 
 
 ### Copy Path
 
-For a disk-backed image, right-click the image and choose **Copy image path**. The same full path is available from the image's **Properties** panel.
+For a disk-backed image, right-click it and choose **Copy image path**. The **Properties** panel is also available for images, local videos, audio tracks, and YouTube videos or playlists. It shows relevant file or media details, a local video frame or YouTube thumbnail when available, and copy actions for the source path or link and a concise summary.
 
 ---
 
@@ -107,7 +107,7 @@ This feature is available for disk-backed images on Windows. Pasted or dropped i
 
 ## File Associations
 
-The Windows installer registers CyberViewer as a viewer for these image and video extensions:
+The Windows installer can register CyberViewer as a viewer for these image, video, and audio extensions:
 
 | Format | Extensions |
 |---|---|
@@ -120,6 +120,7 @@ The Windows installer registers CyberViewer as a viewer for these image and vide
 | Icon | `.ico` |
 | AVIF | `.avif` |
 | Video | `.mp4`, `.m4v`, `.webm`, `.mov`, `.mkv` |
+| Audio | `.mp3`, `.wav`, `.flac`, `.ogg`, `.oga`, `.opus`, `.aac`, `.m4a` |
 
 Windows may still require you to choose CyberViewer in **Settings > Apps > Default apps** when changing the default viewer.
 
