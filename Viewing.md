@@ -234,6 +234,22 @@ Support depends on the video and audio codecs inside each file and the computer'
 - Video thumbnails are static frames. Image editing, image copying, wallpaper, and print or export actions are disabled for videos, and slideshows show images only.
 - Unsupported codecs show an error. HEVC and multichannel audio are not universally supported; there is no bundled transcoder or external player dependency.
 
+### Codec compatibility reference
+
+The following combinations are covered by CyberViewer's local playback smoke tests. They show tested samples rather than a complete decoder guarantee for every file with the same extension.
+
+| Media | Container / extension | Combination covered by playback tests |
+|---|---|---|
+| Video | MP4, M4V, MOV, MKV | H.264/AVC video with AAC-LC audio; tested from MP4 and remuxed into the other containers |
+| Video | WebM | VP9 video with Opus audio |
+| Audio | MP3 | MPEG-1 Layer III, 128 kb/s |
+| Audio | WAV | 16-bit PCM, 44.1 kHz, stereo |
+| Audio | FLAC | 16-bit FLAC, 16 kHz |
+| Audio | OGG, OGA, OPUS | Ogg Vorbis at 16 kHz; Ogg Opus, mono voice encoding |
+| Audio | AAC, M4A | AAC-LC in ADTS (`.aac`) and MP4 (`.m4a`) |
+
+Files that use these containers can still differ by codec profile, bitrate, sample rate, channel layout, and available Electron/Windows decoders. HEVC and multichannel audio are not universally supported. CyberViewer does not transcode media.
+
 ---
 
 ## YouTube Playback
