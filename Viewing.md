@@ -1,3 +1,5 @@
+**English** · [Español](Viewing-es)
+
 # Viewing
 
 CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes. Images, local videos, and audio open in media tabs with optional session restore; YouTube videos and playlists use an isolated player.
@@ -149,8 +151,8 @@ Enable **Settings > General > Restore previous session** to recover the previous
 | **Mouse wheel** | Zoom in or out around the pointer position. |
 | **+ / - keys** | Zoom in or out around the center of the viewer. |
 | **Zoom controls** | Use the bottom toolbar buttons or zoom slider. |
-| **F / 0** | Fit the image to the viewer. |
-| **1** | Show the image at its original 1:1 size. |
+| **B / 0** | Fit the image to the viewer. |
+| **A** | Show the image at its original 1:1 size. |
 | **Double-click** | Run the configured double-click action. |
 
 ### Zoom Modes

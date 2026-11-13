@@ -1,0 +1,153 @@
+[English](Settings) · **Español**
+
+# Configuración
+
+CyberViewer agrupa sus preferencias en seis pestañas de configuración. Los cambios se aplican y se guardan automáticamente mientras la ventana de configuración está abierta. Pulsa `Escape` o elige **Cerrar** cuando termines.
+
+Abre la configuración desde el botón de engranaje de la barra de título o pulsa `Ctrl+,`.
+
+---
+
+## General
+
+| Ajuste | Descripción |
+|---|---|
+| **Idioma** | Cambia la interfaz entre inglés y español. |
+| **Monitor de apertura** | Usa el último monitor o fuerza una pantalla conectada concreta al abrir la app. |
+| **Restaurar sesión anterior** | Recupera las pestañas, las vistas y las rotaciones pendientes al iniciar CyberViewer. Consulta [Visualización](Viewing-es). |
+| **Recordar el estado de reproducción entre pestañas** | Activado por defecto. Un video, una pista de audio o un elemento de YouTube en reproducción continúa al volver a su pestaña; uno pausado sigue pausado. |
+| **Al soltar archivos en el visor** | Decide si soltar en el centro abre nuevas pestañas (predeterminado) o reemplaza la pestaña actual. Soltar sobre la barra de pestañas siempre abre en la posición donde se suelta. |
+
+---
+
+## Apariencia
+
+### Color de acento
+
+Elige el acento usado en toda la interfaz:
+
+| Color | Hex |
+|---|---|
+| **Cian** | `#00d4ff` |
+| **Rosa** | `#ff2d78` |
+| **Verde** | `#a8ff3e` |
+| **Naranja** | `#ffae00` |
+| **Violeta** | `#b967ff` |
+| **Azul** | `#4d8dff` |
+| **Rojo** | `#ff5c6c` |
+| **Menta** | `#45e0c0` |
+
+### Fondo de transparencia
+
+Elige cómo se muestran los píxeles transparentes:
+
+| Estilo | Descripción |
+|---|---|
+| **Automático** (predeterminado) | Sigue el tema actual: cuadriculado oscuro para los temas CyberViewer y Gris, cuadriculado claro para el tema Claro. |
+| **Cuadriculado oscuro** | Cuadriculado oscuro tras los píxeles transparentes. |
+| **Cuadriculado claro** | Cuadriculado claro tras los píxeles transparentes. |
+| **Sin cuadriculado** | Fondo sólido sin cuadrícula. |
+
+Las instalaciones actualizadas desde versiones anteriores conservan su elección guardada; el estilo Automático que sigue al tema solo es el punto de partida para instalaciones nuevas y migradas.
+
+### Delineado de imagen
+
+Activa un delineado sutil alrededor de la imagen mostrada en el visor.
+
+---
+
+## Interfaz
+
+| Ajuste | Descripción |
+|---|---|
+| **Barra lateral** | Muestra el panel de miniaturas al iniciar la app. |
+| **Barra de estado** | Muestra dimensiones de la imagen, tamaño de archivo, zoom y estado del escaneo de miniaturas. |
+| **Iconos de tipo multimedia en pestañas** | Identifica imágenes, videos, audio y YouTube en la barra de pestañas y en el selector. Activado por defecto. |
+| **GIF animados** | Reproduce GIF animados en el visor y en el panel lateral. |
+| **Mostrar nombre de archivo en pantalla completa** | Muestra el nombre del archivo actual sobre la imagen en pantalla completa. |
+| **Ocultar automáticamente el nombre en pantalla completa** | Oculta el nombre de archivo tras un periodo de inactividad. |
+| **Ocultar botones de navegación** | Oculta los botones laterales de navegación tras un periodo de inactividad sobre el visor. |
+| **Retraso de ocultación** | Ajusta el retraso de inactividad entre 0,5 y 10 segundos. |
+| **Botón de atajos** | Muestra u oculta la guía rápida de atajos en la barra de título. |
+| **Desactivar tooltips** | Oculta los tooltips de la interfaz. |
+| **Acción del doble clic** | Elige pantalla completa, alternar zoom, ajustar a ventana, tamaño real o ninguna acción. |
+| **Zoom al navegar** | Vuelve a la vista Ajustar o 1:1 seleccionada, o conserva el zoom actual al cambiar de imagen. |
+
+---
+
+## Presentación
+
+| Ajuste | Descripción |
+|---|---|
+| **Intervalo** | Tiempo entre imágenes: 2, 3, 5 o 10 segundos. |
+| **Repetir carpeta (loop)** | Vuelve a la primera imagen al llegar al final. Activado por defecto. |
+| **Pantalla completa al iniciar** | Entra en pantalla completa inmersiva al comenzar una presentación. Activado por defecto. |
+
+Consulta [Presentación](Slideshow-es) para los controles de reproducción y los atajos de teclado.
+
+---
+
+## Sistema
+
+| Ajuste | Descripción |
+|---|---|
+| **Cerrar a la bandeja** | Mantiene CyberViewer en ejecución en el área de notificaciones al cerrar la ventana. |
+| **Cerrar imagen al ocultar en bandeja** | Descarga la imagen actual al ocultar en la bandeja. Sigue disponible en Imágenes recientes. |
+| **Imágenes recientes en bandeja** | Muestra la lista de imágenes recientes en el menú de la bandeja. También se puede borrar desde aquí. |
+| **Sugerencias de CyberGems** | Muestra otras apps de la suite CyberGems en el menú de la bandeja y en el diálogo Acerca de. |
+| **Inicio automático** | Inicia CyberViewer con Windows, minimizado. |
+| **Menú contextual** | Añade CyberViewer al menú contextual del Explorador de Windows para imágenes compatibles. |
+| **Múltiples instancias** | Permite más de una ventana de CyberViewer. Se aplica tras el siguiente inicio. |
+| **Atajo de alternar** | Define el atajo global para mostrar u ocultar CyberViewer. El predeterminado es `Alt+Shift+V`. |
+
+La integración con el menú contextual se gestiona por usuario. Las ventanas de instancias múltiples abiertas directamente con un archivo son independientes del lanzamiento residente desde la bandeja.
+
+La fila **Atajo de alternar** incluye dos botones con icono: el borrador limpia el atajo (sin atajo global) y la flecha de rotación restaura el predeterminado `Alt+Shift+V`. Ambos guardan de inmediato.
+
+### Asociaciones de archivos
+
+El panel **Asociaciones de archivos** muestra el visor actual de cada formato compatible de imagen, video y audio, leyendo el registro de Windows en vivo. Los formatos donde CyberViewer es el visor predeterminado aparecen resaltados; el panel es de solo lectura —Windows gestiona la elección real— y los botones de abajo abren la configuración de aplicaciones predeterminadas de Windows o actualizan el estado. El instalador ofrece casillas independientes de visor predeterminado para imágenes, videos y audio.
+
+La primera vez que cierras la ventana con **Cerrar a la bandeja** desactivado, CyberViewer pregunta qué hacer: **Minimizar a la bandeja** mantiene la app en segundo plano para que las imágenes abran antes y **Salir** la cierra por completo. Marcar **Recordar mi elección** guarda la respuesta para que los cierres futuros la sigan sin preguntar; si no, la pregunta vuelve a aparecer en el siguiente cierre.
+
+---
+
+## Respaldo y datos
+
+### Exportar e importar
+
+La acción **Exportar** guarda una copia JSON con los ajustes compatibles de la aplicación y los favoritos. **Importar** lee una copia JSON compatible y restaura esos valores.
+
+Las copias se validan antes de aplicarse. Los favoritos se saneizan y se eliminan las rutas duplicadas.
+
+### Copias programadas
+
+La sección **Respaldo automático** guarda ajustes y favoritos en una programación, activada por defecto:
+
+| Ajuste | Descripción |
+|---|---|
+| **Copias programadas** | Activa o desactiva las copias programadas. |
+| **Frecuencia** | Crea una copia en cada arranque, cada hora, diaria, semanal o mensual. Diaria es el valor predeterminado. |
+| **Copias a conservar** | Conserva hasta 50 copias; las más antiguas que superan el límite se eliminan. Se conservan cinco por defecto. |
+| **Ubicación** | Usa la carpeta de datos de la app o elige una carpeta personalizada. |
+| **Crear copia ahora** | Crea una copia de inmediato. |
+
+La lista **Copias disponibles** muestra cada archivo con su marca de tiempo y ofrece **Restaurar** y **Eliminar**. Restaurar reemplaza las preferencias y favoritos actuales por la copia elegida; antes de restaurar se guarda automáticamente una copia de seguridad del estado actual.
+
+### Datos y diagnóstico
+
+| Acción | Resultado |
+|---|---|
+| **Abrir carpeta de datos** | Abre la carpeta local donde CyberViewer guarda la configuración y la caché de miniaturas. |
+| **Limpiar caché de miniaturas** | Elimina las miniaturas generadas. Se vuelven a crear cuando hacen falta. |
+| **Limpiar historial reciente** | Borra archivos y carpetas recientes sin cambiar favoritos ni archivos reales. |
+
+### Restablecer ajustes de fábrica
+
+**Restablecer** devuelve las preferencias de la aplicación a sus valores predeterminados. Se conservan los favoritos y los archivos recientes. Confirma la acción en el diálogo antes de continuar.
+
+---
+
+## Actualizaciones
+
+La preferencia de actualizaciones está en el panel **Acerca de**, no en Configuración. **Buscar actualizaciones al iniciar** controla si CyberViewer comprueba una versión nueva al arrancar. También puedes iniciar la comprobación manualmente desde **Ayuda > Buscar actualizaciones**.

@@ -1,3 +1,5 @@
+**English** · [Español](Slideshow-es)
+
 # Slideshow
 
 Slideshow mode presents the images in the current folder as an automatic sequence. It can run in the normal window or enter immersive fullscreen when it starts.

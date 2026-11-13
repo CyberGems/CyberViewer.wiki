@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 CyberViewer groups its preferences into six settings tabs. Changes are applied and saved automatically while the configuration window is open. Press `Escape` or choose **Close** when you are finished.

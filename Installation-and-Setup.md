@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation and Setup
 
 This guide covers installing CyberViewer on Windows, running it from source, managing integrations, and keeping it up to date.

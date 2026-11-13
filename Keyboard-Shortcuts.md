@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 This page lists the keyboard shortcuts available in CyberViewer. Shortcuts that require content only work after an image or media file has been loaded.

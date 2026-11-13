@@ -1,3 +1,5 @@
+**English** · [Español](Editing-es)
+
 # Editing
 
 CyberViewer includes lightweight editing tools for rotate, crop, resize, color adjustments, and flips. Rotation starts as a visual preview. Crop, resize, and adjustments are rendered when you apply them, with a copy option available in each tool.

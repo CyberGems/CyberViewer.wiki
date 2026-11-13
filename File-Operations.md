@@ -1,3 +1,5 @@
+**English** · [Español](File-Operations-es)
+
 # File Operations
 
 CyberViewer handles common tasks around viewing images and media: opening files and folders, inspecting properties, saving copies, using the clipboard, moving files to the Recycle Bin, printing, exporting PDFs, and opening a file's location.

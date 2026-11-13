@@ -1,3 +1,5 @@
+**English** · [Español](FAQ-es)
+
 # Frequently Asked Questions
 
 Answers to common questions about CyberViewer, its configuration, and everyday use.
