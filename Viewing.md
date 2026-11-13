@@ -59,7 +59,6 @@ The thumbnail sidebar provides:
 | Action | Description |
 |---|---|
 | **Arrow keys** | Move to the previous or next image. |
-| **A / D** | Move to the previous or next image. |
 | **Sidebar click** | Jump to any image in the current folder. |
 | **Start / End controls** | Jump to the first or last image. |
 | **Space** | Move to the next image, or play and pause a slideshow. |
@@ -226,7 +225,7 @@ Open local videos in lightweight media tabs alongside images:
 Support depends on the video and audio codecs inside each file and the computer's decoder capabilities.
 
 - Open videos through the file picker, drag and drop, folder navigation, or tabs.
-- Play and pause with `Space`, seek 5 seconds with `Left` / `Right`, and mute with `M`. `Up` / `Down` and `A` / `D` still navigate files.
+- Play and pause with `Space`, seek 5 seconds with `Left` / `Right`, and mute with `M`. `Up` / `Down` still navigates between files.
 - Compact controls sit over the video and hide during playback after inactivity. The `...` menu provides loop, properties, open, and audio information.
 - Videos play automatically on open by default; turn **Autoplay on open** off in the `...` menu for manual playback. The preference is saved.
 - Use the fullscreen button or `Ctrl+F` for native fullscreen with the complete frame fitted to the screen. `Escape` returns to the window.
@@ -296,6 +295,6 @@ CyberViewer keeps up to 10 recent image paths and 10 recent folder paths:
 
 Mark images as favorites for quick access:
 
-- Use `Ctrl+D`, the Favorites menu, or a thumbnail context menu.
+- Use `F`, the Favorites menu, or a thumbnail context menu.
 - Use the Favorites menu to add, remove, or view favorites.
 - The sidebar can filter the current collection to favorite images.

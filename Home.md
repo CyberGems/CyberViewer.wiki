@@ -33,7 +33,7 @@ Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and 
 1. Download the latest installer or portable build from [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
 2. Install CyberViewer, or run the portable build directly.
 3. Open a supported media file or folder using the File menu, drag and drop, or `Ctrl+V` to paste an image.
-4. Navigate with the arrow keys, `A` / `D`, the sidebar thumbnails, or the slideshow.
+4. Navigate with the arrow keys, the sidebar thumbnails, or the slideshow.
 5. Open Settings to configure the interface, slideshow, system integration, and backup options.
 
 ---

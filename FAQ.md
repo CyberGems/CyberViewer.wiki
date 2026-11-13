@@ -8,7 +8,7 @@ Answers to common questions about CyberViewer, its configuration, and everyday u
 
 ### What is CyberViewer?
 
-CyberViewer is a Windows image viewer for opening files, browsing folders, zooming and panning, making light edits, and presenting images as a slideshow.
+CyberViewer is a Windows viewer for images, local video and audio, and YouTube videos or playlists: it browses folders with thumbnails, zooms and pans, makes light edits, plays media in dedicated tabs, and presents photos as a slideshow.
 
 ### Is CyberViewer free?
 
@@ -17,6 +17,10 @@ Yes. CyberViewer is free and open source under the GPLv3 license. See the [Donat
 ### What image formats are supported?
 
 CyberViewer supports JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF.
+
+### Can I play videos or music?
+
+Yes. Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, Opus, AAC) play in media tabs with the same playback controls, and YouTube videos or playlists open from **File > Open YouTube link** (`Ctrl+L`). See [Playing Videos](Viewing#playing-videos) and [Playing Audio](Viewing#playing-audio) in [Viewing](Viewing).
 
 ### Can I use CyberViewer as my default image viewer?
 
@@ -28,7 +32,7 @@ The Windows installer registers CyberViewer for the supported image extensions. 
 
 ### How do I browse a folder of images?
 
-Open an image or folder, then use the thumbnail sidebar, arrow keys, or `A` and `D` to navigate. The sidebar can be shown from the action bar or configured to open with the app.
+Open an image or folder, then use the thumbnail sidebar or the arrow keys to navigate. The sidebar can be shown from the action bar or configured to open with the app.
 
 ### Can I view animated GIFs?
 
@@ -38,8 +42,8 @@ Yes. GIF playback is enabled by default in the viewer and thumbnail sidebar. To 
 
 - Use the mouse wheel over the viewer.
 - Press `+` or `=` to zoom in and `-` to zoom out.
-- Press `F` or `0` to fit the image to the window.
-- Press `1` for the calibrated 1:1 view.
+- Press `B` or `0` to fit the image to the window.
+- Press `A` for the original size (1:1).
 - Use the configured double-click action, which can toggle zoom, fit, show the original view, enter fullscreen, or do nothing.
 
 ### How do I enter fullscreen?

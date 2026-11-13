@@ -75,8 +75,8 @@ While presenting in fullscreen, the viewer keeps the image fitted to the availab
 |---|---|
 | `S` | Start the slideshow, or pause and resume it when active. |
 | `Space` | Pause or resume playback while the slideshow is active. |
-| `Right Arrow` / `Down Arrow` / `D` | Next image. |
-| `Left Arrow` / `Up Arrow` / `A` | Previous image. |
+| `Right Arrow` / `Down Arrow` | Next image. |
+| `Left Arrow` / `Up Arrow` | Previous image. |
 | `Enter` / `G` | Toggle fullscreen. |
 | `Escape` | Stop the slideshow. |
 

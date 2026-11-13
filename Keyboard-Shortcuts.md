@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-This page lists the keyboard shortcuts available in CyberViewer. Shortcuts that require an image only work after an image has been loaded.
+This page lists the keyboard shortcuts available in CyberViewer. Shortcuts that require content only work after an image or media file has been loaded.
 
 ---
 
@@ -20,13 +20,11 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 
 | Shortcut | Action |
 |---|---|
-| `Ctrl+O` | Open images or videos. |
+| `Ctrl+O` | Open images, videos, or audio. |
 | `Ctrl+Shift+F` | Open a folder. |
 | `Ctrl+L` | Open the YouTube link dialog. |
-| `Ctrl+Shift+O` | Show the current image in its containing folder. |
 | `Ctrl+S` | Open **Save As** for the current image. |
 | `Ctrl+P` | Open the Print / Export PDF panel. |
-| `Ctrl+I` | Open image properties. |
 | `Ctrl+,` | Open Settings. |
 | `Ctrl+F` | Toggle fullscreen. |
 | `Enter` / `G` | Toggle fullscreen. |
@@ -48,14 +46,15 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 
 | Shortcut | Action |
 |---|---|
-| `Right Arrow` / `Down Arrow` / `D` | Show the next image. |
-| `Left Arrow` / `Up Arrow` / `A` | Show the previous image. |
+| `Right Arrow` / `Down Arrow` | Show the next image. |
+| `Left Arrow` / `Up Arrow` / `Backspace` | Show the previous image. |
 | `Space` | Show the next image during normal viewing, play or pause a video, and pause or resume a slideshow. |
-| `F` | Fit the image to the window. |
-| `0` | Fit the image to the window. |
-| `1` | Show the image at its calibrated 1:1 view. |
+| `B` or `0` | Fit the image to the window. |
+| `A` | Show the image at its original size (1:1). |
 | `+` / `=` | Zoom in. |
 | `-` | Zoom out. |
+| `W` | Show the current image in its containing folder. |
+| `P` | Open the properties panel for the current file. |
 
 The navigation zoom preference in Settings controls whether changing images resets the selected view or keeps the current zoom.
 
@@ -96,7 +95,7 @@ When a rotation preview is pending, `Enter` saves it and `Escape` discards it. W
 |---|---|
 | `Ctrl+C` | Copy the current image to the clipboard as PNG data. |
 | `Ctrl+V` | Load an image from the clipboard. |
-| `Ctrl+D` | Add or remove the current image from Favorites. |
+| `F` | Add or remove the current image from Favorites. |
 | `Delete` | Move the current disk-backed image to the Windows Recycle Bin after confirmation. |
 
 ---
@@ -111,9 +110,11 @@ These shortcuts apply while a local video is the active tab:
 | `Left Arrow` / `Right Arrow` | Skip 5 seconds backward or forward. |
 | `M` | Mute or unmute. |
 | `>` / `<` | Increase or decrease the playback speed in 0.05 steps (0.25×–3×). |
-| `Up Arrow` / `Down Arrow` / `A` / `D` | Navigate to the previous or next file. |
+| `Up Arrow` / `Down Arrow` | Navigate to the previous or next file. |
 | `Ctrl+F` | Enter native fullscreen with the complete frame fitted to the screen. |
 | `Escape` | Return to the window, or close the playback menu first. |
+
+Audio tracks share these playback shortcuts and their volume, loop, and speed settings.
 
 ---
 
@@ -123,8 +124,8 @@ These shortcuts apply while a local video is the active tab:
 |---|---|
 | `S` | Start the slideshow, or pause and resume it when active. |
 | `Space` | Pause or resume playback while the slideshow is active. |
-| `Right Arrow` / `Down Arrow` / `D` | Advance to the next visible image. |
-| `Left Arrow` / `Up Arrow` / `A` | Go to the previous visible image. |
+| `Right Arrow` / `Down Arrow` | Advance to the next visible image. |
+| `Left Arrow` / `Up Arrow` | Go to the previous visible image. |
 | `Enter` / `G` | Toggle fullscreen while presenting. |
 | `Escape` | Stop the slideshow. |
 

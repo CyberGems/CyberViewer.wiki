@@ -10,9 +10,9 @@ Pick the situation that sounds like you, follow two or three steps, and you are 
 
 You came back from a trip with 500 photos and the default viewer feels slow.
 
-1. Drag the folder onto CyberViewer, or use File, Open image.
-2. Use arrow keys or `A` / `D` to move, or click thumbnails in the sidebar.
-3. Press `F` or `0` to fit, `1` for original size, scroll to zoom around your pointer.
+1. Drag the folder onto CyberViewer, or use **File > Open images, videos or audio**.
+2. Use the arrow keys to move, or click thumbnails in the sidebar.
+3. Press `B` or `0` to fit, `A` for original size, scroll to zoom around your pointer.
 
 Tip: press `Enter` for fullscreen. Move the mouse to bring controls back, press `Esc` to exit.
 
@@ -42,7 +42,7 @@ You want a hands-free slideshow while people chat.
 2. Pick an interval like 3s or 5s, turn on loop, and optionally start fullscreen.
 3. Press Space to pause or skip when someone says "wait, go back!".
 
-Tip: mark the best shots with `Ctrl+D` as favorites and filter the sidebar to show only those.
+Tip: mark the best shots with `F` as favorites and filter the sidebar to show only those.
 
 Learn more: [Slideshow](Slideshow), [Viewing](Viewing)
 
@@ -90,10 +90,53 @@ Learn more: [Settings](Settings)
 
 ---
 
+## 7. Watch a video from the same folder
+
+Your folder has clips next to the photos and you do not want to open another player.
+
+1. Open the folder and navigate to the clip; it plays in a media tab like any photo.
+2. Press `Space` to play or pause, `Left` / `Right` to skip 5 seconds, `M` to mute, and `>` / `<` to change the speed.
+3. Double-click the video, or press `Ctrl+F`, for native fullscreen; `Esc` comes back.
+
+Tip: videos play automatically on open by default; turn **Autoplay on open** off in the `...` menu if you prefer to start them by hand. The choice is remembered.
+
+Learn more: [Playing Videos](Viewing#playing-videos)
+
+---
+
+## 8. Turn music into a light show
+
+You are playing an album and want something on screen.
+
+1. Open an MP3, FLAC, or Ogg file the same way you open a photo.
+2. Play it, then choose a visualization such as Spectrum, Aurora, or Fireworks from the player menu.
+3. Adjust the volume with the player controls; `Left` / `Right` jump 5 seconds and `M` mutes.
+
+Tip: the chosen visualization is remembered, visuals stop drawing while the app is hidden, and the music keeps playing in the tray.
+
+Learn more: [Playing Audio](Viewing#playing-audio)
+
+---
+
+## 9. Watch a YouTube video or playlist without a browser
+
+Someone sends you a YouTube link and you want it in the same window.
+
+1. Press `Ctrl+L` or choose **File > Open YouTube link**.
+2. Paste a video, Short, live stream, or public playlist link and confirm.
+3. Use previous and next to move through a playlist, and `Ctrl+F` for fullscreen.
+
+Tip: playback needs internet and a video that allows embedding; when something fails, the dialog offers a retry or opening the link in YouTube.
+
+Learn more: [YouTube Playback](Viewing#youtube-playback)
+
+---
+
 ## What next?
 
 Once one of these feels natural, explore the rest at your own pace:
 
-- [Viewing](Viewing), [Editing](Editing), [Slideshow](Slideshow)
+- [Viewing](Viewing) — photos plus local video, audio, and YouTube playback
+- [Editing](Editing), [Slideshow](Slideshow)
 - [File Operations](File-Operations), [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts), [FAQ](FAQ)
