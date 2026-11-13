@@ -92,6 +92,7 @@ See [Slideshow](Slideshow) for playback controls and keyboard shortcuts.
 | **Close to tray** | Keep CyberViewer running in the notification area when the window is closed. |
 | **Close image on tray hide** | Unload the current image when hiding to the tray. It remains available through Recent images. |
 | **Recent images in tray** | Show the recent image list in the tray menu. The list can also be cleared here. |
+| **CyberGems Suggestions** | Show other CyberGems suite apps in the tray menu and in the About dialog. |
 | **Auto-start** | Launch CyberViewer with Windows, minimized. |
 | **Context menu** | Add CyberViewer to the Windows Explorer context menu for supported images. |
 | **Multiple Instances** | Allow more than one CyberViewer window. Applies after the next launch. |

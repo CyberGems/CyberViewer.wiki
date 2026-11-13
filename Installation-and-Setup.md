@@ -124,17 +124,20 @@ The download and installation are always user-requested. Portable builds cannot 
 
 Enable **Settings > System > Close to tray** to keep CyberViewer running in the notification area when the main window is closed.
 
-The tray menu provides:
+Right-click the tray icon to open the tray card, an anchored popup that follows the suite style. It provides:
 
 | Action | Result |
 |---|---|
-| **Show / Hide** | Toggle the main viewer window. |
-| **Recent images** | Open one of up to 10 recent images or clear the list. |
+| **Status row** | Shows whether CyberViewer is on screen or hidden in the tray. |
+| **Show / Hide** | Toggle the main viewer window, with the hotkey shown next to it. |
+| **Open file...** | Pick images, videos, or audio with the open dialog. |
+| **Recent Files** | Open one of the four latest files, view all ten with thumbnails, or clear the list. |
 | **Settings** | Open CyberViewer settings. |
-| **Help and About** | Open documentation, FAQ, changelog, website, donations, or update controls. |
+| **Help** | Documentation, FAQ, changelog, website, donations, About, and update controls. |
+| **More from CyberGems** | Visit the other apps of the suite online. Hidden when **CyberGems Suggestions** is off. |
 | **Exit** | Quit CyberViewer completely. |
 
-The **Close image on tray hide** option unloads the current image while keeping its path in Recent images. The tray icon can be managed through Windows notification area settings if it is hidden in the overflow area.
+The card header opens **About CyberViewer**, and recent-file entries show a thumbnail with the full path in a tooltip. The **Close image on tray hide** option unloads the current image while keeping its path in Recent images. The tray icon can be managed through Windows notification area settings if it is hidden in the overflow area.
 
 ---
 
