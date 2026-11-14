@@ -1,7 +1,5 @@
 ## CyberViewer Wiki
 
-[English](Home) · [Español](Home-es)
-
 <details>
 <summary>Español — índice</summary>
 
