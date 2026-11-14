@@ -5,9 +5,7 @@
 
 ### [Inicio](Home-es)
 
-**Empieza aquí**
 - [¿Cómo se usa CyberViewer?](How-Do-You-Use-es)
-
 - [Visualización](Viewing-es)
 - [Edición](Editing-es)
 - [Presentación](Slideshow-es)
@@ -20,9 +18,7 @@
 
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberViewer?](How-Do-You-Use)
-
 - [Viewing](Viewing)
 - [Editing](Editing)
 - [Slideshow](Slideshow)
