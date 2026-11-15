@@ -27,6 +27,17 @@ Sin archivos abiertos, el visor muestra la pantalla de bienvenida, que reúne lo
 - **Enlace de YouTube** (`Ctrl+L`) abre el diálogo de enlaces de YouTube, así puedes ver un video o una playlist sin abrir ningún archivo. El botón dedicado se oculta mientras el botón de pegar está en modo enlace, porque ambos hacen lo mismo.
 - El toggle de la barra lateral permanece oculto en esta pantalla porque aún no hay archivos que listar.
 
+### Archivos no disponibles
+
+Cuando un archivo no se puede mostrar, un banner de error a todo lienzo reemplaza la imagen. Aparece cuando el archivo está dañado, no es una imagen real o usa un contenedor no compatible, cuando el archivo de una pestaña restaurada ya no existe en el disco, o cuando un códec de audio o video no es compatible o el archivo está dañado.
+
+El banner muestra el nombre del archivo y el motivo del fallo, con dos acciones:
+
+- **Localizar archivo** reconecta una pestaña cuyo archivo se movió o renombró, apuntando a su nueva ubicación (se muestra cuando el archivo falta).
+- **Abrir otro archivo** abre el diálogo de archivos para cargar otra cosa.
+
+Mientras el banner está visible, la barra de acciones, la de estado, la barra lateral y las flechas de navegación se ocultan, y el paneo, el zoom y el doble clic no tienen efecto porque no hay imagen que tratar. Los menús y los atajos de teclado siguen funcionando, así que Abrir, Propiedades, Mover a la Papelera y Mostrar en Carpeta siguen al alcance. Todo vuelve a la normalidad cuando la pestaña muestra un archivo válido de nuevo, incluido un panel de barra lateral que estuviera abierto.
+
 ### Formatos compatibles
 
 | Formato | Extensiones |

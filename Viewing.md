@@ -27,6 +27,17 @@ With no files open, the viewer shows the welcome screen, which gathers the main 
 - **YouTube link** (`Ctrl+L`) opens the YouTube link dialog, so a video or playlist can be watched without opening any file. The dedicated button hides while the paste button is in link mode, since both do the same job.
 - The sidebar toggle stays hidden on this screen because there are no files to list yet.
 
+### Unavailable Files
+
+When a file cannot be shown, a full-canvas error banner replaces the image. It appears when the file is corrupted, not a real image, or uses an unsupported container, when a restored tab's file no longer exists on disk, or when an audio or video codec is unsupported or the file is damaged.
+
+The banner shows the file name and the reason it failed, with two actions:
+
+- **Locate file** reconnects a tab whose file was moved or renamed by pointing at its new location (shown when the file is missing).
+- **Open another file** opens the file dialog to load something else.
+
+While the banner is up, the action bar, status bar, sidebar, and navigation arrows hide, and pan, zoom, and double-click have no effect because there is no image to act on. The menus and keyboard shortcuts keep working, so Open, Properties, Move to Trash, and Show in Folder remain reachable. Everything returns to normal once the tab shows a valid file again, including an open sidebar panel.
+
 ### Supported Formats
 
 | Format | Extensions |
