@@ -96,7 +96,7 @@ Cuando hay una vista previa de rotación pendiente, `Intro` la guarda y `Escape`
 | Atajo | Acción |
 |---|---|
 | `Ctrl+C` | Copia la imagen actual al portapapeles como datos PNG. |
-| `Ctrl+V` | Carga una imagen desde el portapapeles. |
+| `Ctrl+V` | Carga una imagen desde el portapapeles, o abre un enlace de YouTube cuando el portapapeles no contiene una imagen. |
 | `F` | Añade o quita la imagen actual de Favoritos. |
 | `Delete` | Mueve la imagen actual con archivo en disco a la Papelera de reciclaje de Windows tras confirmación. |
 

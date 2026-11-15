@@ -51,7 +51,7 @@ Usa **Archivo > Copiar imagen**, el botón de copiar de la barra o `Ctrl+C` para
 
 ### Pegar imagen
 
-Usa el comando de primer nivel **Pegar imagen** o `Ctrl+V` para cargar una imagen desde el portapapeles. La imagen pegada inicia una sesión temporal de una sola imagen. Recibe una ruta local cuando se guarda una edición y también se puede exportar o copiar como cualquier otra imagen cargada.
+Usa el comando de primer nivel **Pegar imagen** o `Ctrl+V` para cargar una imagen desde el portapapeles. Cuando el portapapeles no contiene una imagen pero sí un enlace de YouTube, `Ctrl+V` abre el enlace en el visor de YouTube. La imagen pegada inicia una sesión temporal de una sola imagen. Recibe una ruta local cuando se guarda una edición y también se puede exportar o copiar como cualquier otra imagen cargada.
 
 ### Copiar ruta
 

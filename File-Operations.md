@@ -51,7 +51,7 @@ Use **File > Copy image**, the toolbar copy button, or `Ctrl+C` to place the cur
 
 ### Paste Image
 
-Use the top-level **Paste image** command or `Ctrl+V` to load an image from the clipboard. The pasted image starts a temporary one-image session. It receives a local path when an edit is saved, and it can also be exported or copied like any other loaded image.
+Use the top-level **Paste image** command or `Ctrl+V` to load an image from the clipboard. When the clipboard holds no image but a YouTube link, `Ctrl+V` opens the link in the YouTube viewer instead. The pasted image starts a temporary one-image session. It receives a local path when an edit is saved, and it can also be exported or copied like any other loaded image.
 
 ### Copy Path
 

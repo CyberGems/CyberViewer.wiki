@@ -96,7 +96,7 @@ When a rotation preview is pending, `Enter` saves it and `Escape` discards it. W
 | Shortcut | Action |
 |---|---|
 | `Ctrl+C` | Copy the current image to the clipboard as PNG data. |
-| `Ctrl+V` | Load an image from the clipboard. |
+| `Ctrl+V` | Load an image from the clipboard, or open a YouTube link when the clipboard holds no image. |
 | `F` | Add or remove the current image from Favorites. |
 | `Delete` | Move the current disk-backed image to the Windows Recycle Bin after confirmation. |
 
