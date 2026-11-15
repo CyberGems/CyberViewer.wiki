@@ -18,6 +18,15 @@ CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la naveg
 | **Línea de comandos** | Ejecuta `CyberViewer.exe "ruta\a\imagen.png"`. |
 | **Menú contextual del Explorador** | Haz clic derecho en una imagen compatible y elige CyberViewer. |
 
+### Pantalla de bienvenida
+
+Sin archivos abiertos, el visor muestra la pantalla de bienvenida, que reúne los puntos de entrada principales en un solo lugar:
+
+- El gran **icono de soltar** abre el diálogo de archivos, y al pasar el cursor por él o enfocarlo se despliega un flyout con los formatos compatibles agrupados en insignias de imagen, video y audio.
+- **Pegar imagen** (`Ctrl+V`) carga una imagen desde el portapapeles. Cuando el portapapeles contiene un enlace de YouTube y ninguna imagen, el botón pasa a llamarse **Pegar enlace de YouTube** y abre el enlace en el visor de YouTube.
+- **Enlace de YouTube** (`Ctrl+L`) abre el diálogo de enlaces de YouTube, así puedes ver un video o una playlist sin abrir ningún archivo. El botón dedicado se oculta mientras el botón de pegar está en modo enlace, porque ambos hacen lo mismo.
+- El toggle de la barra lateral permanece oculto en esta pantalla porque aún no hay archivos que listar.
+
 ### Formatos compatibles
 
 | Formato | Extensiones |

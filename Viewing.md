@@ -18,6 +18,15 @@ CyberViewer opens supported images quickly and keeps folder navigation responsiv
 | **Command line** | Launch `CyberViewer.exe "path\to\image.png"`. |
 | **Explorer context menu** | Right-click a supported image and choose CyberViewer. |
 
+### Welcome Screen
+
+With no files open, the viewer shows the welcome screen, which gathers the main entry points in one place:
+
+- The large **drop icon** opens the file dialog, and hovering or focusing it reveals a flyout with the supported formats grouped into image, video, and audio badges.
+- **Paste image** (`Ctrl+V`) loads an image from the clipboard. When the clipboard holds a YouTube link and no image, the button relabels to **Paste YouTube link** and opens the link in the YouTube viewer.
+- **YouTube link** (`Ctrl+L`) opens the YouTube link dialog, so a video or playlist can be watched without opening any file. The dedicated button hides while the paste button is in link mode, since both do the same job.
+- The sidebar toggle stays hidden on this screen because there are no files to list yet.
+
 ### Supported Formats
 
 | Format | Extensions |

@@ -34,7 +34,7 @@ Los formatos de imagen compatibles son JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF
 
 1. Descarga el último instalador o la versión portable desde [GitHub Releases](https://github.com/CyberGems/CyberViewer/releases/latest).
 2. Instala CyberViewer o ejecuta directamente la versión portable.
-3. Abre un archivo multimedia o una carpeta compatibles desde el menú Archivo, arrastrando y soltando, o con `Ctrl+V` para pegar una imagen.
+3. Abre un archivo multimedia o una carpeta compatibles desde el menú Archivo, arrastrando y soltando, o con `Ctrl+V` para pegar una imagen. La pantalla de bienvenida agrupa estos puntos de entrada y también puede abrir un enlace de YouTube (`Ctrl+L`).
 4. Navega con las flechas, las miniaturas de la barra lateral o la presentación.
 5. Abre Configuración para ajustar la interfaz, la presentación, la integración con el sistema y las copias de seguridad.
 
