@@ -116,9 +116,9 @@ Las compilaciones NSIS instaladas usan el canal de actualizaciones de GitHub Rel
 1. CyberViewer comprueba si hay una versión nueva al iniciar cuando **Buscar actualizaciones al iniciar** está activado en **Acerca de**.
 2. También puedes elegir **Ayuda > Buscar actualizaciones** o usar **Acerca de > Buscar actualizaciones**.
 3. Si hay una actualización disponible, elige **Descargar actualización**.
-4. Cuando la descarga esté lista, elige **Instalar y reiniciar**.
+4. Cuando la descarga esté lista, elige **Reiniciar y actualizar**.
 
-La descarga y la instalación siempre las solicita el usuario. Las versiones portables no pueden actualizarse por sí mismas desde la app, así que descarga un ejecutable portable nuevo desde Releases.
+Al iniciar la instalación se muestra primero el aviso de cambios sin guardar cuando quedan rotaciones o imágenes pegadas pendientes: cancela para seguir trabajando o descarta para cerrar e instalar. La descarga y la instalación siempre las solicita el usuario. Las versiones portables no pueden actualizarse por sí mismas desde la app, así que descarga un ejecutable portable nuevo desde Releases.
 
 ---
 

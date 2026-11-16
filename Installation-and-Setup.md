@@ -116,9 +116,9 @@ Installed NSIS builds use the GitHub Releases update channel:
 1. CyberViewer checks for a new version at startup when **Check for updates on startup** is enabled in **About**.
 2. You can also choose **Help > Check for updates** or use **About > Check for Updates**.
 3. If an update is available, choose **Download update**.
-4. When the download is ready, choose **Install and restart**.
+4. When the download is ready, choose **Restart and update**.
 
-The download and installation are always user-requested. Portable builds cannot self-update inside the app, so download a new portable executable from Releases instead.
+Starting the install shows the unsaved-changes warning first when rotations or pasted images are still pending: cancel to keep working, or discard to close and install. The download and installation are always user-requested. Portable builds cannot self-update inside the app, so download a new portable executable from Releases instead.
 
 ---
 
