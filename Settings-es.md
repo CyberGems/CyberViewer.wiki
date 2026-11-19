@@ -116,23 +116,7 @@ La primera vez que cierras la ventana con **Cerrar a la bandeja** desactivado, C
 
 ### Exportar e importar
 
-La acción **Exportar** guarda una copia JSON con los ajustes compatibles de la aplicación y los favoritos. **Importar** lee una copia JSON compatible y restaura esos valores.
-
-Las copias se validan antes de aplicarse. Los favoritos se saneizan y se eliminan las rutas duplicadas.
-
-### Copias programadas
-
-La sección **Respaldo automático** guarda ajustes y favoritos en una programación, activada por defecto:
-
-| Ajuste | Descripción |
-|---|---|
-| **Copias programadas** | Activa o desactiva las copias programadas. |
-| **Frecuencia** | Crea una copia en cada arranque, cada hora, diaria, semanal o mensual. Diaria es el valor predeterminado. |
-| **Copias a conservar** | Conserva hasta 50 copias; las más antiguas que superan el límite se eliminan. Se conservan cinco por defecto. |
-| **Ubicación** | Usa la carpeta de datos de la app o elige una carpeta personalizada. |
-| **Crear copia ahora** | Crea una copia de inmediato. |
-
-La lista **Copias disponibles** muestra cada archivo con su marca de tiempo y ofrece **Restaurar** y **Eliminar**. Restaurar reemplaza las preferencias y favoritos actuales por la copia elegida; antes de restaurar se guarda automáticamente una copia de seguridad del estado actual.
+La exportación e importación manual, y las copias programadas, están documentadas en [Copias de seguridad](Backup-es).
 
 ### Datos y diagnóstico
 

@@ -116,23 +116,7 @@ The first time you close the window while **Close to tray** is disabled, CyberVi
 
 ### Export and Import
 
-The **Export** action saves a JSON backup containing supported application settings and favorites. The **Import** action reads a compatible JSON backup and restores those values.
-
-Backup files are validated before they are applied. Favorites are sanitized and duplicate paths are removed.
-
-### Scheduled Backups
-
-The **Automatic Backup** section saves settings and favorites on a schedule, enabled by default:
-
-| Setting | Description |
-|---|---|
-| **Scheduled backups** | Turn scheduled backups on or off. |
-| **Frequency** | Create a backup on every startup, hourly, daily, weekly, or monthly. Daily is the default. |
-| **Backups to keep** | Keep up to 50 backups; the oldest files beyond the limit are deleted. Five are kept by default. |
-| **Location** | Use the default app data folder or pick a custom folder. |
-| **Backup Now** | Create a backup immediately. |
-
-The **Available backups** list shows each file with its timestamp, and offers **Restore** and **Delete**. Restoring replaces current preferences and favorites with the chosen backup; a safety backup of the current state is saved automatically before restoring.
+Manual export and import, and the scheduled backups, are documented in [Backup](Backup).
 
 ### Data and Diagnostics
 
