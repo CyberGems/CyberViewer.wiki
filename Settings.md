@@ -13,7 +13,7 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 | Setting | Description |
 |---|---|
 | **Language** | Switch the interface between English and Spanish. |
-| **Opening monitor** | Use the last monitor or force a specific connected display when opening the app. |
+| **Target Monitor** | Use the last monitor or force a specific connected display when opening the app. |
 | **Restore previous session** | Recover the previous tabs, views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
 | **Remember playback state between tabs** | Enabled by default. A playing video, audio track, or YouTube item resumes when you return to its tab; a paused item stays paused. |
 | **When dropping files in the viewer** | Choose whether a drop in the viewer center opens new tabs (default) or replaces the current tab. Drops on the tab strip always open at the release position. |
@@ -21,6 +21,14 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 ---
 
 ## Appearance
+
+### Theme
+
+| Theme | Description |
+|---|---|
+| **CyberViewer** | Dark interface with an accent color (default) |
+| **Gray** | Grayscale only, without color |
+| **Light** | Light interface with an accent color |
 
 ### Accent Color
 
@@ -43,10 +51,10 @@ Choose how transparent pixels are shown:
 
 | Style | Description |
 |---|---|
-| **Auto** (default) | Follows the current theme: dark checkerboard for the CyberViewer and Gray themes, light checkerboard for the Light theme. |
-| **Checker-dark** | Dark checkerboard behind transparent pixels. |
-| **Checker-light** | Light checkerboard behind transparent pixels. |
-| **Solid** | Use a solid background without a checkerboard. |
+| **Auto (follows theme)** (default) | Follows the current theme: dark checkerboard for the CyberViewer and Gray themes, light checkerboard for the Light theme. |
+| **Dark grid** | Dark checkerboard behind transparent pixels. |
+| **Light grid** | Light checkerboard behind transparent pixels. |
+| **No grid** | Use a solid background without a checkerboard. |
 
 Installations updated from earlier versions keep their saved choice; the theme-following Auto style is only the starting point for new and migrated setups.
 
@@ -60,14 +68,16 @@ Enable a subtle outline around the image shown in the viewer.
 
 | Setting | Description |
 |---|---|
-| **Sidebar** | Show the thumbnail panel when the app starts. |
-| **Status bar** | Show image dimensions, file size, zoom, and thumbnail scan status. |
-| **Media type icons in tabs** | Identify images, videos, audio, and YouTube in the tab strip and tab switcher. Enabled by default. |
+| **Sidebar** | Show the thumbnail panel when the app starts. Off by default. |
+| **Status Bar** | Show image dimensions, file size, zoom, and thumbnail scan status. On by default. |
+| **Type icons in tabs** | Identify images, videos, audio, and YouTube in the tab strip and tab switcher. Enabled by default. |
+| **Open new tabs next to the current tab** | Place a new tab beside the active one. Enabled by default. |
+| **Cancel unconfirmed edits when switching tabs** | Discard a pending crop, resize or rotation when you leave the tab. Enabled by default. |
 | **Animated GIFs** | Play animated GIFs in the viewer and thumbnail panel. |
-| **Show filename in fullscreen** | Display the current filename over the image in fullscreen. |
-| **Auto-hide fullscreen filename** | Hide the fullscreen filename after inactivity. |
-| **Auto-hide navigation buttons** | Hide the side navigation buttons after inactivity over the viewer. |
-| **Auto-hide delay** | Set the inactivity delay from 0.5 to 10 seconds. |
+| **Show Filename in Fullscreen** | Display the current filename over the image in fullscreen. |
+| **Auto-hide Fullscreen Filename** | Hide the fullscreen filename after inactivity. |
+| **Auto-hide Nav Buttons** | Hide the side navigation buttons after inactivity over the viewer. |
+| **Auto-hide Delay** | Set the inactivity delay from 0.5 to 10 seconds (2 seconds by default). |
 | **Shortcut button** | Show or hide the quick keyboard shortcut guide in the title bar. |
 | **Disable tooltips** | Hide interface tooltips. |
 | **Double-click action** | Choose fullscreen, toggle zoom, fit to window, original size, or no action. |
@@ -92,7 +102,7 @@ See [Slideshow](Slideshow) for playback controls and keyboard shortcuts.
 | Setting | Description |
 |---|---|
 | **Close to tray** | Keep CyberViewer running in the notification area when the window is closed. |
-| **Close image on tray hide** | Unload the current image when hiding to the tray. It remains available through Recent images. |
+| **Unload Images on Tray Hide** | Unload the current image when hiding to the tray. It remains available through Recent images. |
 | **Recent images in tray** | Show the recent image list in the tray menu. The list can also be cleared here. |
 | **CyberGems Suggestions** | Show other CyberGems suite apps in the tray menu and in the About dialog. |
 | **Auto-start** | Launch CyberViewer with Windows, minimized. |

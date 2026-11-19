@@ -28,6 +28,9 @@ Para cambiarlo, abre **Configuración > Sistema**, haz clic en **Atajo de altern
 | `Ctrl+S` | Abre **Guardar Como** para la imagen actual. |
 | `Ctrl+P` | Abre el panel de Imprimir / Exportar PDF. |
 | `Ctrl+,` | Abre Configuración. |
+| `F1` | Abre el panel Acerca de. |
+| `?` | Muestra u oculta la guía de atajos. |
+| `F4` | Cierra la ventana de CyberViewer. |
 | `Ctrl+F` | Alterna la pantalla completa. |
 | `Intro` / `G` | Alterna la pantalla completa. |
 

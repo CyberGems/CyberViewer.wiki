@@ -30,6 +30,9 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 | `Ctrl+,` | Open Settings. |
 | `Ctrl+F` | Toggle fullscreen. |
 | `Enter` / `G` | Toggle fullscreen. |
+| `F1` | Open the About panel. |
+| `?` | Show or hide the shortcut guide. |
+| `F4` | Close the CyberViewer window. |
 
 ---
 

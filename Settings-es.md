@@ -22,6 +22,14 @@ Abre la configuración desde el botón de engranaje de la barra de título o pul
 
 ## Apariencia
 
+### Tema
+
+| Tema | Descripción |
+|---|---|
+| **CyberViewer** | Interfaz oscura con acento de color (predeterminado) |
+| **Gris** | Solo escala de grises, sin color |
+| **Claro** | Interfaz clara con acento de color |
+
 ### Color de acento
 
 Elige el acento usado en toda la interfaz:
@@ -43,7 +51,7 @@ Elige cómo se muestran los píxeles transparentes:
 
 | Estilo | Descripción |
 |---|---|
-| **Automático** (predeterminado) | Sigue el tema actual: cuadriculado oscuro para los temas CyberViewer y Gris, cuadriculado claro para el tema Claro. |
+| **Automático (según tema)** (predeterminado) | Sigue el tema actual: cuadriculado oscuro para los temas CyberViewer y Gris, cuadriculado claro para el tema Claro. |
 | **Cuadriculado oscuro** | Cuadriculado oscuro tras los píxeles transparentes. |
 | **Cuadriculado claro** | Cuadriculado claro tras los píxeles transparentes. |
 | **Sin cuadriculado** | Fondo sólido sin cuadrícula. |
@@ -60,14 +68,16 @@ Activa un delineado sutil alrededor de la imagen mostrada en el visor.
 
 | Ajuste | Descripción |
 |---|---|
-| **Barra lateral** | Muestra el panel de miniaturas al iniciar la app. |
-| **Barra de estado** | Muestra dimensiones de la imagen, tamaño de archivo, zoom y estado del escaneo de miniaturas. |
-| **Iconos de tipo multimedia en pestañas** | Identifica imágenes, videos, audio y YouTube en la barra de pestañas y en el selector. Activado por defecto. |
+| **Panel Lateral** | Muestra el panel de miniaturas al iniciar la app. Desactivado por defecto. |
+| **Barra de Estado** | Muestra dimensiones de la imagen, tamaño de archivo, zoom y estado del escaneo de miniaturas. Activada por defecto. |
+| **Iconos de tipo en las pestañas** | Identifica imágenes, videos, audio y YouTube en la barra de pestañas y en el selector. Activado por defecto. |
+| **Abrir pestañas nuevas junto a la actual** | Coloca una pestaña nueva al lado de la activa. Activado por defecto. |
+| **Cancelar ediciones sin confirmar al cambiar de pestaña** | Descarta un recorte, redimensionado o rotación pendiente al dejar la pestaña. Activado por defecto. |
 | **GIF animados** | Reproduce GIF animados en el visor y en el panel lateral. |
-| **Mostrar nombre de archivo en pantalla completa** | Muestra el nombre del archivo actual sobre la imagen en pantalla completa. |
-| **Ocultar automáticamente el nombre en pantalla completa** | Oculta el nombre de archivo tras un periodo de inactividad. |
+| **Mostrar nombre en pantalla completa** | Muestra el nombre del archivo actual sobre la imagen en pantalla completa. |
+| **Ocultar nombre en pantalla completa automáticamente** | Oculta el nombre de archivo tras un periodo de inactividad. |
 | **Ocultar botones de navegación** | Oculta los botones laterales de navegación tras un periodo de inactividad sobre el visor. |
-| **Retraso de ocultación** | Ajusta el retraso de inactividad entre 0,5 y 10 segundos. |
+| **Retraso de ocultación** | Ajusta el retraso de inactividad entre 0,5 y 10 segundos (2 segundos por defecto). |
 | **Botón de atajos** | Muestra u oculta la guía rápida de atajos en la barra de título. |
 | **Desactivar tooltips** | Oculta los tooltips de la interfaz. |
 | **Acción del doble clic** | Elige pantalla completa, alternar zoom, ajustar a ventana, tamaño real o ninguna acción. |
@@ -92,7 +102,7 @@ Consulta [Presentación](Slideshow-es) para los controles de reproducción y los
 | Ajuste | Descripción |
 |---|---|
 | **Cerrar a la bandeja** | Mantiene CyberViewer en ejecución en el área de notificaciones al cerrar la ventana. |
-| **Cerrar imagen al ocultar en bandeja** | Descarga la imagen actual al ocultar en la bandeja. Sigue disponible en Imágenes recientes. |
+| **Descargar imágenes al ocultar** | Descarga la imagen actual al ocultar en la bandeja. Sigue disponible en Imágenes recientes. |
 | **Imágenes recientes en bandeja** | Muestra la lista de imágenes recientes en el menú de la bandeja. También se puede borrar desde aquí. |
 | **Sugerencias de CyberGems** | Muestra otras apps de la suite CyberGems en el menú de la bandeja y en el diálogo Acerca de. |
 | **Inicio automático** | Inicia CyberViewer con Windows, minimizado. |
