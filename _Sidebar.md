@@ -5,31 +5,45 @@
 
 ### [Inicio](Home-es)
 
+**Primeros pasos**
 - [¿Cómo se usa CyberViewer?](How-Do-You-Use-es)
+
+**Funciones**
 - [Visualización](Viewing-es)
 - [Edición](Editing-es)
 - [Presentación](Slideshow-es)
 - [Operaciones con archivos](File-Operations-es)
+
+**Configuración**
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Instalación y configuración](Installation-and-Setup-es)
+
+**Referencia**
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
 ### [Home](Home)
 
+**Getting Started**
 - [How Do You Use CyberViewer?](How-Do-You-Use)
+
+**Features**
 - [Viewing](Viewing)
 - [Editing](Editing)
 - [Slideshow](Slideshow)
 - [File Operations](File-Operations)
+
+**Configuration**
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Installation & Setup](Installation-and-Setup)
+
+**Reference**
 - [FAQ](FAQ)
 
 ---
