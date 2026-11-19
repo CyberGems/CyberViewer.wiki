@@ -124,22 +124,7 @@ Al iniciar la instalación se muestra primero el aviso de cambios sin guardar cu
 
 ## Bandeja del sistema
 
-Activa **Configuración > Sistema > Cerrar a la bandeja** para mantener CyberViewer en ejecución en el área de notificaciones cuando se cierra la ventana principal.
-
-Haz clic derecho en el icono de la bandeja para abrir la tarjeta de la bandeja, una ventana emergente anclada que sigue el estilo de la suite. Ofrece:
-
-| Acción | Resultado |
-|---|---|
-| **Fila de estado** | Indica si CyberViewer está en pantalla u oculto en la bandeja. |
-| **Mostrar / Ocultar** | Alterna la ventana principal del visor, con el atajo mostrado al lado. |
-| **Abrir archivo...** | Elige imágenes, videos o audio con el diálogo de apertura. |
-| **Archivos recientes** | Abre uno de los cuatro archivos más recientes, ve los diez con miniaturas o borra la lista. |
-| **Configuración** | Abre la configuración de CyberViewer. |
-| **Ayuda** | Documentación, FAQ, historial de cambios, sitio web, donaciones, Acerca de y controles de actualización. |
-| **Más de CyberGems** | Visita en línea las otras apps de la suite. Se oculta si **Sugerencias de CyberGems** está desactivado. |
-| **Salir** | Cierra CyberViewer por completo. |
-
-La cabecera de la tarjeta abre **Acerca de CyberViewer** y las entradas de archivos recientes muestran una miniatura con la ruta completa en un tooltip. La opción **Cerrar imagen al ocultar en bandeja** descarga la imagen actual pero conserva su ruta en Imágenes recientes. El icono de la bandeja se puede gestionar desde la configuración del área de notificaciones de Windows si está oculto en el desbordamiento.
+Consulta [Bandeja del sistema](System-Tray-es) para la tarjeta de la bandeja, todas las entradas del menú y las opciones asociadas.
 
 ---
 

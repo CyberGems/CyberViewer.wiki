@@ -1,0 +1,56 @@
+[English](System-Tray) · **Español**
+
+# Bandeja del sistema
+
+CyberViewer puede permanecer en el área de notificación para que las imágenes se abran más rápido. Al hacer clic derecho en el icono de la bandeja se abre la tarjeta del tray, un panel anclado con el estilo del suite.
+
+---
+
+## Tarjeta principal
+
+| Elemento | Acción |
+|---|---|
+| **Cabecera** | Abre **Acerca de CyberViewer**. |
+| **Fila de estado** | Indica si CyberViewer está en pantalla o guardado en la bandeja. |
+| **Mostrar / Ocultar** | Alterna la ventana principal del visor. Junto al elemento se muestra el atajo. |
+| **Abrir archivo...** | Elige imágenes, vídeos o audio con el diálogo de apertura. |
+| **Archivos recientes** | Los cuatro archivos más recientes, con miniatura y la ruta completa en una información emergente. |
+| **Ver todos (n)** | Abre un panel con hasta diez archivos recientes. |
+| **Limpiar lista reciente** | Vacía la lista de recientes desde el menú. |
+| **Configuración** | Abre la configuración de CyberViewer. |
+| **Ayuda** | Abre el panel de ayuda. |
+| **Más de CyberGems** | Abre el panel del suite. Se oculta cuando **Sugerencias de CyberGems** está desactivado. |
+| **Salir** | Cierra CyberViewer por completo. |
+
+---
+
+## Ayuda
+
+| Elemento | Acción |
+|---|---|
+| **Fijar icono a la barra de tareas...** | Abre la guía de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
+| **Documentación (Wiki)** | Abre el wiki de CyberViewer. |
+| **Preguntas frecuentes** | Abre las FAQ del wiki. |
+| **Registro de cambios** | Abre la lista de versiones. |
+| **Sitio web** | Abre cybergems.org. |
+| **Donar** | Abre la sección de donaciones del repositorio. |
+| **Acerca de CyberViewer...** | Abre el diálogo Acerca de. |
+| **Buscar actualizaciones** | Busca una versión nueva a petición. |
+
+---
+
+## Comportamiento de la bandeja
+
+- **Cerrar a la bandeja** mantiene CyberViewer en el área de notificación al cerrar la ventana.
+- **Cerrar imagen al ocultar en la bandeja** descarga la imagen actual y conserva su ruta en Imágenes recientes.
+- **Imágenes recientes en la bandeja** controla la lista de recientes del menú y permite vaciarla.
+- La primera vez que cierras la ventana con **Cerrar a la bandeja** desactivado, la app pregunta si minimizar a la bandeja o salir, y puede recordar la respuesta.
+- El icono de la bandeja se puede gestionar desde la configuración del área de notificación de Windows si está oculto en la flecha.
+
+---
+
+## Páginas relacionadas
+
+- [Visualización](Viewing-es) para el flujo de imágenes recientes.
+- [Configuración](Settings-es) para las opciones de bandeja y sistema.
+- [Operaciones con archivos](File-Operations-es) para instancias múltiples y manejo de archivos.
