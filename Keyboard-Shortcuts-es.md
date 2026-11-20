@@ -30,7 +30,9 @@ Para cambiarlo, abre **Configuración > Sistema**, haz clic en **Atajo de altern
 | `Ctrl+,` | Abre Configuración. |
 | `F1` | Abre el panel Acerca de. |
 | `?` | Muestra u oculta la guía de atajos. |
-| `F4` | Cierra la ventana de CyberViewer. |
+| `Win+Abajo` | Minimiza la ventana (gesto de Windows). |
+| `Win+Arriba` | Maximiza o restaura la ventana (gesto de Windows). |
+| `Alt+F4` | Cierra la app, incluso si la X está configurada para ocultarla en la bandeja. |
 | `Ctrl+F` | Alterna la pantalla completa. |
 | `Intro` / `G` | Alterna la pantalla completa. |
 
