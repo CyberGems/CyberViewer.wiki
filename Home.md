@@ -28,6 +28,10 @@ CyberViewer is free and open source under the GPLv3 license. The interface is av
 
 Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF. Videos open through MP4, M4V, WebM, MOV, and MKV files; audio supports MP3, WAV, FLAC, Ogg, Opus, and AAC. Compatibility depends on the codecs inside each file.
 
+### Privacy policy
+
+The full per-app statement, including the list of automatic connections and how to disable them, is in [PRIVACY.md](https://github.com/CyberGems/CyberViewer/blob/main/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+
 ---
 
 ## Getting Started
@@ -84,3 +88,4 @@ If CyberViewer is useful to you, help other people discover it:
   &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberviewer%2F&text=CyberViewer%20%E2%80%94%20free%20%26%20open-source%20desktop%20tool%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Share on Telegram" /></a>
   &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberviewer%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" /></a>
 </p>
+
