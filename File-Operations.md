@@ -17,7 +17,11 @@ Use the **File** menu or the following shortcuts:
 | **Show in Folder** | `W` | Open the current image's location in Windows Explorer. |
 | **Paste image** | `Ctrl+V` | Load an image from the clipboard. |
 
-You can also drag supported files or folders into the viewer. Center drops open files in new tabs by default or can replace the current tab. Dropping on the tab strip opens files at the position where you release them. Recently opened images and folders are available under **File > Recent** and **File > Recent folders**. Each list keeps up to 10 entries, and missing paths are removed when they are selected.
+You can also drag supported files or folders into the viewer.
+
+- Center drops open files in new tabs by default or can replace the current tab.
+- Dropping on the tab strip opens files at the position where you release them.
+- Recently opened images and folders are available under **File > Recent** and **File > Recent folders**. Each list keeps up to 10 entries, and missing paths are removed when they are selected.
 
 See [Viewing](Viewing) for the complete list of supported formats and loading methods.
 

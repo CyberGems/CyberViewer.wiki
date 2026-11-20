@@ -36,7 +36,10 @@ The banner shows the file name and the reason it failed, with two actions:
 - **Locate file** reconnects a tab whose file was moved or renamed by pointing at its new location (shown when the file is missing).
 - **Open another file** opens the file dialog to load something else.
 
-While the banner is up, the action bar, status bar, sidebar, and navigation arrows hide, and pan, zoom, and double-click have no effect because there is no image to act on. The menus and keyboard shortcuts keep working, so Open, Properties, Move to Trash, and Show in Folder remain reachable. Everything returns to normal once the tab shows a valid file again, including an open sidebar panel.
+While the banner is up, the action bar, status bar, sidebar, and navigation arrows hide, and pan, zoom, and double-click have no effect because there is no image to act on.
+
+- The menus and keyboard shortcuts keep working, so Open, Properties, Move to Trash, and Show in Folder remain reachable.
+- Everything returns to normal once the tab shows a valid file again, including an open sidebar panel.
 
 ### Supported Formats
 

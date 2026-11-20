@@ -17,7 +17,11 @@ Usa el menú **Archivo** o los siguientes atajos:
 | **Mostrar en Carpeta** | `W` | Abre la ubicación de la imagen actual en el Explorador de Windows. |
 | **Pegar imagen** | `Ctrl+V` | Carga una imagen desde el portapapeles. |
 
-También puedes arrastrar archivos o carpetas compatibles al visor. Soltar en el centro abre nuevos archivos en pestañas por defecto o puede reemplazar la pestaña actual. Soltar sobre la barra de pestañas abre los archivos en la posición donde los sueltas. Las imágenes y carpetas abiertas recientemente están en **Archivo > Archivos recientes** y **Archivo > Carpetas recientes**. Cada lista conserva hasta 10 entradas y las rutas que ya no existen se eliminan al seleccionarlas.
+También puedes arrastrar archivos o carpetas compatibles al visor.
+
+- Soltar en el centro abre nuevos archivos en pestañas por defecto o puede reemplazar la pestaña actual.
+- Soltar sobre la barra de pestañas abre los archivos en la posición donde los sueltas.
+- Las imágenes y carpetas abiertas recientemente están en **Archivo > Archivos recientes** y **Archivo > Carpetas recientes**. Cada lista conserva hasta 10 entradas y las rutas que ya no existen se eliminan al seleccionarlas.
 
 Consulta [Visualización](Viewing-es) para la lista completa de formatos compatibles y métodos de apertura.
 

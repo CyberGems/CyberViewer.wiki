@@ -36,7 +36,10 @@ El banner muestra el nombre del archivo y el motivo del fallo, con dos acciones:
 - **Localizar archivo** reconecta una pestaña cuyo archivo se movió o renombró, apuntando a su nueva ubicación (se muestra cuando el archivo falta).
 - **Abrir otro archivo** abre el diálogo de archivos para cargar otra cosa.
 
-Mientras el banner está visible, la barra de acciones, la de estado, la barra lateral y las flechas de navegación se ocultan, y el paneo, el zoom y el doble clic no tienen efecto porque no hay imagen que tratar. Los menús y los atajos de teclado siguen funcionando, así que Abrir, Propiedades, Mover a la Papelera y Mostrar en Carpeta siguen al alcance. Todo vuelve a la normalidad cuando la pestaña muestra un archivo válido de nuevo, incluido un panel de barra lateral que estuviera abierto.
+Mientras el banner está visible, la barra de acciones, la de estado, la barra lateral y las flechas de navegación se ocultan, y el paneo, el zoom y el doble clic no tienen efecto porque no hay imagen que tratar.
+
+- Los menús y los atajos de teclado siguen funcionando, así que Abrir, Propiedades, Mover a la Papelera y Mostrar en Carpeta siguen al alcance.
+- Todo vuelve a la normalidad cuando la pestaña muestra un archivo válido de nuevo, incluido un panel de barra lateral que estuviera abierto.
 
 ### Formatos compatibles
 
