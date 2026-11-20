@@ -116,7 +116,11 @@ La fila **Atajo de alternar** incluye dos botones con icono: el borrador limpia 
 
 ### Asociaciones de archivos
 
-El panel **Asociaciones de archivos** muestra el visor actual de cada formato compatible de imagen, video y audio, leyendo el registro de Windows en vivo. Los formatos donde CyberViewer es el visor predeterminado aparecen resaltados; el panel es de solo lectura —Windows gestiona la elección real— y los botones de abajo abren la configuración de aplicaciones predeterminadas de Windows o actualizan el estado. El instalador ofrece casillas independientes de visor predeterminado para imágenes, videos y audio.
+El panel **Asociaciones de archivos** muestra el visor actual de cada formato compatible de imagen, video y audio, leyendo el registro de Windows en vivo. Los formatos donde CyberViewer es el visor predeterminado aparecen resaltados.
+
+- El panel es de solo lectura; Windows gestiona la elección real.
+- Los botones de abajo abren la configuración de aplicaciones predeterminadas de Windows o actualizan el estado.
+- El instalador ofrece casillas independientes de visor predeterminado para imágenes, videos y audio.
 
 La primera vez que cierras la ventana con **Cerrar a la bandeja** desactivado, CyberViewer pregunta qué hacer: **Minimizar a la bandeja** mantiene la app en segundo plano para que las imágenes abran antes y **Salir** la cierra por completo. Marcar **Recordar mi elección** guarda la respuesta para que los cierres futuros la sigan sin preguntar; si no, la pregunta vuelve a aparecer en el siguiente cierre.
 

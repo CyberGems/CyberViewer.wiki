@@ -116,7 +116,11 @@ The **Toggle hotkey** row includes two icon buttons: the eraser clears the short
 
 ### File Associations
 
-The **File associations** panel shows the current viewer for every supported image, video, and audio format, read live from the Windows registry. Formats where CyberViewer is the default viewer are highlighted; the panel is read-only — Windows manages the actual choice — and the buttons below it open the Windows default-apps settings or refresh the status. The installer offers independent default-viewer checkboxes for images, videos, and audio.
+The **File associations** panel shows the current viewer for every supported image, video, and audio format, read live from the Windows registry. Formats where CyberViewer is the default viewer are highlighted.
+
+- The panel is read-only; Windows manages the actual choice.
+- The buttons below it open the Windows default-apps settings or refresh the status.
+- The installer offers independent default-viewer checkboxes for images, videos, and audio.
 
 The first time you close the window while **Close to tray** is disabled, CyberViewer asks what to do: **Minimize to tray** keeps the app in the background so images open faster, and **Quit** closes it completely. Marking **Remember my choice** saves the answer so future closes follow it without asking; otherwise the question appears again on the next close.
 
