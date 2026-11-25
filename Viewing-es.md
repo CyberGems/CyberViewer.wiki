@@ -135,7 +135,7 @@ Los atajos de teclado para video están en [Atajos de teclado](Keyboard-Shortcut
 
 ## Reproducir audio
 
-CyberViewer reproduce archivos MP3, WAV, FLAC, Ogg Vorbis, Opus y AAC sin conversión. Es posible que no se admitan perfiles de códec inusuales dentro de estos contenedores.
+CyberViewer reproduce archivos MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC y M4A sin conversión. Es posible que no se admitan perfiles de códec inusuales dentro de estos contenedores.
 
 - El audio comparte los controles del reproductor de video, los atajos de teclado, el volumen, el loop y la velocidad.
 - Anterior y Siguiente se mantienen entre archivos de audio y reemplazan la pestaña actual por defecto; usa el menú del reproductor para abrir las pistas vecinas en pestañas nuevas.

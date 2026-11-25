@@ -135,7 +135,7 @@ Video keyboard shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 ## Playing Audio
 
-CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, and AAC files without conversion. Unusual codec profiles inside these containers may not be supported.
+CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC, and M4A files without conversion. Unusual codec profiles inside these containers may not be supported.
 
 - Audio shares the video player controls, keyboard shortcuts, volume, loop, and speed settings.
 - Previous and next stay within audio files and replace the current tab by default; use the player menu to open neighboring tracks in new tabs.

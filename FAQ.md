@@ -22,7 +22,7 @@ CyberViewer supports JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF.
 
 ### Can I play videos or music?
 
-Yes. Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, Opus, AAC) play in media tabs with the same playback controls, and YouTube videos or playlists open from **File > Open YouTube link** (`Ctrl+L`). See [Playing Videos](Viewing#playing-videos) and [Playing Audio](Viewing#playing-audio) in [Viewing](Viewing).
+Yes. Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) play in media tabs with the same playback controls, and YouTube videos or playlists open from **File > Open YouTube link** (`Ctrl+L`). See [Playing Videos](Viewing#playing-videos) and [Playing Audio](Viewing#playing-audio) in [Viewing](Viewing).
 
 ### Can I use CyberViewer as my default image viewer?
 

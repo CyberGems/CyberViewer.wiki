@@ -22,7 +22,7 @@ CyberViewer admite JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO y AVIF.
 
 ### ¿Puedo reproducir videos o música?
 
-Sí. El video local (MP4, M4V, WebM, MOV, MKV) y el audio (MP3, WAV, FLAC, Ogg, Opus, AAC) se reproducen en pestañas multimedia con los mismos controles, y los videos o playlists de YouTube se abren desde **Archivo > Abrir enlace de YouTube** (`Ctrl+L`). Consulta [Reproducir videos](Viewing-es#reproducir-videos) y [Reproducir audio](Viewing-es#reproducir-audio) en [Visualización](Viewing-es).
+Sí. El video local (MP4, M4V, WebM, MOV, MKV) y el audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) se reproducen en pestañas multimedia con los mismos controles, y los videos o playlists de YouTube se abren desde **Archivo > Abrir enlace de YouTube** (`Ctrl+L`). Consulta [Reproducir videos](Viewing-es#reproducir-videos) y [Reproducir audio](Viewing-es#reproducir-audio) en [Visualización](Viewing-es).
 
 ### ¿Puedo usar CyberViewer como visor de imágenes predeterminado?
 

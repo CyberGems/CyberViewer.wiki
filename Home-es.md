@@ -19,14 +19,14 @@ CyberViewer es software libre y de código abierto bajo la licencia GPLv3. La in
 | Área | Qué ofrece CyberViewer |
 |---|---|
 | **Visualización** | Carga rápida de imágenes, navegación por pestañas con restauración opcional de la sesión, exploración de carpetas, miniaturas, zoom, desplazamiento, pantalla completa, reproducción de GIF animados y compatibilidad con AVIF |
-| **Reproducción multimedia** | Video local (MP4, M4V, WebM, MOV, MKV) y audio (MP3, WAV, FLAC, Ogg, Opus, AAC) con controles compartidos y visualizaciones reactivas, además de videos y playlists de YouTube en un reproductor aislado |
+| **Reproducción multimedia** | Video local (MP4, M4V, WebM, MOV, MKV) y audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) con controles compartidos y visualizaciones reactivas, además de videos y playlists de YouTube en un reproductor aislado |
 | **Edición** | Rotar, recortar, redimensionar, voltear, brillo, contraste, saturación, desenfoque, escala de grises e invertir |
 | **Presentaciones** | Controles de presentación, intervalos de 2 / 3 / 5 / 10 s, modo loop e inicio opcional en pantalla completa |
 | **Flujo de archivos** | Guardar, Guardar Como, copiar al portapapeles, rutas de archivos, Papelera de reciclaje, exportar a PDF, imprimir, favoritos, historial reciente y estilos de fondo de pantalla |
 | **Integración con Windows** | Bandeja del sistema, imágenes recientes en la bandeja, inicio automático, atajo global configurable, menú contextual del Explorador, asociaciones de archivos con un panel de estado por formato y copias de seguridad automáticas programadas |
 | **Personalización** | Temas de apariencia (oscuro, gris y claro), colores de acento, fondos de transparencia que siguen al tema, visibilidad de la interfaz, comportamiento en pantalla completa y respaldo de la configuración |
 
-Los formatos de imagen compatibles son JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO y AVIF. Los videos se abren desde archivos MP4, M4V, WebM, MOV y MKV; el audio admite MP3, WAV, FLAC, Ogg, Opus y AAC. La compatibilidad depende de los códecs dentro de cada archivo.
+Los formatos de imagen compatibles son JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO y AVIF. Los videos se abren desde archivos MP4, M4V, WebM, MOV y MKV; el audio admite MP3, WAV, FLAC, Ogg, OGA, Opus, AAC y M4A. La compatibilidad depende de los códecs dentro de cada archivo.
 
 ### Política de privacidad
 
