@@ -15,7 +15,7 @@ Abre la configuración desde el botón de engranaje de la barra de título o pul
 | **Idioma** | Cambia la interfaz entre inglés y español. |
 | **Monitor de apertura** | Usa el último monitor o fuerza una pantalla conectada concreta al abrir la app. |
 | **Restaurar sesión anterior** | Recupera las pestañas, las vistas y las rotaciones pendientes al iniciar CyberViewer. Consulta [Visualización](Viewing-es). |
-| **Recordar el estado de reproducción entre pestañas** | Activado por defecto. Un video, una pista de audio o un elemento de YouTube en reproducción continúa al volver a su pestaña; uno pausado sigue pausado. |
+| **Recordar el estado de reproducción entre pestañas** | Activado por defecto. Un video, una pista de audio o un elemento de YouTube en reproducción continúa al volver a su pestaña; uno pausado sigue pausado. Con esta opción desactivada, al volver a una pestaña el medio siempre queda pausado. |
 | **Al soltar archivos en el visor** | Decide si soltar en el centro abre nuevas pestañas (predeterminado) o reemplaza la pestaña actual. Soltar sobre la barra de pestañas siempre abre en la posición donde se suelta. |
 
 ---
@@ -148,4 +148,6 @@ La exportación e importación manual, y las copias programadas, están document
 
 ## Actualizaciones
 
-La preferencia de actualizaciones está en el panel **Acerca de**, no en Configuración. **Buscar actualizaciones al iniciar** controla si CyberViewer comprueba una versión nueva al arrancar. También puedes iniciar la comprobación manualmente desde **Ayuda > Buscar actualizaciones**.
+**Avisos de actualización** está en la pestaña Sistema. Controla si CyberViewer busca una versión nueva al arrancar y muestra el aviso de actualización por sí solo.
+
+Cuando hay una actualización disponible, aparece un botón en la barra de título que abre la tarjeta de actualización. La tarjeta lista las notas de la versión en tu idioma y ofrece **Actualizar ahora**, **Descargar en segundo plano**, **Omitir versión** y **Más tarde**, según la etapa. Una comprobación manual desde **Ayuda > Buscar actualizaciones** o **Acerca de > Buscar actualizaciones** siempre informa su resultado, incluso con los avisos desactivados.

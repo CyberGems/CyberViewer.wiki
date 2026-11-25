@@ -113,10 +113,10 @@ Abre **Configuración > Sistema > Inicio automático** para iniciar CyberViewer 
 
 Las compilaciones NSIS instaladas usan el canal de actualizaciones de GitHub Releases:
 
-1. CyberViewer comprueba si hay una versión nueva al iniciar cuando **Buscar actualizaciones al iniciar** está activado en **Acerca de**.
+1. CyberViewer comprueba si hay una versión nueva al iniciar cuando **Avisos de actualización** está activado en **Configuración > Sistema** (viene activado por defecto).
 2. También puedes elegir **Ayuda > Buscar actualizaciones** o usar **Acerca de > Buscar actualizaciones**.
-3. Si hay una actualización disponible, elige **Descargar actualización**.
-4. Cuando la descarga esté lista, elige **Reiniciar y actualizar**.
+3. Si hay una actualización disponible, aparece un botón en la barra de título. Ábrelo para leer las notas de la versión y elige **Actualizar ahora**, o **Descargar en segundo plano** para seguir trabajando.
+4. Cuando la descarga esté lista, elige **Reiniciar para actualizar**.
 
 Al iniciar la instalación se muestra primero el aviso de cambios sin guardar cuando quedan rotaciones o imágenes pegadas pendientes: cancela para seguir trabajando o descarta para cerrar e instalar. La descarga y la instalación siempre las solicita el usuario. Las versiones portables no pueden actualizarse por sí mismas desde la app, así que descarga un ejecutable portable nuevo desde Releases.
 

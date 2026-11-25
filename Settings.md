@@ -15,7 +15,7 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 | **Language** | Switch the interface between English and Spanish. |
 | **Target Monitor** | Use the last monitor or force a specific connected display when opening the app. |
 | **Restore previous session** | Recover the previous tabs, views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
-| **Remember playback state between tabs** | Enabled by default. A playing video, audio track, or YouTube item resumes when you return to its tab; a paused item stays paused. |
+| **Remember playback state between tabs** | Enabled by default. A playing video, audio track, or YouTube item resumes when you return to its tab; a paused item stays paused. With this option off, returning to a tab always leaves the media paused. |
 | **When dropping files in the viewer** | Choose whether a drop in the viewer center opens new tabs (default) or replaces the current tab. Drops on the tab strip always open at the release position. |
 
 ---
@@ -148,4 +148,6 @@ Manual export and import, and the scheduled backups, are documented in [Backup](
 
 ## Updates
 
-The update preference is located in the **About** panel rather than Settings. **Check for updates on startup** controls whether CyberViewer checks for a new version when it launches. You can also start a check manually from **Help > Check for updates**.
+**Update notifications** lives on the System tab. It controls whether CyberViewer checks for a new version at launch and shows the update notice on its own.
+
+When an update is available, a button appears in the title bar and opens the update card. The card lists the release notes for your language and offers **Update now**, **Download in background**, **Skip version** and **Later**, depending on the stage. A manual check from **Help > Check for updates** or **About > Check for Updates** always reports its result, even with notifications off.
