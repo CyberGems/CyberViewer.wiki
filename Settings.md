@@ -150,4 +150,6 @@ Manual export and import, and the scheduled backups, are documented in [Backup](
 
 **Update notifications** lives on the System tab. It controls whether CyberViewer checks for a new version at launch and shows the update notice on its own.
 
-When an update is available, a button appears in the title bar and opens the update card. The card lists the release notes for your language and offers **Update now**, **Download in background**, **Skip version** and **Later**, depending on the stage. A manual check from **Help > Check for updates** or **About > Check for Updates** always reports its result, even with notifications off.
+When an update is available, a button appears in the title bar and opens the update card. The card lists the release notes for your language and offers **Update now**, **Download in background**, **Skip version** and **Later**, depending on the stage.
+
+A manual check from **Help > Check for updates** or **About > Check for Updates** always reports its result, even with notifications off.

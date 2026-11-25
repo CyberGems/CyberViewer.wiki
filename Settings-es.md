@@ -150,4 +150,6 @@ La exportación e importación manual, y las copias programadas, están document
 
 **Avisos de actualización** está en la pestaña Sistema. Controla si CyberViewer busca una versión nueva al arrancar y muestra el aviso de actualización por sí solo.
 
-Cuando hay una actualización disponible, aparece un botón en la barra de título que abre la tarjeta de actualización. La tarjeta lista las notas de la versión en tu idioma y ofrece **Actualizar ahora**, **Descargar en segundo plano**, **Omitir versión** y **Más tarde**, según la etapa. Una comprobación manual desde **Ayuda > Buscar actualizaciones** o **Acerca de > Buscar actualizaciones** siempre informa su resultado, incluso con los avisos desactivados.
+Cuando hay una actualización disponible, aparece un botón en la barra de título que abre la tarjeta de actualización. La tarjeta lista las notas de la versión en tu idioma y ofrece **Actualizar ahora**, **Descargar en segundo plano**, **Omitir versión** y **Más tarde**, según la etapa.
+
+Una comprobación manual desde **Ayuda > Buscar actualizaciones** o **Acerca de > Buscar actualizaciones** siempre informa su resultado, incluso con los avisos desactivados.
