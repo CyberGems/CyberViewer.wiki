@@ -13,7 +13,7 @@ Usa el menú **Archivo** o los siguientes atajos:
 | Acción | Atajo | Resultado |
 |---|---|---|
 | **Abrir imagen** | `Ctrl+O` | Elige un archivo de imagen compatible. |
-| **Abrir carpeta** | `Ctrl+Shift+F` | Elige una carpeta y carga sus imágenes en orden natural. |
+| **Abrir carpeta** | `Alt+O` | Elige una carpeta y carga sus imágenes en orden natural. |
 | **Mostrar en Carpeta** | `W` | Abre la ubicación de la imagen actual en el Explorador de Windows. |
 | **Pegar imagen** | `Ctrl+V` | Carga una imagen desde el portapapeles. |
 

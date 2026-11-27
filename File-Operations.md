@@ -13,7 +13,7 @@ Use the **File** menu or the following shortcuts:
 | Action | Shortcut | Result |
 |---|---|---|
 | **Open image** | `Ctrl+O` | Choose one supported image file. |
-| **Open folder** | `Ctrl+Shift+F` | Choose a folder and load its images in natural order. |
+| **Open folder** | `Alt+O` | Choose a folder and load its images in natural order. |
 | **Show in Folder** | `W` | Open the current image's location in Windows Explorer. |
 | **Paste image** | `Ctrl+V` | Load an image from the clipboard. |
 
