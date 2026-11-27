@@ -6,7 +6,7 @@ Esta página recoge los atajos de teclado disponibles en CyberViewer. Los atajos
 
 ---
 
-**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que los usuarios de Windows ya conocen: las de pestañas, **Ctrl+Mayús+Tab** para retroceder y **Ctrl+Mayús+T** para reabrir una pestaña cerrada.
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que los usuarios de Windows ya conocen: las de pestañas, **Ctrl+Mayús+Tab** para retroceder y **Ctrl+Mayús+T** para reabrir una pestaña cerrada, y **Ctrl+Mayús+I** para las herramientas de desarrollo.
 
 ## Atajo global de ventana
 
@@ -25,7 +25,7 @@ Para cambiarlo, abre **Configuración > Sistema**, haz clic en **Atajo de altern
 | Atajo | Acción |
 |---|---|
 | `Ctrl+O` | Abre imágenes, videos o audio. |
-| `Ctrl+Shift+F` | Abre una carpeta. |
+| `Alt+O` | Abre una carpeta. |
 | `Ctrl+L` | Abre el diálogo de enlace de YouTube. |
 | `Ctrl+S` | Abre **Guardar Como** para la imagen actual. |
 | `Ctrl+P` | Abre el panel de Imprimir / Exportar PDF. |

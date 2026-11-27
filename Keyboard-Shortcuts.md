@@ -6,7 +6,7 @@ This page lists the keyboard shortcuts available in CyberViewer. Shortcuts that 
 
 ---
 
-**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows users already know: the tab combinations, **Ctrl+Shift+Tab** to step back and **Ctrl+Shift+T** to reopen a closed tab.
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows users already know: the tab combinations, **Ctrl+Shift+Tab** to step back and **Ctrl+Shift+T** to reopen a closed tab, and **Ctrl+Shift+I** for the developer tools.
 
 ## Global Window Shortcut
 
@@ -25,7 +25,7 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 | Shortcut | Action |
 |---|---|
 | `Ctrl+O` | Open images, videos, or audio. |
-| `Ctrl+Shift+F` | Open a folder. |
+| `Alt+O` | Open a folder. |
 | `Ctrl+L` | Open the YouTube link dialog. |
 | `Ctrl+S` | Open **Save As** for the current image. |
 | `Ctrl+P` | Open the Print / Export PDF panel. |
