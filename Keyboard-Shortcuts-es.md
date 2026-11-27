@@ -55,7 +55,7 @@ Para cambiarlo, abre **Configuración > Sistema**, haz clic en **Atajo de altern
 |---|---|
 | `→` / `↓` | Muestra la imagen siguiente. |
 | `←` / `↑` / `Retroceso` | Muestra la imagen anterior. |
-| `Espacio` | Muestra la imagen siguiente en la vista normal, reproduce o pausa un video, y pausa o reanuda una presentación. |
+| `Espacio` | Muestra la imagen siguiente en la vista normal, reproduce o pausa un video o una pista de audio, y pausa o reanuda una presentación. |
 | `B` o `0` | Ajusta la imagen a la ventana. |
 | `A` | Muestra la imagen a su tamaño original (1:1). |
 | `+` / `=` | Amplía. |
@@ -107,17 +107,19 @@ Cuando hay una vista previa de rotación pendiente, `Intro` la guarda y `Escape`
 
 ---
 
-## Reproducción de video
+## Reproducción de video y audio
 
-Estos atajos se aplican mientras un video local es la pestaña activa:
+Estos atajos se aplican mientras un video local o una pista de audio es la pestaña activa:
 
 | Atajo | Acción |
 |---|---|
-| `Espacio` | Reproduce o pausa el video. |
+| `Espacio` | Reproduce o pausa el video o la pista de audio. |
 | `←` / `→` | Salta 5 segundos atrás o adelante. |
 | `M` | Silencia o activa el sonido. |
 | `>` / `<` | Aumenta o reduce la velocidad de reproducción en pasos de 0,05 (0,25×–3×). |
 | `↑` / `↓` | Navega al archivo anterior o siguiente. |
+| `V` | Muestra la visualización de audio siguiente. |
+| `Shift+V` | Muestra la visualización de audio anterior. |
 | `Ctrl+F` | Entra en pantalla completa nativa con el fotograma completo ajustado a la pantalla. |
 | `Escape` | Vuelve a la ventana, o cierra primero el menú de reproducción. |
 

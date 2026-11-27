@@ -76,6 +76,10 @@ The thumbnail sidebar provides:
 - Priority loading for the active image.
 - A radar-style scan indicator with progress.
 - Background scanning that pauses briefly while you interact with the canvas.
+- A file name under every preview. A name that does not fit scrolls while hovered; reduced-motion preferences disable that scrolling.
+- **Compact Sidebar Cards**, available in **Settings > Interface** and the thumbnail context menu, hides the name strips so more files fit. Hovering a card reveals its full name.
+- **Remember the sidebar state per tab**, enabled by default in **Settings > Interface**, keeps each tab's panel open or closed and avoids unnecessary folder scans.
+- Sliding open and closed transitions. Tabs whose sidebar is collapsed carry a marker with an explanatory tooltip.
 - A Favorites filter for showing only marked images.
 - A visibility toggle in the interface and View menu.
 
@@ -129,7 +133,7 @@ Videos play in the same window with compact overlay controls that hide during pl
 - Hovering the seek bar shows a timestamp and a frame preview.
 - Loop, volume, mute, speed, and autoplay preferences persist between sessions.
 
-Video keyboard shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
+Video and audio keyboard shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 ---
 
@@ -137,9 +141,13 @@ Video keyboard shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 
 CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC, and M4A files without conversion. Unusual codec profiles inside these containers may not be supported.
 
-- Audio shares the video player controls, keyboard shortcuts, volume, loop, and speed settings.
+- The seek bar shows the waveform of the whole track, decoded once from the file, with the played part highlighted and a playhead marking the position. Hovering the bar shows the timestamp at that position.
+- Tracks over 160 MB keep the plain bar. The decoded shape is cached per file, so returning to a track redraws it instantly.
+- Audio shares the video player controls, keyboard shortcuts, volume, loop, and speed settings. The transport stays visible in windowed mode; only fullscreen auto-hides it.
 - Previous and next stay within audio files and replace the current tab by default; use the player menu to open neighboring tracks in new tabs.
-- Choose a reactive visualization style in the player menu. The selected style is remembered, and visuals stop drawing while hidden.
+- Title, artist, or album tags replace the file name in the caption and show the available details. Embedded cover art appears beside the caption and on sidebar cards, including art found during background scans. Tags are read after playback starts so they do not delay it.
+- Choose Spectrum, Oscilloscope, Waveform, Radial, Particles, Aurora, Tunnel, Terrain, Helix, Matrix, Fireworks, or Effects off. The arrows beside the picker, `V`, and `Shift+V`, step through the styles; the selection is remembered.
+- Waveform scrolls an editor-style envelope of RMS body and peak caps around a centre axis. Visuals react to the track, stop drawing while hidden, and remain static when reduced motion is enabled.
 
 ---
 
@@ -302,6 +310,7 @@ Choose **Open YouTube link** in the main menu or press `Ctrl+L` to paste a video
 - Window bounds are clamped to the selected display's work area.
 - DPI-inflated saved sizes are corrected automatically.
 - Normal window position and size are remembered per display.
+- Hover the title-bar filename to see its full path, even while the window is unfocused.
 
 ---
 

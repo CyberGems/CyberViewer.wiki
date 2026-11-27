@@ -69,6 +69,8 @@ Activa un delineado sutil alrededor de la imagen mostrada en el visor.
 | Ajuste | Descripción |
 |---|---|
 | **Panel Lateral** | Muestra el panel de miniaturas al iniciar la app. Desactivado por defecto. |
+| **Mantener el estado del panel por pestaña** | Activado por defecto. Cada pestaña recuerda si el panel está abierto o cerrado, evitando escaneos innecesarios. |
+| **Tarjetas compactas en la barra lateral** | Oculta la franja del nombre para que quepan más archivos; al pasar el cursor aparece el nombre completo. |
 | **Barra de Estado** | Muestra dimensiones de la imagen, tamaño de archivo, zoom y estado del escaneo de miniaturas. Activada por defecto. |
 | **Iconos de tipo en las pestañas** | Identifica imágenes, videos, audio y YouTube en la barra de pestañas y en el selector. Activado por defecto. |
 | **Abrir pestañas nuevas junto a la actual** | Coloca una pestaña nueva al lado de la activa. Activado por defecto. |

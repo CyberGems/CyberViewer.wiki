@@ -57,9 +57,11 @@ Use **File > Copy image**, the toolbar copy button, or `Ctrl+C` to place the cur
 
 Use the top-level **Paste image** command or `Ctrl+V` to load an image from the clipboard. When the clipboard holds no image but a YouTube link, `Ctrl+V` opens the link in the YouTube viewer instead. The pasted image starts a temporary one-image session. It receives a local path when an edit is saved, and it can also be exported or copied like any other loaded image.
 
-### Copy Path
+### Copy Name and Path
 
-For a disk-backed image, right-click it and choose **Copy image path**. The **Properties** panel is also available for images, local videos, audio tracks, and YouTube videos or playlists. It shows relevant file or media details, a local video frame or YouTube thumbnail when available, and copy actions for the source path or link and a concise summary.
+Image, local video, and audio context menus offer **Copy File Name**. Disk-backed image menus use **Copy Image Path**; video and audio menus use **Copy File Path**.
+
+The **Properties** panel is also available for images, local videos, audio tracks, and YouTube videos or playlists. It shows relevant file or media details, a local video frame or YouTube thumbnail when available, and copy actions for the source path or link and a concise summary.
 
 ---
 

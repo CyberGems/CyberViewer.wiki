@@ -69,6 +69,8 @@ Enable a subtle outline around the image shown in the viewer.
 | Setting | Description |
 |---|---|
 | **Sidebar** | Show the thumbnail panel when the app starts. Off by default. |
+| **Remember the sidebar state per tab** | Enabled by default. Each tab remembers whether the panel is open or closed, avoiding unwanted folder scans. |
+| **Compact Sidebar Cards** | Hide name strips so more files fit; hovering reveals the full name. |
 | **Status Bar** | Show image dimensions, file size, zoom, and thumbnail scan status. On by default. |
 | **Type icons in tabs** | Identify images, videos, audio, and YouTube in the tab strip and tab switcher. Enabled by default. |
 | **Open new tabs next to the current tab** | Place a new tab beside the active one. Enabled by default. |

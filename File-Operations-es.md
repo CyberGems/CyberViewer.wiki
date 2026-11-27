@@ -57,9 +57,11 @@ Usa **Archivo > Copiar imagen**, el botón de copiar de la barra o `Ctrl+C` para
 
 Usa el comando de primer nivel **Pegar imagen** o `Ctrl+V` para cargar una imagen desde el portapapeles. Cuando el portapapeles no contiene una imagen pero sí un enlace de YouTube, `Ctrl+V` abre el enlace en el visor de YouTube. La imagen pegada inicia una sesión temporal de una sola imagen. Recibe una ruta local cuando se guarda una edición y también se puede exportar o copiar como cualquier otra imagen cargada.
 
-### Copiar ruta
+### Copiar nombre y ruta
 
-Para una imagen con archivo en disco, haz clic derecho y elige **Copiar ruta de la imagen**. El panel **Propiedades** también está disponible para imágenes, videos locales, pistas de audio y videos o playlists de YouTube. Muestra los detalles relevantes del archivo o multimedia, un fotograma de video local o la miniatura de YouTube cuando están disponibles, y acciones para copiar la ruta o el enlace de origen y un resumen conciso.
+Los menús contextuales de imágenes, videos locales y audio ofrecen **Copiar nombre del archivo**. Los menús de imágenes con archivo en disco usan **Copiar ruta de la imagen**; los de video y audio usan **Copiar ruta del archivo**.
+
+El panel **Propiedades** también está disponible para imágenes, videos locales, pistas de audio y videos o playlists de YouTube. Muestra los detalles relevantes del archivo o multimedia, un fotograma de video local o la miniatura de YouTube cuando están disponibles, y acciones para copiar la ruta o el enlace de origen y un resumen conciso.
 
 ---
 

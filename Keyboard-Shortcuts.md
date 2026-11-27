@@ -55,7 +55,7 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 |---|---|
 | `Right Arrow` / `Down Arrow` | Show the next image. |
 | `Left Arrow` / `Up Arrow` / `Backspace` | Show the previous image. |
-| `Space` | Show the next image during normal viewing, play or pause a video, and pause or resume a slideshow. |
+| `Space` | Show the next image during normal viewing, play or pause a video or audio track, and pause or resume a slideshow. |
 | `B` or `0` | Fit the image to the window. |
 | `A` | Show the image at its original size (1:1). |
 | `+` / `=` | Zoom in. |
@@ -107,17 +107,19 @@ When a rotation preview is pending, `Enter` saves it and `Escape` discards it. W
 
 ---
 
-## Video Playback
+## Video and Audio Playback
 
-These shortcuts apply while a local video is the active tab:
+These shortcuts apply while a local video or audio track is the active tab:
 
 | Shortcut | Action |
 |---|---|
-| `Space` | Play or pause the video. |
+| `Space` | Play or pause the video or audio track. |
 | `Left Arrow` / `Right Arrow` | Skip 5 seconds backward or forward. |
 | `M` | Mute or unmute. |
 | `>` / `<` | Increase or decrease the playback speed in 0.05 steps (0.25×–3×). |
 | `Up Arrow` / `Down Arrow` | Navigate to the previous or next file. |
+| `V` | Show the next audio visualization. |
+| `Shift+V` | Show the previous audio visualization. |
 | `Ctrl+F` | Enter native fullscreen with the complete frame fitted to the screen. |
 | `Escape` | Return to the window, or close the playback menu first. |
 

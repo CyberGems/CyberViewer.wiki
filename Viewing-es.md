@@ -76,6 +76,10 @@ La barra lateral de miniaturas ofrece:
 - Carga prioritaria de la imagen activa.
 - Un indicador de escaneo estilo radar con progreso.
 - Escaneo en segundo plano que se pausa brevemente mientras interactúas con el lienzo.
+- El nombre del archivo bajo cada vista previa. Si no cabe, se desplaza al pasar el cursor; la preferencia de movimiento reducido desactiva ese desplazamiento.
+- **Tarjetas compactas en la barra lateral**, disponible en **Configuración > Interfaz** y en el menú contextual de una miniatura, oculta las franjas de nombre para que quepan más archivos. Al pasar el cursor sobre una tarjeta aparece su nombre completo.
+- **Mantener el estado del panel por pestaña**, activado por defecto en **Configuración > Interfaz**, conserva el panel abierto o cerrado en cada pestaña y evita escaneos innecesarios.
+- Transiciones deslizantes al abrir y cerrar. Las pestañas con la barra lateral cerrada llevan un marcador con un tooltip explicativo.
 - Un filtro de Favoritos para mostrar solo las imágenes marcadas.
 - Un interruptor de visibilidad en la interfaz y en el menú Vista.
 
@@ -129,7 +133,7 @@ Los videos se reproducen en la misma ventana con controles compactos superpuesto
 - Al pasar el puntero por la barra de progreso se muestra la marca de tiempo y una vista previa del fotograma.
 - Las preferencias de loop, volumen, silencio, velocidad y reproducción automática se conservan entre sesiones.
 
-Los atajos de teclado para video están en [Atajos de teclado](Keyboard-Shortcuts-es).
+Los atajos de teclado para video y audio están en [Atajos de teclado](Keyboard-Shortcuts-es).
 
 ---
 
@@ -137,9 +141,13 @@ Los atajos de teclado para video están en [Atajos de teclado](Keyboard-Shortcut
 
 CyberViewer reproduce archivos MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC y M4A sin conversión. Es posible que no se admitan perfiles de códec inusuales dentro de estos contenedores.
 
-- El audio comparte los controles del reproductor de video, los atajos de teclado, el volumen, el loop y la velocidad.
+- La barra de progreso muestra la forma de onda de toda la pista, decodificada una vez desde el archivo, con la parte reproducida resaltada y un cursor que marca la posición. Al pasar el cursor aparece la marca de tiempo de esa posición.
+- Las pistas de más de 160 MB conservan la barra simple. La forma decodificada se guarda por archivo, así que volver a una pista la redibuja al instante.
+- El audio comparte los controles del reproductor de video, los atajos de teclado, el volumen, el loop y la velocidad. Los controles permanecen visibles en modo ventana; solo se ocultan automáticamente en pantalla completa.
 - Anterior y Siguiente se mantienen entre archivos de audio y reemplazan la pestaña actual por defecto; usa el menú del reproductor para abrir las pistas vecinas en pestañas nuevas.
-- Elige un estilo de visualización reactiva en el menú del reproductor. El estilo elegido se recuerda y las visualizaciones dejan de dibujarse mientras la app está oculta.
+- Las etiquetas de título, artista o álbum sustituyen el nombre del archivo en el rótulo y muestran los detalles disponibles. La carátula integrada aparece junto al rótulo y en las tarjetas de la barra lateral, incluida la encontrada durante los escaneos en segundo plano. La lectura se realiza después de iniciar la reproducción para no retrasarla.
+- Elige Espectro, Osciloscopio, Forma de onda, Radial, Partículas, Aurora, Túnel, Relieve, Hélice, Matriz, Fuegos artificiales o Efectos desactivados. Las flechas junto al selector, `V` y `Shift+V`, recorren los estilos; la elección se recuerda.
+- Forma de onda desplaza una envolvente estilo editor con cuerpo RMS y topes de pico alrededor de un eje central. Las visualizaciones reaccionan a la pista, se detienen al ocultar la app y permanecen estáticas cuando el movimiento reducido está activado.
 
 ---
 
@@ -302,6 +310,7 @@ Elige **Abrir enlace de YouTube** en el menú principal o pulsa `Ctrl+L` para pe
 - Los límites de la ventana se ajustan al área de trabajo de la pantalla seleccionada.
 - Los tamaños guardados inflados por DPI se corrigen automáticamente.
 - La posición y el tamaño normales de la ventana se recuerdan por pantalla.
+- Pasa el cursor sobre el nombre de la barra de título para ver la ruta completa, incluso si la ventana no está enfocada.
 
 ---
 
