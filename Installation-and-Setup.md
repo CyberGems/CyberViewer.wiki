@@ -38,6 +38,8 @@ The installer also creates Start Menu and Desktop shortcuts, supports English an
 2. Store it in the folder where you want to keep the portable executable.
 3. Run it directly. No installation wizard is required.
 
+The portable build stores its settings, session and backups in a `data` folder beside the executable, so the whole setup can travel on a USB stick.
+
 The portable build does not apply the installer's file associations automatically. Use Windows Default apps if you want to associate image, video, or audio types manually.
 
 ---

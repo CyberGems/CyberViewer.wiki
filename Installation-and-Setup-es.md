@@ -38,6 +38,8 @@ El instalador también crea accesos directos en el menú Inicio y el escritorio,
 2. Guárdalo en la carpeta donde quieras conservar el ejecutable portable.
 3. Ejecútalo directamente. No hace falta ningún asistente de instalación.
 
+La versión portable guarda sus ajustes, sesión y copias de seguridad en una carpeta `data` junto al ejecutable, así que todo el conjunto puede viajar en un USB.
+
 La versión portable no aplica automáticamente las asociaciones de archivos del instalador. Usa Aplicaciones predeterminadas de Windows si quieres asociar tipos de imagen, video o audio manualmente.
 
 ---
