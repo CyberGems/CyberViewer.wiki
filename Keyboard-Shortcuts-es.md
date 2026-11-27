@@ -6,6 +6,8 @@ Esta página recoge los atajos de teclado disponibles en CyberViewer. Los atajos
 
 ---
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que los usuarios de Windows ya conocen: las de pestañas, **Ctrl+Mayús+Tab** para retroceder y **Ctrl+Mayús+T** para reabrir una pestaña cerrada.
+
 ## Atajo global de ventana
 
 El atajo global funciona incluso cuando otra aplicación tiene el foco:

@@ -6,6 +6,8 @@ This page lists the keyboard shortcuts available in CyberViewer. Shortcuts that 
 
 ---
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows users already know: the tab combinations, **Ctrl+Shift+Tab** to step back and **Ctrl+Shift+T** to reopen a closed tab.
+
 ## Global Window Shortcut
 
 The global shortcut works even when another application has focus:
