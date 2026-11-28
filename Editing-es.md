@@ -20,6 +20,7 @@ CyberViewer incluye herramientas ligeras de edición para rotar, recortar, redim
 La rotación se previsualiza sobre la imagen actual y queda pendiente hasta que la guardas o la descartas:
 
 - Usa el botón flotante **Guardar** para escribir la imagen rotada en el archivo actual.
+- Activa **Guardar copia** junto a las acciones pendientes para crear un archivo `_rotated.png` deduplicado y abrirlo en una pestaña nueva. El archivo de origen no cambia; este interruptor está desactivado por defecto y no afecta al autoguardado.
 - Usa **Archivo > Guardar Como** o `Ctrl+S` para exportar la vista actual a un archivo nuevo.
 - Pulsa `Escape` o usa el botón flotante **Descartar** para recuperar la orientación original.
 - Abrir otra herramienta de edición cancela una vista previa de rotación sin confirmar, para que la herramienta empiece desde la orientación original.
@@ -36,7 +37,7 @@ La exportación de rotación usa PNG con las dimensiones naturales de píxeles d
 
 - Pueden descartarse metadatos como EXIF, etiquetas de orientación, títulos y fechas.
 - Pueden perderse o convertirse la animación, la profundidad de 16 bits, HDR, la información de gama amplia y los perfiles avanzados de color.
-- Se conserva el nombre actual, pero el archivo se reescribe como PNG aunque originalmente usara otro formato.
+- Un guardado normal conserva el nombre actual, pero reescribe el archivo como PNG aunque originalmente usara otro formato. El modo copia crea en su lugar un archivo `_rotated.png` deduplicado.
 
 Conserva una copia original si importan los metadatos, la animación, HDR o la precisión del color. Los mismos límites se aplican al guardado confirmado y al autoguardado.
 

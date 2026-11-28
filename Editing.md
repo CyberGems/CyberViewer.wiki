@@ -20,6 +20,7 @@ CyberViewer includes lightweight editing tools for rotate, crop, resize, color a
 Rotation is previewed on the current image and remains pending until you save or discard it:
 
 - Use the floating **Save** button to write the rotated image to the current file.
+- Turn on **Save copy** beside the pending actions to create a deduplicated `_rotated.png` file and open it in a new tab. The source file stays unchanged; this switch is off by default and does not affect autosave.
 - Use **File > Save As** or `Ctrl+S` to export the current view to a new file.
 - Press `Escape` or use the floating **Discard** button to restore the original orientation.
 - Opening another editing tool cancels an uncommitted rotation preview so that tool starts from the original orientation.
@@ -36,7 +37,7 @@ Rotation export uses PNG at the image's natural pixel dimensions. It does not re
 
 - Metadata such as EXIF, orientation tags, captions, and timestamps may be discarded.
 - Animation, 16-bit depth, HDR, wide-gamut information, and advanced color profiles may be lost or converted.
-- The current filename is kept, but the file is rewritten as PNG even if it originally used another format.
+- A normal save keeps the current filename but rewrites the file as PNG even if it originally used another format. Copy mode creates a deduplicated `_rotated.png` file instead.
 
 Keep an original copy when metadata, animation, HDR, or color accuracy matters. The same export limits apply to both confirmed saves and autosave.
 
