@@ -64,6 +64,16 @@ CyberViewer usa un protocolo propio `cvlocal://`:
 
 Cuando se abre una imagen desde el disco, CyberViewer la muestra primero y carga los archivos vecinos para la barra lateral después.
 
+### Cambios externos en archivos
+
+CyberViewer comprueba el tamaño y las fechas de la imagen activa cuando la ventana recupera el foco, vuelve a hacerse visible tras restaurarse o cuando activas su pestaña. No sondea carpetas ni compara el contenido de los archivos en segundo plano.
+
+- Una imagen sin ediciones pendientes se recarga automáticamente cuando su archivo cambia en el disco, incluida su vista previa en la barra lateral.
+- Si la imagen tiene ediciones pendientes, CyberViewer las conserva y muestra una advertencia en lugar de reemplazarlas. Guarda o descarta las ediciones para cargar la versión externa.
+- Las pestañas duplicadas limpias del mismo archivo se actualizan juntas. Las duplicadas con ediciones pendientes conservan sus píxeles actuales.
+- Una imagen eliminada se marca como ausente y se recarga si el archivo vuelve a aparecer.
+- Un sobrescritura muy rápida que conserve tanto el tamaño del archivo como sus fechas puede que no se detecte.
+
 ---
 
 ## Exploración de carpetas

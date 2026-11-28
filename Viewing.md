@@ -64,6 +64,16 @@ CyberViewer uses a custom `cvlocal://` protocol:
 
 When an image is opened from disk, CyberViewer displays it first and loads neighboring files for the sidebar afterward.
 
+### External File Changes
+
+CyberViewer checks the active image's size and timestamps when the window regains focus, becomes visible after being restored, or when you activate its tab. It does not poll folders or compare file contents in the background.
+
+- An image without pending edits reloads automatically when its file changes on disk, including its sidebar preview.
+- If the image has pending edits, CyberViewer keeps those edits and shows a warning instead of replacing them. Save or discard the edits to load the external version.
+- Clean duplicate tabs of the same file refresh together. Duplicates with pending edits keep their current pixels.
+- A deleted image is marked as missing and reloads if the file reappears.
+- A very fast overwrite that preserves both the file size and its timestamps may not be detected.
+
 ---
 
 ## Folder Browsing
