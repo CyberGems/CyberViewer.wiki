@@ -110,7 +110,7 @@ Varias imágenes se abren lado a lado en pestañas:
 
 - Abre más imágenes desde el selector de archivos, arrastrando y soltando o desde el menú contextual de las miniaturas.
 - Reordena las pestañas, búscalas por nombre o ruta y reabre las pestañas cerradas con `Ctrl+Shift+T`.
-- Cada pestaña conserva su propio zoom, desplazamiento y rotación pendiente.
+- Cada pestaña conserva su propio zoom, desplazamiento y rotación pendiente cuando el autoguardado de rotación está desactivado.
 - La navegación por carpetas se queda en la pestaña actual; usa el menú contextual de las miniaturas o el clic central para abrir otra pestaña.
 - Una pestaña con cambios sin guardar permanece abierta al navegar a otra imagen.
 - Los iconos opcionales de tipo multimedia distinguen imágenes, video, audio y YouTube en la barra de pestañas y en el selector. Actívalos en **Configuración > Interfaz**.

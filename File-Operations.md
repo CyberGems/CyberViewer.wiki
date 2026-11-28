@@ -39,6 +39,8 @@ Rotation is initially a preview. When a rotation is pending:
 
 Saving a rotation renders the image at full resolution. If the rotated image came from the clipboard and has no disk path yet, CyberViewer creates a PNG under the default Pictures folder before saving.
 
+With **Settings > Interface > Save Rotations Automatically** enabled, each turn skips the preview controls and uses this same save operation immediately. See [Editing](Editing#image-quality-and-metadata) for the PNG export limits.
+
 ### Save As
 
 Use **File > Save As** or `Ctrl+S` to save the current image to a new file. The dialog offers PNG, JPEG, and an all-files option. The default name uses the `_copy` suffix and the original file is preserved.

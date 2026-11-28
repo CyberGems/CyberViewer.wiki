@@ -26,6 +26,20 @@ Rotation is previewed on the current image and remains pending until you save or
 
 The save operation renders the rotated image at full resolution. A 90° or 270° rotation swaps the output width and height.
 
+### Optional Autosave
+
+Enable **Settings > Interface > Save Rotations Automatically** to save each 90° turn immediately, without the pending controls. This setting is off by default and is remembered between sessions. When it is on, there is no uncommitted preview to save or discard.
+
+### Image Quality and Metadata
+
+Rotation export uses PNG at the image's natural pixel dimensions. It does not resize the image or add another lossy compression pass, and it preserves decoded pixels and transparency.
+
+- Metadata such as EXIF, orientation tags, captions, and timestamps may be discarded.
+- Animation, 16-bit depth, HDR, wide-gamut information, and advanced color profiles may be lost or converted.
+- The current filename is kept, but the file is rewritten as PNG even if it originally used another format.
+
+Keep an original copy when metadata, animation, HDR, or color accuracy matters. The same export limits apply to both confirmed saves and autosave.
+
 ---
 
 ## Crop

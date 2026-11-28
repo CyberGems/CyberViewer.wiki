@@ -76,6 +76,7 @@ Enable a subtle outline around the image shown in the viewer.
 | **Open new tabs next to the current tab** | Place a new tab beside the active one. Enabled by default. |
 | **Cancel unconfirmed edits when switching tabs** | Discard a pending crop, resize or rotation when you leave the tab. Enabled by default. |
 | **Animated GIFs** | Play animated GIFs in the viewer and thumbnail panel. |
+| **Save Rotations Automatically** | Save each 90° turn immediately instead of showing pending Save and Discard controls. Off by default. The PNG export may drop metadata, animation, HDR data, and advanced color profiles; see [Editing](Editing#image-quality-and-metadata). |
 | **Show Filename in Fullscreen** | Display the current filename over the image in fullscreen. |
 | **Auto-hide Fullscreen Filename** | Hide the fullscreen filename after inactivity. |
 | **Auto-hide Nav Buttons** | Hide the side navigation buttons after inactivity over the viewer. |

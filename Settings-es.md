@@ -76,6 +76,7 @@ Activa un delineado sutil alrededor de la imagen mostrada en el visor.
 | **Abrir pestañas nuevas junto a la actual** | Coloca una pestaña nueva al lado de la activa. Activado por defecto. |
 | **Cancelar ediciones sin confirmar al cambiar de pestaña** | Descarta un recorte, redimensionado o rotación pendiente al dejar la pestaña. Activado por defecto. |
 | **GIF animados** | Reproduce GIF animados en el visor y en el panel lateral. |
+| **Guardar rotaciones automáticamente** | Guarda cada giro de 90° de inmediato en lugar de mostrar los controles pendientes Guardar y Descartar. Desactivado por defecto. La exportación PNG puede descartar metadatos, animación, datos HDR y perfiles avanzados de color; consulta [Edición](Editing-es#calidad-de-imagen-y-metadatos). |
 | **Mostrar nombre en pantalla completa** | Muestra el nombre del archivo actual sobre la imagen en pantalla completa. |
 | **Ocultar nombre en pantalla completa automáticamente** | Oculta el nombre de archivo tras un periodo de inactividad. |
 | **Ocultar botones de navegación** | Oculta los botones laterales de navegación tras un periodo de inactividad sobre el visor. |

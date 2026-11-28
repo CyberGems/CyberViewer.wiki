@@ -110,7 +110,7 @@ Multiple images open side by side in tabs:
 
 - Open more images through the file picker, drag and drop, or the thumbnail context menu.
 - Reorder tabs, search them by name or path, and reopen closed tabs with `Ctrl+Shift+T`.
-- Each tab keeps its own zoom, pan, and pending rotation.
+- Each tab keeps its own zoom, pan, and pending rotation when rotation autosave is off.
 - Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
 - A tab with unsaved changes stays open when navigating to another image.
 - Optional media type icons distinguish images, video, audio, and YouTube in the tab strip and switcher. Toggle them in **Settings > Interface**.

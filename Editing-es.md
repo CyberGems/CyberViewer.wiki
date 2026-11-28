@@ -26,6 +26,20 @@ La rotación se previsualiza sobre la imagen actual y queda pendiente hasta que 
 
 El guardado renderiza la imagen rotada a resolución completa. Una rotación de 90° o 270° intercambia el ancho y el alto de salida.
 
+### Autoguardado opcional
+
+Activa **Configuración > Interfaz > Guardar rotaciones automáticamente** para guardar cada giro de 90° de inmediato, sin los controles pendientes. Este ajuste está desactivado por defecto y se recuerda entre sesiones. Cuando está activo, no hay una vista previa sin confirmar que guardar o descartar.
+
+### Calidad de imagen y metadatos
+
+La exportación de rotación usa PNG con las dimensiones naturales de píxeles de la imagen. No la redimensiona ni aplica otra pasada de compresión con pérdida, y conserva los píxeles decodificados y la transparencia.
+
+- Pueden descartarse metadatos como EXIF, etiquetas de orientación, títulos y fechas.
+- Pueden perderse o convertirse la animación, la profundidad de 16 bits, HDR, la información de gama amplia y los perfiles avanzados de color.
+- Se conserva el nombre actual, pero el archivo se reescribe como PNG aunque originalmente usara otro formato.
+
+Conserva una copia original si importan los metadatos, la animación, HDR o la precisión del color. Los mismos límites se aplican al guardado confirmado y al autoguardado.
+
 ---
 
 ## Recortar

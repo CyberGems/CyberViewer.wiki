@@ -86,8 +86,8 @@ No son atajos de teclado, pero forman parte de los controles principales de nave
 
 | Atajo | Acción |
 |---|---|
-| `Q` | Rota 90° en sentido antihorario como vista previa pendiente. |
-| `E` | Rota 90° en sentido horario como vista previa pendiente. |
+| `Q` | Rota 90° en sentido antihorario como vista previa pendiente, o guarda de inmediato si el autoguardado de rotación está activado. |
+| `E` | Rota 90° en sentido horario como vista previa pendiente, o guarda de inmediato si el autoguardado de rotación está activado. |
 | `C` | Abre la herramienta de recorte. |
 | `R` | Abre la herramienta de redimensionado. |
 | `J` | Abre la herramienta de ajuste de color. |

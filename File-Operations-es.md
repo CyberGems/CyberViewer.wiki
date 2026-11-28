@@ -39,6 +39,8 @@ Una rotación empieza como vista previa. Cuando hay una rotación pendiente:
 
 Al guardar una rotación, la imagen se renderiza a resolución completa. Si la imagen rotada venía del portapapeles y aún no tiene ruta en disco, CyberViewer crea un PNG en la carpeta Imágenes predeterminada antes de guardarla.
 
+Con **Configuración > Interfaz > Guardar rotaciones automáticamente** activado, cada giro omite los controles de vista previa y usa esta misma operación de guardado de inmediato. Consulta [Edición](Editing-es#calidad-de-imagen-y-metadatos) para ver los límites de la exportación PNG.
+
 ### Guardar Como
 
 Usa **Archivo > Guardar Como...** o `Ctrl+S` para guardar la imagen actual en un archivo nuevo. El diálogo ofrece PNG, JPEG y una opción de todos los archivos. El nombre por defecto usa el sufijo `_copy` y el archivo original se conserva.

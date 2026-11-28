@@ -62,7 +62,9 @@ La barra lateral se rellena cuando CyberViewer tiene la ruta de una imagen dentr
 
 ### ¿Puedo rotar imágenes?
 
-Sí. Pulsa `Q` para rotar a la izquierda o `E` para rotar a la derecha. La rotación se previsualiza primero. Usa **Guardar** o `Intro` para aplicarla al archivo actual, o **Descartar** y `Escape` para recuperar la orientación original.
+Sí. Pulsa `Q` para rotar a la izquierda o `E` para rotar a la derecha. Por defecto, la rotación se previsualiza primero: usa **Guardar** o `Intro` para aplicarla, o **Descartar** y `Escape` para cancelarla. Activa **Configuración > Interfaz > Guardar rotaciones automáticamente** para guardar cada giro de inmediato.
+
+La exportación PNG conserva los píxeles decodificados y la transparencia sin redimensionar ni aplicar otra pasada con pérdida, pero puede descartar metadatos, animación, datos HDR y perfiles avanzados de color. Consulta [Edición](Editing-es#calidad-de-imagen-y-metadatos).
 
 ### ¿Puedo recortar imágenes?
 
@@ -78,7 +80,7 @@ Sí. Abre **Ajustar** o pulsa `J` para cambiar brillo, contraste, saturación, d
 
 ### ¿Las ediciones son destructivas?
 
-Recortar, redimensionar y ajustar colores crean archivos nuevos por defecto. Desactivar **Aplicar a una copia** permite explícitamente que esas herramientas sobrescriban el origen. La rotación queda pendiente hasta guardarla, mientras que los volteos siempre crean una copia y conservan el original.
+Recortar, redimensionar y ajustar colores crean archivos nuevos por defecto. Desactivar **Aplicar a una copia** permite explícitamente que esas herramientas sobrescriban el origen. La rotación queda pendiente hasta guardarla, o sobrescribe el archivo actual de inmediato cuando el autoguardado está activo. Los volteos siempre crean una copia y conservan el original.
 
 ---
 

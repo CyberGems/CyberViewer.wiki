@@ -86,8 +86,8 @@ These are not keyboard shortcuts, but they are part of the main navigation contr
 
 | Shortcut | Action |
 |---|---|
-| `Q` | Rotate 90 degrees counter-clockwise as a pending preview. |
-| `E` | Rotate 90 degrees clockwise as a pending preview. |
+| `Q` | Rotate 90 degrees counter-clockwise as a pending preview, or save immediately when rotation autosave is enabled. |
+| `E` | Rotate 90 degrees clockwise as a pending preview, or save immediately when rotation autosave is enabled. |
 | `C` | Open the crop tool. |
 | `R` | Open the resize tool. |
 | `J` | Open the color adjustment tool. |

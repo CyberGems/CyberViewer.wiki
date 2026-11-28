@@ -62,7 +62,9 @@ The sidebar is populated after CyberViewer has an image path from a folder. Open
 
 ### Can I rotate images?
 
-Yes. Press `Q` to rotate left or `E` to rotate right. Rotation is previewed first. Use **Save** or `Enter` to commit it to the current file, or **Discard** and `Escape` to restore the original orientation.
+Yes. Press `Q` to rotate left or `E` to rotate right. By default, rotation is previewed first: use **Save** or `Enter` to commit it, or **Discard** and `Escape` to cancel it. Enable **Settings > Interface > Save Rotations Automatically** to save each turn immediately.
+
+The PNG export preserves decoded pixels and transparency without resizing or another lossy pass, but it may drop metadata, animation, HDR data, and advanced color profiles. See [Editing](Editing#image-quality-and-metadata).
 
 ### Can I crop images?
 
@@ -78,7 +80,7 @@ Yes. Open **Adjust** or press `J` to change brightness, contrast, saturation, bl
 
 ### Are edits destructive?
 
-Crop, resize, and color adjustments default to creating new files. Turning off **Apply to a copy** explicitly allows those tools to overwrite the source. Rotation remains pending until saved, while flips always create a copy and preserve the original.
+Crop, resize, and color adjustments default to creating new files. Turning off **Apply to a copy** explicitly allows those tools to overwrite the source. Rotation stays pending until saved, or overwrites the current file immediately when autosave is enabled. Flips always create a copy and preserve the original.
 
 ---
 
