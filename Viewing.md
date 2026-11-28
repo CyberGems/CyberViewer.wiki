@@ -300,11 +300,14 @@ Files that use these containers can still differ by codec profile, bitrate, samp
 Choose **Open YouTube link** in the main menu or press `Ctrl+L` to paste a video, Shorts, live stream, or public playlist link. Links containing a video and a playlist retain that context; timestamps and playlist indexes are supported.
 
 - The official YouTube player provides playback, volume, captions, quality, and its playlist selector.
-- CyberViewer adds previous and next, playlist repeat, retry, opening the current video in YouTube, and native fullscreen (`Ctrl+F`, `Escape` to exit).
+- Footer controls add previous and next, playlist repeat, retry, and opening the current video in YouTube. The external action keeps the current playlist and playback position, using the system's YouTube app handler when configured or the default browser otherwise.
+- Choose **Open local media...** in the footer or press `Ctrl+O` to use the standard file picker. This opens media you already have locally; CyberViewer does not download YouTube videos or extract their streams.
+- Use YouTube's own fullscreen button or CyberViewer's fullscreen (`Ctrl+F`). `Escape` leaves app fullscreen or passes through to YouTube's native fullscreen. CyberViewer does not inject scripts or display overlays over the player.
+- Do not drop files onto the YouTube player. Drop local media onto the tab strip to insert it there, or use the file picker.
 - **Autoplay on open** in the link dialog shares the saved local-video preference.
 - One online player is active at a time; changing tabs or suspending the application releases it. Optional session restore retains the current item and playback position.
 - Internet access and permission to embed are required. Private, age-restricted, removed, region-blocked, and embedding-disabled items may be unavailable. Errors offer retry or opening in YouTube.
-- Remote content runs in a separate sandbox without access to CyberViewer's file or settings APIs. YouTube controls its stream, recommendations, advertising, and data processing under its own policies.
+- Remote content runs in a separate sandbox without access to CyberViewer's file or settings APIs. YouTube controls its stream, recommendations, advertising, and data processing under its [API Services Policies](https://developers.google.com/youtube/terms/developer-policies) and [minimum functionality requirements](https://developers.google.com/youtube/terms/required-minimum-functionality).
 
 ---
 

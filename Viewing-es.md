@@ -300,11 +300,14 @@ Los archivos que usan estos contenedores pueden diferir en perfil de códec, tas
 Elige **Abrir enlace de YouTube** en el menú principal o pulsa `Ctrl+L` para pegar el enlace de un video, Short, directo o playlist pública. Los enlaces que contienen un video y una playlist conservan ese contexto; se admiten marcas de tiempo e índices de playlist.
 
 - El reproductor oficial de YouTube ofrece reproducción, volumen, subtítulos, calidad y su selector de playlist.
-- CyberViewer añade Anterior y Siguiente, repetición de playlist, reintento, abrir el video actual en YouTube y pantalla completa nativa (`Ctrl+F`, `Escape` para salir).
+- Los controles del pie añaden Anterior y Siguiente, repetición de playlist, reintento y abrir el video actual en YouTube. La acción externa conserva la playlist y la posición actuales; usa el manejador de la aplicación de YouTube del sistema cuando está configurado o el navegador predeterminado en caso contrario.
+- Elige **Abrir archivo local...** en el pie o pulsa `Ctrl+O` para usar el selector de archivos estándar. Abre contenido multimedia que ya tengas localmente; CyberViewer no descarga videos de YouTube ni extrae sus streams.
+- Usa el botón de pantalla completa de YouTube o la pantalla completa de CyberViewer (`Ctrl+F`). `Escape` sale de la pantalla completa de la aplicación o pasa a la pantalla completa nativa de YouTube. CyberViewer no inyecta scripts ni muestra overlays sobre el reproductor.
+- No sueltes archivos sobre el reproductor de YouTube. Suelta contenido local sobre la barra de pestañas para insertarlo allí o usa el selector de archivos.
 - **Reproducción automática al abrir** en el diálogo de enlace comparte la preferencia guardada para video local.
 - Solo hay un reproductor en línea activo a la vez; cambiar de pestaña o suspender la aplicación lo libera. La restauración opcional de sesión conserva el elemento actual y la posición de reproducción.
 - Se necesita conexión a internet y permiso para insertar el video. Los elementos privados, con restricción de edad, eliminados, bloqueados por región o con inserción desactivada pueden no estar disponibles. Los errores ofrecen reintentar o abrir en YouTube.
-- El contenido remoto se ejecuta en un sandbox independiente sin acceso a las APIs de archivos ni de configuración de CyberViewer. YouTube controla su stream, las recomendaciones, la publicidad y el tratamiento de datos según sus propias políticas.
+- El contenido remoto se ejecuta en un sandbox independiente sin acceso a las APIs de archivos ni de configuración de CyberViewer. YouTube controla su stream, las recomendaciones, la publicidad y el tratamiento de datos según sus [políticas para servicios de API](https://developers.google.com/youtube/terms/developer-policies) y sus [requisitos de funcionalidad mínima](https://developers.google.com/youtube/terms/required-minimum-functionality).
 
 ---
 
