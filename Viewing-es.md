@@ -69,7 +69,7 @@ Cuando se abre una imagen desde el disco, CyberViewer la muestra primero y carga
 CyberViewer comprueba el tamaño y las fechas de la imagen activa cuando la ventana recupera el foco, vuelve a hacerse visible tras restaurarse o cuando activas su pestaña. No sondea carpetas ni compara el contenido de los archivos en segundo plano.
 
 - Una imagen sin ediciones pendientes se recarga automáticamente cuando su archivo cambia en el disco, incluida su vista previa en la barra lateral.
-- Si la imagen tiene ediciones pendientes, CyberViewer las conserva y muestra una advertencia en lugar de reemplazarlas. Guarda o descarta las ediciones para cargar la versión externa.
+- Si la imagen tiene ediciones pendientes, CyberViewer conserva esas ediciones y su historial de Deshacer/Rehacer, y muestra una advertencia en lugar de reemplazarlas. Guarda o descarta las ediciones para cargar la versión externa.
 - Las pestañas duplicadas limpias del mismo archivo se actualizan juntas. Las duplicadas con ediciones pendientes conservan sus píxeles actuales.
 - Una imagen eliminada se marca como ausente y se recarga si el archivo vuelve a aparecer.
 - Un sobrescritura muy rápida que conserve tanto el tamaño del archivo como sus fechas puede que no se detecte.
@@ -120,7 +120,7 @@ Varias imágenes se abren lado a lado en pestañas:
 
 - Abre más imágenes desde el selector de archivos, arrastrando y soltando o desde el menú contextual de las miniaturas.
 - Reordena las pestañas, búscalas por nombre o ruta y reabre las pestañas cerradas con `Ctrl+Shift+T`.
-- Cada pestaña conserva su propio zoom, desplazamiento y rotación pendiente cuando el autoguardado de rotación está desactivado.
+- Cada pestaña conserva su propio zoom, desplazamiento, rotación pendiente e historial de Deshacer/Rehacer en memoria.
 - La navegación por carpetas se queda en la pestaña actual; usa el menú contextual de las miniaturas o el clic central para abrir otra pestaña.
 - Una pestaña con cambios sin guardar permanece abierta al navegar a otra imagen.
 - Los iconos opcionales de tipo multimedia distinguen imágenes, video, audio y YouTube en la barra de pestañas y en el selector. Actívalos en **Configuración > Interfaz**.
@@ -174,6 +174,7 @@ Activa **Configuración > General > Restaurar sesión anterior** para recuperar 
 - Vuelven el orden de las pestañas, la imagen activa, las vistas, las rotaciones pendientes y las imágenes pegadas.
 - Los archivos que faltan permanecen en sus pestañas y se pueden localizar de nuevo.
 - Los datos de la sesión se guardan localmente y por separado de las copias de configuración; desactivar la opción elimina la sesión guardada.
+- Las instantáneas de Deshacer/Rehacer no forman parte de la sesión y solo vuelven a estar disponibles tras una nueva edición en esa pestaña.
 
 ---
 

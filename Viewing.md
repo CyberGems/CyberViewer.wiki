@@ -69,7 +69,7 @@ When an image is opened from disk, CyberViewer displays it first and loads neigh
 CyberViewer checks the active image's size and timestamps when the window regains focus, becomes visible after being restored, or when you activate its tab. It does not poll folders or compare file contents in the background.
 
 - An image without pending edits reloads automatically when its file changes on disk, including its sidebar preview.
-- If the image has pending edits, CyberViewer keeps those edits and shows a warning instead of replacing them. Save or discard the edits to load the external version.
+- If the image has pending edits, CyberViewer keeps those edits and their Undo/Redo history, and shows a warning instead of replacing them. Save or discard the edits to load the external version.
 - Clean duplicate tabs of the same file refresh together. Duplicates with pending edits keep their current pixels.
 - A deleted image is marked as missing and reloads if the file reappears.
 - A very fast overwrite that preserves both the file size and its timestamps may not be detected.
@@ -120,7 +120,7 @@ Multiple images open side by side in tabs:
 
 - Open more images through the file picker, drag and drop, or the thumbnail context menu.
 - Reorder tabs, search them by name or path, and reopen closed tabs with `Ctrl+Shift+T`.
-- Each tab keeps its own zoom, pan, and pending rotation when rotation autosave is off.
+- Each tab keeps its own zoom, pan, pending rotation, and in-memory Undo/Redo history.
 - Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
 - A tab with unsaved changes stays open when navigating to another image.
 - Optional media type icons distinguish images, video, audio, and YouTube in the tab strip and switcher. Toggle them in **Settings > Interface**.
@@ -174,6 +174,7 @@ Enable **Settings > General > Restore previous session** to recover the previous
 - Tab order, the active image, views, pending rotations, and pasted images come back.
 - Missing files stay in their tabs and can be located again.
 - Session data stays local and separate from settings backups; disabling the option removes the saved session.
+- Undo/Redo snapshots are not part of the session and become available again only after a new edit in that tab.
 
 ---
 

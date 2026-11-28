@@ -42,6 +42,33 @@ Conserva una copia original si importan los metadatos, la animación, HDR o la p
 
 ---
 
+## Deshacer y rehacer
+
+Usa los botones Deshacer y Rehacer junto a los controles de rotación, o los atajos de teclado:
+
+| Acción | Atajo |
+|---|---|
+| **Deshacer** | `Ctrl+Z` o `Cmd+Z` |
+| **Rehacer** | `Ctrl+Y`, `Cmd+Y` o `Ctrl/Cmd+Mayús+Z` |
+
+- Cada pestaña tiene un historial independiente. Cambiar de pestaña no mueve ni mezcla sus pasos.
+- Los pasos de rotación reutilizan la misma imagen de origen comprimida y solo guardan cambios de orientación, por lo que los giros repetidos no vuelven a comprimir los píxeles.
+- Recortar, redimensionar y ajustar colores añaden un estado de píxeles después de guardarse. Un resultado creado como copia se abre en su propia pestaña e inicia un historial separado.
+- Deshacer solo cambia lo que muestra el visor. Nunca escribe el archivo automáticamente; usa **Guardar** cuando quieras conservar el estado restaurado.
+- Con el autoguardado de rotación activado, Deshacer vuelve a la orientación anterior y la deja pendiente hasta que la guardes o la descartes.
+- Una recarga externa limpia borra el historial porque el documento mostrado cambió en el disco. Un cambio externo que entra en conflicto con ediciones pendientes conserva los píxeles y el historial actuales.
+
+### Límites de memoria
+
+- Una pestaña conserva hasta 12 estados. Al alcanzar ese límite, se elimina el paso más antiguo.
+- Las imágenes de más de 20 megapíxeles, las instantáneas PNG de más de 24 MiB o los destinos que no caben en el presupuesto de memoria desactivan Deshacer para esa operación y muestran un aviso.
+- Las instantáneas comprimidas están limitadas a 64 MiB por pestaña y 128 MiB en todas las pestañas. Un Blob de origen compartido se cuenta una sola vez.
+- Cuando se necesita más espacio, se eliminan primero los pasos antiguos. El estado visible actual nunca se descarta para hacer sitio a otra pestaña.
+- El límite global es de 96 estados en 32 pestañas. Si un estado nuevo no cabe, la edición se aplica igual sin añadirlo al historial.
+- El historial solo existe en memoria. No se guarda en los archivos de sesión ni vuelve después de reiniciar CyberViewer.
+
+---
+
 ## Recortar
 
 ### Cómo recortar

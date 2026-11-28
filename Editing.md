@@ -42,6 +42,33 @@ Keep an original copy when metadata, animation, HDR, or color accuracy matters. 
 
 ---
 
+## Undo and Redo
+
+Use the Undo and Redo buttons beside the rotation controls, or the keyboard shortcuts:
+
+| Action | Shortcut |
+|---|---|
+| **Undo** | `Ctrl+Z` or `Cmd+Z` |
+| **Redo** | `Ctrl+Y`, `Cmd+Y`, or `Ctrl/Cmd+Shift+Z` |
+
+- Each tab has an independent history. Switching tabs does not move or mix its steps.
+- Rotation steps reuse the same compressed source image and store only orientation changes, so repeated turns do not recompress the pixels.
+- Crop, resize, and color adjustments add a pixel state after they are saved. A result created as a copy opens in its own tab and starts a separate history.
+- Undo changes only what the viewer displays. It never writes the file automatically; use **Save** when you want to keep the restored state.
+- With rotation autosave enabled, Undo returns to the previous orientation and leaves it pending until you save or discard it.
+- A clean external reload clears the history because the displayed document changed on disk. An external change that conflicts with pending edits keeps the current pixels and history.
+
+### Memory Limits
+
+- A tab keeps up to 12 states. When that limit is reached, the oldest step is removed.
+- Images over 20 megapixels, PNG snapshots over 24 MiB, or destinations that cannot fit the memory budget disable Undo for that operation and show a notice.
+- Compressed snapshots are limited to 64 MiB per tab and 128 MiB across all tabs. A shared source Blob is counted only once.
+- When space is needed, older steps are removed first. The current visible state is never discarded to make room for another tab.
+- The global limit is 96 states across 32 tabs. If a new state cannot fit, the edit still applies without adding it to history.
+- History exists only in memory. It is not stored in session files and does not return after restarting CyberViewer.
+
+---
+
 ## Crop
 
 ### How to Crop
