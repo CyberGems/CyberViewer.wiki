@@ -91,6 +91,8 @@ No son atajos de teclado, pero forman parte de los controles principales de nave
 | `C` | Abre la herramienta de recorte. |
 | `R` | Abre la herramienta de redimensionado. |
 | `J` | Abre la herramienta de ajuste de color. |
+| `Ctrl+Z` | Deshace el cambio de imagen más reciente de esta pestaña. |
+| `Ctrl+Y` | Rehace el cambio de imagen deshecho más reciente de esta pestaña. |
 | `H` | Voltea horizontalmente y crea una copia. |
 | `Shift+H` | Voltea verticalmente y crea una copia. |
 

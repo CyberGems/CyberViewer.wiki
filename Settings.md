@@ -62,6 +62,10 @@ Installations updated from earlier versions keep their saved choice; the theme-f
 
 Enable a subtle outline around the image shown in the viewer.
 
+### Modal Backdrop Opacity
+
+Adjust the dimming behind dialogs from 40% to 95%; 84% is the default. Settings, About, and video-confirmation backdrops remain proportionally lighter. The choice applies to all three themes.
+
 ---
 
 ## Interface

@@ -91,6 +91,8 @@ These are not keyboard shortcuts, but they are part of the main navigation contr
 | `C` | Open the crop tool. |
 | `R` | Open the resize tool. |
 | `J` | Open the color adjustment tool. |
+| `Ctrl+Z` | Undo the most recent image edit in this tab. |
+| `Ctrl+Y` | Redo the most recently undone image edit in this tab. |
 | `H` | Flip horizontally and create a copy. |
 | `Shift+H` | Flip vertically and create a copy. |
 

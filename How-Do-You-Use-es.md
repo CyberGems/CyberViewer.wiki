@@ -111,7 +111,7 @@ Más información: [Reproducir videos](Viewing-es#reproducir-videos)
 Estás escuchando un álbum y quieres algo en pantalla.
 
 1. Abre un MP3, FLAC u Ogg igual que abrirías una foto.
-2. Reproduce y elige una visualización como Spectrum, Aurora o Fireworks en el menú del reproductor.
+2. Reproduce y elige una visualización como Spectrum, Aurora o Prisma en el menú del reproductor.
 3. Ajusta el volumen con los controles del reproductor; `←` / `→` saltan 5 segundos y `M` silencia.
 
 Truco: la visualización elegida se recuerda, deja de dibujarse mientras la app está oculta y la música sigue sonando desde la bandeja.

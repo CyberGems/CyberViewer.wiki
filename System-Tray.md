@@ -32,6 +32,7 @@ CyberViewer can stay in the notification area so images open faster. Right-click
 | **Documentation (Wiki)** | Opens the CyberViewer wiki. |
 | **Frequently asked questions** | Opens the wiki FAQ. |
 | **Changelog** | Opens the release list. |
+| **Star on GitHub** | Stars the repository when possible, or opens GitHub so you can finish the action. |
 | **Website** | Opens cybergems.org. |
 | **Donate** | Opens the donation section of the repository. |
 | **About CyberViewer...** | Opens the About dialog. |

@@ -12,7 +12,7 @@ CyberViewer opens supported images quickly and keeps folder navigation responsiv
 
 | Method | Description |
 |---|---|
-| **File > Open image** | Select a supported image file. |
+| **File > Open images, videos or audio** | Select a supported media file. |
 | **Drag and drop** | Drop an image or folder onto the viewer. |
 | **Ctrl+V** | Paste an image from the clipboard. |
 | **Command line** | Launch `CyberViewer.exe "path\to\image.png"`. |
@@ -86,7 +86,7 @@ The thumbnail sidebar provides:
 - Priority loading for the active image.
 - A radar-style scan indicator with progress.
 - Background scanning that pauses briefly while you interact with the canvas.
-- A file name under every preview. A name that does not fit scrolls while hovered; reduced-motion preferences disable that scrolling.
+- A file name under every preview. The card tooltip shows the full path; a name that does not fit scrolls while hovered, and reduced-motion preferences disable that scrolling.
 - **Compact Sidebar Cards**, available in **Settings > Interface** and the thumbnail context menu, hides the name strips so more files fit. Hovering a card reveals its full name.
 - **Remember the sidebar state per tab**, enabled by default in **Settings > Interface**, keeps each tab's panel open or closed and avoids unnecessary folder scans.
 - Sliding open and closed transitions. Tabs whose sidebar is collapsed carry a marker with an explanatory tooltip.
@@ -119,6 +119,8 @@ Images are sorted naturally, so names such as `image2` and `image10` appear in t
 Multiple images open side by side in tabs:
 
 - Open more images through the file picker, drag and drop, or the thumbnail context menu.
+- Repeated files open in independent tabs by default. Enable **Reuse an open tab for the same file** to switch to the existing tab instead.
+- New and reopened tabs follow **Settings > Interface > Open new tabs next to the current tab**. Turn that setting off to place them at the end; explicit drop positions always win.
 - Reorder tabs, search them by name or path, and reopen closed tabs with `Ctrl+Shift+T`.
 - Each tab keeps its own zoom, pan, pending rotation, and in-memory Undo/Redo history.
 - Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
@@ -127,7 +129,9 @@ Multiple images open side by side in tabs:
 - **Settings > General > Remember playback state between tabs** is enabled by default: a playing media tab resumes when you return, while a paused tab stays paused.
 - Center drops open files in new tabs by default; you can change this to replace the current tab. Dropping directly on the tab strip always opens files at the release position.
 
-The tab strip itself is full-featured: double-click the empty strip to open more files, right-click it for a context menu with reopen-closed-tab and close-all, use the edge arrows while the tabs overflow, and open the list button for a searchable switcher with a close-all footer.
+The tab context menu and switcher footer offer **Close duplicate tabs**, which removes one tab per file group. When the strip overflows, the mouse wheel scrolls it smoothly and the edge arrows remain available. Tab tooltips close when a context menu opens.
+
+The tab strip itself is full-featured: double-click the empty strip to open more files, right-click it for reopen-closed-tab and close-all, and open the list button for a searchable switcher.
 
 Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 
@@ -156,7 +160,9 @@ CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC, and M4A files without c
 - Audio shares the video player controls, keyboard shortcuts, volume, loop, and speed settings. The transport stays visible in windowed mode; only fullscreen auto-hides it.
 - Previous and next stay within audio files and replace the current tab by default; use the player menu to open neighboring tracks in new tabs.
 - Title, artist, or album tags replace the file name in the caption and show the available details. Embedded cover art appears beside the caption and on sidebar cards, including art found during background scans. Tags are read after playback starts so they do not delay it.
-- Choose Spectrum, Oscilloscope, Waveform, Radial, Particles, Aurora, Tunnel, Terrain, Helix, Matrix, Fireworks, or Effects off. The arrows beside the picker, `V`, and `Shift+V`, step through the styles; the selection is remembered.
+- Choose Spectrum, Oscilloscope, Waveform, Radial, Particles, Aurora, Tunnel, Terrain, Helix, Matrix, Prism, or Effects off. The arrows beside the picker, `V`, and `Shift+V`, step through the styles; the selection is remembered.
+- The toolbar **Equalizer** provides ten bands, preamp, limiter, six presets, reusable custom mixes, reset and DSP bypass for local audio and video. YouTube is excluded.
+- Prism turns the live waveform into an incoming beam and splits the frequency spectrum into coloured ribbons.
 - Waveform scrolls an editor-style envelope of RMS body and peak caps around a centre axis. Visuals react to the track, stop drawing while hidden, and remain static when reduced motion is enabled.
 
 ---

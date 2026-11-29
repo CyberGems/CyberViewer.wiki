@@ -111,7 +111,7 @@ Learn more: [Playing Videos](Viewing#playing-videos)
 You are playing an album and want something on screen.
 
 1. Open an MP3, FLAC, or Ogg file the same way you open a photo.
-2. Play it, then choose a visualization such as Spectrum, Aurora, or Fireworks from the player menu.
+2. Play it, then choose a visualization such as Spectrum, Aurora, or Prism from the player menu.
 3. Adjust the volume with the player controls; `Left` / `Right` jump 5 seconds and `M` mutes.
 
 Tip: the chosen visualization is remembered, visuals stop drawing while the app is hidden, and the music keeps playing in the tray.

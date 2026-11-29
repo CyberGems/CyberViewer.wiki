@@ -12,12 +12,12 @@ Usa el menú **Archivo** o los siguientes atajos:
 
 | Acción | Atajo | Resultado |
 |---|---|---|
-| **Abrir imagen** | `Ctrl+O` | Elige un archivo de imagen compatible. |
+| **Abrir multimedia** | `Ctrl+O` | Elige un archivo compatible de imagen, video o audio. |
 | **Abrir carpeta** | `Alt+O` | Elige una carpeta y carga sus imágenes en orden natural. |
 | **Mostrar en Carpeta** | `W` | Abre la ubicación de la imagen actual en el Explorador de Windows. |
 | **Pegar imagen** | `Ctrl+V` | Carga una imagen desde el portapapeles. |
 
-También puedes arrastrar archivos o carpetas compatibles al visor.
+También puedes arrastrar archivos o carpetas compatibles al visor. El diálogo de apertura recuerda la última carpeta utilizada.
 
 - Soltar en el centro abre nuevos archivos en pestañas por defecto o puede reemplazar la pestaña actual.
 - Soltar sobre la barra de pestañas abre los archivos en la posición donde los sueltas.
@@ -34,6 +34,7 @@ Consulta [Visualización](Viewing-es) para la lista completa de formatos compati
 Una rotación empieza como vista previa. Cuando hay una rotación pendiente:
 
 - Usa el botón flotante **Guardar** para escribirla en el archivo actual.
+- Activa **Guardar copia** junto a los controles de rotación pendiente para exportar un `_rotated.png` deduplicado; el original permanece intacto.
 - Pulsa `Intro` para guardar la rotación pendiente.
 - Pulsa `Escape` o usa **Descartar** para recuperar la orientación original.
 

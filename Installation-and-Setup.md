@@ -38,7 +38,7 @@ The installer also creates Start Menu and Desktop shortcuts, supports English an
 2. Store it in the folder where you want to keep the portable executable.
 3. Run it directly. No installation wizard is required.
 
-The portable build stores its settings, session and backups in a `data` folder beside the executable, so the whole setup can travel on a USB stick.
+The portable build stores its settings, session, backups and thumbnail cache in a `data` folder beside the executable, so the whole setup can travel on a USB stick.
 
 The portable build does not apply the installer's file associations automatically. Use Windows Default apps if you want to associate image, video, or audio types manually.
 
@@ -120,7 +120,9 @@ Installed NSIS builds use the GitHub Releases update channel:
 3. If an update is available, a button appears in the title bar. Open it to read the release notes and choose **Update now**, or **Download in background** to keep working.
 4. When the download is ready, choose **Restart to update**.
 
-Starting the install shows the unsaved-changes warning first when rotations or pasted images are still pending: cancel to keep working, or discard to close and install. The download and installation are always user-requested. Portable builds cannot self-update inside the app, so download a new portable executable from Releases instead.
+Starting the install shows the unsaved-changes warning first when rotations or other unsaved image edits are still pending: cancel to keep working, or discard to close and install.
+
+Pathless pasted or dropped images whose data is preserved by session restore do not trigger this quit or update warning; closing their tabs still warns. The download and installation are always user-requested. Portable builds cannot self-update inside the app, so download a new portable executable from Releases instead.
 
 ---
 

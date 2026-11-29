@@ -32,6 +32,7 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 | **Documentación (Wiki)** | Abre el wiki de CyberViewer. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
 | **Registro de cambios** | Abre la lista de versiones. |
+| **Dar una estrella en GitHub** | Da una estrella al repositorio cuando es posible o abre GitHub para completar la acción. |
 | **Sitio web** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |
 | **Acerca de CyberViewer...** | Abre el diálogo Acerca de. |

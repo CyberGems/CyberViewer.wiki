@@ -62,6 +62,10 @@ Las instalaciones actualizadas desde versiones anteriores conservan su elección
 
 Activa un delineado sutil alrededor de la imagen mostrada en el visor.
 
+### Opacidad del fondo de los modales
+
+Ajusta el oscurecimiento detrás de los diálogos entre el 40 % y el 95 %; el valor predeterminado es el 84 %. Los fondos de Ajustes, Acerca de y las confirmaciones sobre video siguen siendo proporcionalmente más claros. La elección se aplica a los tres temas.
+
 ---
 
 ## Interfaz

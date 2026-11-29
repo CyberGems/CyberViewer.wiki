@@ -12,12 +12,12 @@ Use the **File** menu or the following shortcuts:
 
 | Action | Shortcut | Result |
 |---|---|---|
-| **Open image** | `Ctrl+O` | Choose one supported image file. |
+| **Open media** | `Ctrl+O` | Choose one supported image, video, or audio file. |
 | **Open folder** | `Alt+O` | Choose a folder and load its images in natural order. |
 | **Show in Folder** | `W` | Open the current image's location in Windows Explorer. |
 | **Paste image** | `Ctrl+V` | Load an image from the clipboard. |
 
-You can also drag supported files or folders into the viewer.
+You can also drag supported files or folders into the viewer. The open dialog remembers the last folder used.
 
 - Center drops open files in new tabs by default or can replace the current tab.
 - Dropping on the tab strip opens files at the position where you release them.
@@ -34,6 +34,7 @@ See [Viewing](Viewing) for the complete list of supported formats and loading me
 Rotation is initially a preview. When a rotation is pending:
 
 - Use the floating **Save** button to write it to the current file.
+- Enable **Save copy** beside the pending rotation controls to export a deduplicated `_rotated.png`; the original stays untouched.
 - Press `Enter` to save the pending rotation.
 - Press `Escape` or use **Discard** to restore the original orientation.
 

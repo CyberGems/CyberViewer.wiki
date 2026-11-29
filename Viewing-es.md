@@ -12,7 +12,7 @@ CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la naveg
 
 | Método | Descripción |
 |---|---|
-| **Archivo > Abrir imagen** | Selecciona un archivo de imagen compatible. |
+| **Archivo > Abrir imágenes, videos o audio** | Selecciona un archivo multimedia compatible. |
 | **Arrastrar y soltar** | Suelta una imagen o una carpeta sobre el visor. |
 | **Ctrl+V** | Pega una imagen desde el portapapeles. |
 | **Línea de comandos** | Ejecuta `CyberViewer.exe "ruta\a\imagen.png"`. |
@@ -86,7 +86,7 @@ La barra lateral de miniaturas ofrece:
 - Carga prioritaria de la imagen activa.
 - Un indicador de escaneo estilo radar con progreso.
 - Escaneo en segundo plano que se pausa brevemente mientras interactúas con el lienzo.
-- El nombre del archivo bajo cada vista previa. Si no cabe, se desplaza al pasar el cursor; la preferencia de movimiento reducido desactiva ese desplazamiento.
+- El nombre del archivo bajo cada vista previa. El tooltip de la tarjeta muestra la ruta completa; si el nombre no cabe, se desplaza al pasar el cursor y la preferencia de movimiento reducido desactiva ese desplazamiento.
 - **Tarjetas compactas en la barra lateral**, disponible en **Configuración > Interfaz** y en el menú contextual de una miniatura, oculta las franjas de nombre para que quepan más archivos. Al pasar el cursor sobre una tarjeta aparece su nombre completo.
 - **Mantener el estado del panel por pestaña**, activado por defecto en **Configuración > Interfaz**, conserva el panel abierto o cerrado en cada pestaña y evita escaneos innecesarios.
 - Transiciones deslizantes al abrir y cerrar. Las pestañas con la barra lateral cerrada llevan un marcador con un tooltip explicativo.
@@ -119,6 +119,8 @@ Las imágenes se ordenan de forma natural, así que nombres como `image2` e `ima
 Varias imágenes se abren lado a lado en pestañas:
 
 - Abre más imágenes desde el selector de archivos, arrastrando y soltando o desde el menú contextual de las miniaturas.
+- Los archivos repetidos se abren en pestañas independientes por defecto. Activa **Reutilizar una pestaña abierta para el mismo archivo** para cambiar a la existente en su lugar.
+- Las pestañas nuevas y reabiertas siguen **Configuración > Interfaz > Abrir pestañas nuevas junto a la actual**. Desactiva el ajuste para colocarlas al final; las posiciones explícitas al soltar siempre tienen prioridad.
 - Reordena las pestañas, búscalas por nombre o ruta y reabre las pestañas cerradas con `Ctrl+Shift+T`.
 - Cada pestaña conserva su propio zoom, desplazamiento, rotación pendiente e historial de Deshacer/Rehacer en memoria.
 - La navegación por carpetas se queda en la pestaña actual; usa el menú contextual de las miniaturas o el clic central para abrir otra pestaña.
@@ -127,7 +129,9 @@ Varias imágenes se abren lado a lado en pestañas:
 - **Configuración > General > Recordar el estado de reproducción entre pestañas** está activado por defecto: una pestaña multimedia en reproducción continúa al volver a ella, mientras que una pausada sigue pausada.
 - Soltar archivos en el centro abre nuevas pestañas por defecto; puedes cambiarlo para reemplazar la pestaña actual. Soltar directamente sobre la barra de pestañas siempre abre los archivos en la posición donde los sueltas.
 
-La barra de pestañas tiene sus propias funciones: haz doble clic en la zona vacía para abrir más archivos, clic derecho para un menú contextual con reabrir pestaña cerrada y cerrar todas, usa las flechas de los bordes cuando las pestañas desbordan y abre el botón de lista para un selector con búsqueda y un pie con «cerrar todas».
+El menú contextual de las pestañas y el pie del selector ofrecen **Cerrar pestañas duplicadas**, que elimina una pestaña por grupo de archivos. Cuando la barra desborda, la rueda del ratón la desplaza suavemente y las flechas de los bordes siguen disponibles. Los tooltips de las pestañas se cierran al abrir un menú contextual.
+
+La barra de pestañas también ofrece más funciones: haz doble clic en la zona vacía para abrir más archivos, clic derecho para reabrir una pestaña cerrada o cerrar todas, y abre el botón de lista para un selector con búsqueda.
 
 Los atajos de las pestañas están en [Atajos de teclado](Keyboard-Shortcuts-es).
 
@@ -156,7 +160,9 @@ CyberViewer reproduce archivos MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC y M4A sin c
 - El audio comparte los controles del reproductor de video, los atajos de teclado, el volumen, el loop y la velocidad. Los controles permanecen visibles en modo ventana; solo se ocultan automáticamente en pantalla completa.
 - Anterior y Siguiente se mantienen entre archivos de audio y reemplazan la pestaña actual por defecto; usa el menú del reproductor para abrir las pistas vecinas en pestañas nuevas.
 - Las etiquetas de título, artista o álbum sustituyen el nombre del archivo en el rótulo y muestran los detalles disponibles. La carátula integrada aparece junto al rótulo y en las tarjetas de la barra lateral, incluida la encontrada durante los escaneos en segundo plano. La lectura se realiza después de iniciar la reproducción para no retrasarla.
-- Elige Espectro, Osciloscopio, Forma de onda, Radial, Partículas, Aurora, Túnel, Relieve, Hélice, Matriz, Fuegos artificiales o Efectos desactivados. Las flechas junto al selector, `V` y `Shift+V`, recorren los estilos; la elección se recuerda.
+- Elige Espectro, Osciloscopio, Forma de onda, Radial, Partículas, Aurora, Túnel, Relieve, Hélice, Matriz, Prisma o Efectos desactivados. Las flechas junto al selector, `V` y `Shift+V`, recorren los estilos; la elección se recuerda.
+- El **Ecualizador** de la barra de herramientas ofrece diez bandas, preamplificador, limitador, seis preajustes, mezclas personalizadas reutilizables, restablecimiento y omisión del procesamiento DSP para audio y video locales. YouTube queda excluido.
+- Prisma convierte la forma de onda en vivo en un haz entrante y divide el espectro de frecuencias en cintas de colores.
 - Forma de onda desplaza una envolvente estilo editor con cuerpo RMS y topes de pico alrededor de un eje central. Las visualizaciones reaccionan a la pista, se detienen al ocultar la app y permanecen estáticas cuando el movimiento reducido está activado.
 
 ---
