@@ -143,6 +143,7 @@ Los videos se reproducen en la misma ventana con controles compactos superpuesto
 
 - Haz clic en el video para pausar o reanudar y doble clic para ir a pantalla completa.
 - Usa los botones Anterior y Siguiente para saltar entre los videos de la carpeta.
+- Las flechas laterales del visor de imágenes siguen visibles en los reproductores y avanzan por la lista de archivos de la pestaña exactamente igual que sobre una imagen. Se desvanecen junto con el resto de los controles de reproducción.
 - El panel de velocidad del menú **…** ofrece de 0,25× a 3× con indicador, deslizador y presets; cámbialo en ciclo con `>` / `<`.
 - Al pasar el puntero por la barra de progreso se muestra la marca de tiempo y una vista previa del fotograma.
 - Las preferencias de loop, volumen, silencio, velocidad y reproducción automática se conservan entre sesiones.
@@ -160,6 +161,7 @@ CyberViewer reproduce archivos MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC y M4A sin c
 - El audio comparte los controles del reproductor de video, los atajos de teclado, el volumen, el loop y la velocidad. Los controles permanecen visibles en modo ventana; solo se ocultan automáticamente en pantalla completa.
 - Anterior y Siguiente se mantienen entre archivos de audio y reemplazan la pestaña actual por defecto; usa el menú del reproductor para abrir las pistas vecinas en pestañas nuevas.
 - Las etiquetas de título, artista o álbum sustituyen el nombre del archivo en el rótulo y muestran los detalles disponibles. La carátula integrada aparece junto al rótulo y en las tarjetas de la barra lateral, incluida la encontrada durante los escaneos en segundo plano. La lectura se realiza después de iniciar la reproducción para no retrasarla.
+- Haz clic en el título de la pista o en su carátula para abrir **Propiedades** del archivo en reproducción, el mismo inspector que abre `P`.
 - Elige Espectro, Osciloscopio, Forma de onda, Radial, Partículas, Aurora, Túnel, Relieve, Hélice, Matriz, Prisma o Efectos desactivados. Las flechas junto al selector, `V` y `Shift+V`, recorren los estilos; la elección se recuerda.
 - El **Ecualizador** de la barra de herramientas ofrece diez bandas, preamplificador, limitador, seis preajustes, mezclas personalizadas reutilizables, restablecimiento y omisión del procesamiento DSP para audio y video locales. YouTube queda excluido.
 - Prisma convierte la forma de onda en vivo en un haz entrante y divide el espectro de frecuencias en cintas de colores.

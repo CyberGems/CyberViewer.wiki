@@ -143,6 +143,7 @@ Videos play in the same window with compact overlay controls that hide during pl
 
 - Click the video to pause or resume, and double-click it for fullscreen.
 - Use the previous and next buttons to jump between videos in the folder.
+- The side arrows from the image viewer stay on screen in the players and step through the tab's file list exactly like they do over an image. They fade with the rest of the playback controls.
 - The speed panel in the **…** menu offers 0.25×–3× with a display, a slider, and presets; cycle it with `>` / `<`.
 - Hovering the seek bar shows a timestamp and a frame preview.
 - Loop, volume, mute, speed, and autoplay preferences persist between sessions.
@@ -160,6 +161,7 @@ CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC, and M4A files without c
 - Audio shares the video player controls, keyboard shortcuts, volume, loop, and speed settings. The transport stays visible in windowed mode; only fullscreen auto-hides it.
 - Previous and next stay within audio files and replace the current tab by default; use the player menu to open neighboring tracks in new tabs.
 - Title, artist, or album tags replace the file name in the caption and show the available details. Embedded cover art appears beside the caption and on sidebar cards, including art found during background scans. Tags are read after playback starts so they do not delay it.
+- Click the track title or its cover art to open **Properties** for the playing file, the same inspector `P` opens.
 - Choose Spectrum, Oscilloscope, Waveform, Radial, Particles, Aurora, Tunnel, Terrain, Helix, Matrix, Prism, or Effects off. The arrows beside the picker, `V`, and `Shift+V`, step through the styles; the selection is remembered.
 - The toolbar **Equalizer** provides ten bands, preamp, limiter, six presets, reusable custom mixes, reset and DSP bypass for local audio and video. YouTube is excluded.
 - Prism turns the live waveform into an incoming beam and splits the frequency spectrum into coloured ribbons.
