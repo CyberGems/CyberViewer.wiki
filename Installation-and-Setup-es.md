@@ -30,7 +30,7 @@ El instalador es la opción recomendada para el uso habitual:
 
 El instalador escribe asociaciones por usuario para los tipos multimedia seleccionados. Puedes cambiar el visor predeterminado después en **Configuración de Windows > Aplicaciones > Aplicaciones predeterminadas**.
 
-El instalador también crea accesos directos en el menú Inicio y el escritorio, e incluye tanto la aplicación como su runtime de Electron. Sus propias pantallas están en inglés y español; la app incluye inglés, español, alemán, francés e italiano.
+El instalador también crea accesos directos en el menú Inicio y el escritorio, e incluye tanto la aplicación como su runtime de Electron. Sus propias pantallas están en inglés y español; la app incluye inglés, español, alemán, francés, italiano y portugués.
 
 ### Versión portable
 

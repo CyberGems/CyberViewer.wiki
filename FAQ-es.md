@@ -171,7 +171,7 @@ Haz un fork del repositorio, crea una rama enfocada, implementa el cambio y env�
 
 ### ¿Cómo ayudo con las traducciones?
 
-Las cadenas de la interfaz viven en `i18n/locales/`, un archivo JSON por idioma (inglés, español, alemán, francés e italiano). Cuando cambies texto visible para el usuario, actualiza todos los idiomas incluidos y ejecuta `npm run i18n:check`, que falla ante claves ausentes o desalineadas.
+Las cadenas de la interfaz viven en `i18n/locales/`, un archivo JSON por idioma (inglés, español, alemán, francés, italiano y portugués). Cuando cambies texto visible para el usuario, actualiza todos los idiomas incluidos y ejecuta `npm run i18n:check`, que falla ante claves ausentes o desalineadas.
 
 ### ¿Cómo puedo donar?
 

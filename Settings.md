@@ -12,7 +12,7 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 
 | Setting | Description |
 |---|---|
-| **Language** | Choose English, Spanish, German, French or Italian for the interface, or Automatic to follow the Windows language. English is used when the system language is not shipped. |
+| **Language** | Choose English, Spanish, German, French, Italian or Portuguese for the interface, or Automatic to follow the Windows language. English is used when the system language is not shipped. |
 | **Target Monitor** | Use the last monitor or force a specific connected display when opening the app. |
 | **Restore previous session** | Recover the previous tabs, views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
 | **Remember playback state between tabs** | Enabled by default. A playing video, audio track, or YouTube item resumes when you return to its tab; a paused item stays paused. With this option off, returning to a tab always leaves the media paused. |
