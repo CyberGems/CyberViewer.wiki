@@ -10,7 +10,7 @@
 
 > New here? Start with [How do you use CyberViewer?](How-Do-You-Use) for simple everyday examples.
 
-CyberViewer is free and open source under the GPLv3 license. The interface is available in English and Spanish.
+CyberViewer is free and open source under the GPLv3 license. The interface is available in English, Spanish and German.
 
 ---
 

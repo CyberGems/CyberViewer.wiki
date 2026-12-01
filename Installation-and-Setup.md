@@ -30,7 +30,7 @@ The installer is the recommended option for regular use:
 
 The installer writes per-user associations for the selected media types. You can change the default viewer later under **Windows Settings > Apps > Default apps**.
 
-The installer also creates Start Menu and Desktop shortcuts, supports English and Spanish, and includes both the application and its Electron runtime.
+The installer also creates Start Menu and Desktop shortcuts, and includes both the application and its Electron runtime. Its own screens are available in English and Spanish; the app ships English, Spanish and German.
 
 ### Portable Build
 

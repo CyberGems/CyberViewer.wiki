@@ -171,7 +171,7 @@ Haz un fork del repositorio, crea una rama enfocada, implementa el cambio y env�
 
 ### ¿Cómo ayudo con las traducciones?
 
-Las cadenas de la interfaz se mantienen en `i18n/ui.json`. Envía un pull request con las actualizaciones correspondientes en inglés y español cuando cambies texto visible para el usuario.
+Las cadenas de la interfaz viven en `i18n/locales/`, un archivo JSON por idioma (inglés, español y alemán). Cuando cambies texto visible para el usuario, actualiza todos los idiomas incluidos y ejecuta `npm run i18n:check`, que falla ante claves ausentes o desalineadas.
 
 ### ¿Cómo puedo donar?
 
