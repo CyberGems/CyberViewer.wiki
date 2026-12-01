@@ -12,7 +12,7 @@ Abre la configuración desde el botón de engranaje de la barra de título o pul
 
 | Ajuste | Descripción |
 |---|---|
-| **Idioma** | Elige inglés, español o alemán para la interfaz, o Automático para seguir el idioma de Windows. Se usa inglés cuando el idioma del sistema no está incluido. |
+| **Idioma** | Elige inglés, español, alemán, francés o italiano para la interfaz, o Automático para seguir el idioma de Windows. Se usa inglés cuando el idioma del sistema no está incluido. |
 | **Monitor de apertura** | Usa el último monitor o fuerza una pantalla conectada concreta al abrir la app. |
 | **Restaurar sesión anterior** | Recupera las pestañas, las vistas y las rotaciones pendientes al iniciar CyberViewer. Consulta [Visualización](Viewing-es). |
 | **Recordar el estado de reproducción entre pestañas** | Activado por defecto. Un video, una pista de audio o un elemento de YouTube en reproducción continúa al volver a su pestaña; uno pausado sigue pausado. Con esta opción desactivada, al volver a una pestaña el medio siempre queda pausado. |

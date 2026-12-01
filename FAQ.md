@@ -171,7 +171,7 @@ Fork the repository, create a focused branch, implement the change, and submit a
 
 ### How can I help with translations?
 
-UI strings live in `i18n/locales/`, one JSON file per language (English, Spanish and German). When you change user-facing text, update every shipped locale and run `npm run i18n:check`, which fails on missing or mismatched keys.
+UI strings live in `i18n/locales/`, one JSON file per language (English, Spanish, German, French and Italian). When you change user-facing text, update every shipped locale and run `npm run i18n:check`, which fails on missing or mismatched keys.
 
 ### How can I donate?
 

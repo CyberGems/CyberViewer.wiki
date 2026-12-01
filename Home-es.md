@@ -10,7 +10,7 @@
 
 > ¿Eres nuevo? Empieza con [¿Cómo se usa CyberViewer?](How-Do-You-Use-es) para ver ejemplos sencillos del día a día.
 
-CyberViewer es software libre y de código abierto bajo la licencia GPLv3. La interfaz está disponible en inglés, español y alemán.
+CyberViewer es software libre y de código abierto bajo la licencia GPLv3. La interfaz está disponible en inglés, español, alemán, francés e italiano.
 
 ---
 
