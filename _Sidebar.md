@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberViewer?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones**
 - [Visualización](Viewing-es)
@@ -29,6 +30,7 @@
 
 **Getting Started**
 - [How Do You Use CyberViewer?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Features**
 - [Viewing](Viewing)
