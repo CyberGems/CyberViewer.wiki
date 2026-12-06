@@ -19,7 +19,7 @@ CyberViewer es software libre y de código abierto bajo la licencia GPLv3. La in
 | Área | Qué ofrece CyberViewer |
 |---|---|
 | **Visualización** | Carga rápida de imágenes, navegación por pestañas con restauración opcional de la sesión, exploración de carpetas, miniaturas, zoom, desplazamiento, pantalla completa, reproducción de GIF animados y compatibilidad con AVIF |
-| **Reproducción multimedia** | Video local (MP4, M4V, WebM, MOV, MKV) y audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) con controles compartidos y visualizaciones reactivas, además de videos y playlists de YouTube en un reproductor aislado |
+| **Reproducción multimedia** | Video local (MP4, M4V, WebM, MOV, MKV) y audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) con controles compartidos, visualizaciones reactivas y editor integrado de etiquetas ID3v1/ID3v2 y carátulas MP3, además de videos y playlists de YouTube en un reproductor aislado |
 | **Edición** | Rotar, recortar, redimensionar, voltear, brillo, contraste, saturación, desenfoque, escala de grises e invertir |
 | **Presentaciones** | Controles de presentación, intervalos de 2 / 3 / 5 / 10 s, modo loop e inicio opcional en pantalla completa |
 | **Flujo de archivos** | Guardar, Guardar Como, copiar al portapapeles, rutas de archivos, Papelera de reciclaje, exportar a PDF, imprimir, favoritos, historial reciente y estilos de fondo de pantalla |
@@ -53,6 +53,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 
 - [Visualización](Viewing-es) : abre imágenes y carpetas, navega, amplía, desplaza, usa la pantalla completa, trabaja con pestañas multimedia y restaura la sesión, y reproduce archivos locales o contenido de YouTube.
 - [Edición](Editing-es) : rota, recorta, redimensiona, ajusta y voltea imágenes.
+- [Editor de etiquetas MP3](MP3-Tag-Editor-es) : edita metadatos ID3v1/ID3v2, letras y carátulas incrustadas, y calcula ganancia de pista o BPM.
 - [Presentación](Slideshow-es) : inicia presentaciones, configura los tiempos, usa el modo loop y controla la pantalla completa.
 - [Operaciones con archivos](File-Operations-es) : consulta las propiedades multimedia, guarda, copia, elimina, exporta, imprime, gestiona favoritos y establece el fondo de pantalla.
 

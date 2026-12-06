@@ -19,7 +19,7 @@ CyberViewer is free and open source under the GPLv3 license. The interface is av
 | Area | What CyberViewer provides |
 |---|---|
 | **Viewing** | Fast image loading, tabbed browsing with optional session restore, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
-| **Media playback** | Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) with shared controls and reactive visualizations, plus isolated YouTube video and playlist playback |
+| **Media playback** | Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) with shared controls, reactive visualizations, and built-in MP3 ID3v1/ID3v2 tag and cover editing, plus isolated YouTube video and playlist playback |
 | **Editing** | Rotate, crop, resize, flip, brightness, contrast, saturation, blur, grayscale, and invert |
 | **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
 | **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, recent history, and wallpaper styles |
@@ -53,6 +53,7 @@ The full per-app statement, including the list of automatic connections and how 
 
 - [Viewing](Viewing) : Open images and folders, navigate, zoom, pan, use fullscreen, work with media tabs and session restore, and play local media or YouTube content.
 - [Editing](Editing) : Rotate, crop, resize, adjust, and flip images.
+- [MP3 Tag Editor](MP3-Tag-Editor) : Edit ID3v1/ID3v2 metadata, lyrics, and embedded cover art, and calculate Track Gain or BPM.
 - [Slideshow](Slideshow) : Start presentations, configure timing, use loop mode, and control fullscreen behavior.
 - [File Operations](File-Operations) : Inspect media properties, save, copy, delete, export, print, manage favorites, and set the desktop wallpaper.
 

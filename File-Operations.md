@@ -66,6 +66,8 @@ Image, local video, and audio context menus offer **Copy File Name**. Disk-backe
 
 The **Properties** panel is also available for images, local videos, audio tracks, and YouTube videos or playlists. It shows relevant file or media details, a local video frame or YouTube thumbnail when available, and copy actions for the source path or link and a concise summary.
 
+For local `.mp3` files, **Properties** opens the built-in [MP3 Tag Editor](MP3-Tag-Editor) to edit ID3v1/ID3v2 metadata, lyrics, and embedded cover art without leaving the viewer.
+
 ---
 
 ## Move to the Recycle Bin

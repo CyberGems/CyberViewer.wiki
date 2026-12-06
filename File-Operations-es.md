@@ -66,6 +66,8 @@ Los menús contextuales de imágenes, videos locales y audio ofrecen **Copiar no
 
 El panel **Propiedades** también está disponible para imágenes, videos locales, pistas de audio y videos o playlists de YouTube. Muestra los detalles relevantes del archivo o multimedia, un fotograma de video local o la miniatura de YouTube cuando están disponibles, y acciones para copiar la ruta o el enlace de origen y un resumen conciso.
 
+En archivos `.mp3` locales, **Propiedades** abre además el [Editor de etiquetas MP3](MP3-Tag-Editor-es) integrado para editar metadatos ID3v1/ID3v2, letras y carátulas incrustadas sin salir del visor.
+
 ---
 
 ## Mover a la Papelera de reciclaje

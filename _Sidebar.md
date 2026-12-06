@@ -12,6 +12,7 @@
 # Funciones
 - [Visualización](Viewing-es)
 - [Edición](Editing-es)
+- [Editor de etiquetas MP3](MP3-Tag-Editor-es)
 - [Presentación](Slideshow-es)
 - [Operaciones con archivos](File-Operations-es)
 
@@ -35,6 +36,7 @@
 # Features
 - [Viewing](Viewing)
 - [Editing](Editing)
+- [MP3 Tag Editor](MP3-Tag-Editor)
 - [Slideshow](Slideshow)
 - [File Operations](File-Operations)
 
