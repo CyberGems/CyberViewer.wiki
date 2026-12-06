@@ -131,6 +131,20 @@ Las pistas de audio comparten estos atajos de reproducción y sus ajustes de vol
 
 ---
 
+## Editor de etiquetas MP3
+
+Estos atajos se aplican mientras el [Editor de etiquetas MP3](MP3-Tag-Editor-es) está abierto dentro de **Propiedades** para un archivo `.mp3` local:
+
+| Atajo | Acción |
+|---|---|
+| `P` | Abre **Propiedades** y el Editor de etiquetas MP3 de la pista activa. |
+| `Ctrl+S` | Guarda los cambios pendientes de etiquetas y carátula. |
+| `Ctrl+V` | Pega una imagen del portapapeles en la carátula de **Básico** (cuando ningún campo de texto tiene el foco). |
+| `←` / `→` | Cambia entre **Básico**, **Letra**, **ID3v1** e **ID3v2** cuando el foco está en la barra de pestañas. |
+| `Escape` | Cierra una capa abierta (**Campos desconocidos...**, lista o menú), o pide confirmación antes de descartar cambios sin guardar. |
+
+---
+
 ## Presentación
 
 | Atajo | Acción |

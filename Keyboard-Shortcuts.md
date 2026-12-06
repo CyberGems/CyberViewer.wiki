@@ -131,6 +131,20 @@ Audio tracks share these playback shortcuts and their volume, loop, and speed se
 
 ---
 
+## MP3 Tag Editor
+
+These shortcuts apply while the [MP3 Tag Editor](MP3-Tag-Editor) is open inside **Properties** for a local `.mp3` file:
+
+| Shortcut | Action |
+|---|---|
+| `P` | Open **Properties** and the MP3 Tag Editor for the active track. |
+| `Ctrl+S` | Save pending tag and cover changes. |
+| `Ctrl+V` | Paste an image from the clipboard into the **Basic** cover preview (when no text field has focus). |
+| `Left Arrow` / `Right Arrow` | Switch between **Basic**, **Lyrics**, **ID3v1**, and **ID3v2** when focus is on the tab bar. |
+| `Escape` | Close an open overlay (**Unknown fields...**, dropdown, or menu), or prompt before discarding unsaved edits. |
+
+---
+
 ## Slideshow
 
 | Shortcut | Action |
