@@ -6,11 +6,11 @@
 
 <h1 align="center">Welcome to the CyberViewer Wiki</h1>
 
-**CyberViewer** is a fast, lightweight image, video, and audio viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, plays local media and isolated YouTube videos or playlists in dedicated tabs, and includes practical editing tools for everyday work.
+**CyberViewer** is a fast, lightweight image, video, and audio viewer for Windows with a modern neon interface. It opens images through a custom streaming protocol, browses folders with thumbnails, plays local media in dedicated tabs, and plays YouTube videos or playlists in the official embedded player inside a sandboxed view. Practical editing tools cover everyday work.
 
 > New here? Start with [How do you use CyberViewer?](How-Do-You-Use) for simple everyday examples.
 
-CyberViewer is free and open source under the GPLv3 license. The interface is available in English, Spanish, German, French, Italian and Portuguese.
+CyberViewer is free and open source under the GNU General Public License v3.0 only (SPDX: GPL-3.0-only). The interface ships six languages: English, Spanish, German, French, Italian and Portuguese (Brazil).
 
 ---
 
@@ -19,7 +19,7 @@ CyberViewer is free and open source under the GPLv3 license. The interface is av
 | Area | What CyberViewer provides |
 |---|---|
 | **Viewing** | Fast image loading, tabbed browsing with optional session restore, folder browsing, thumbnails, zoom, pan, fullscreen, animated GIF playback, and AVIF support |
-| **Media playback** | Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) with shared controls, reactive visualizations, and built-in MP3 ID3v1/ID3v2 tag and cover editing, plus isolated YouTube video and playlist playback |
+| **Media playback** | Local video (MP4, M4V, WebM, MOV, MKV) and audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) with shared controls, reactive visualizations, and built-in MP3 ID3v1/ID3v2 tag and cover editing, plus YouTube video and playlist playback in the official embedded player |
 | **Editing** | Rotate, crop, resize, flip, brightness, contrast, saturation, blur, grayscale, and invert |
 | **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
 | **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, recent history, and wallpaper styles |

@@ -2,7 +2,7 @@
 
 # Visualización
 
-CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la navegación por carpetas gracias a la barra lateral de miniaturas, el zoom, el desplazamiento y los modos de pantalla completa. Las imágenes, los videos locales y el audio se abren en pestañas multimedia con restauración opcional de la sesión; los videos y las playlists de YouTube usan un reproductor aislado.
+CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la navegación por carpetas gracias a la barra lateral de miniaturas, el zoom, el desplazamiento y los modos de pantalla completa. Las imágenes, los videos locales y el audio se abren en pestañas multimedia con restauración opcional de la sesión; los videos y las playlists de YouTube se reproducen en el reproductor oficial incrustado en una vista aislada.
 
 ---
 
@@ -342,7 +342,7 @@ Elige **Abrir enlace de YouTube** en el menú principal o pulsa `Ctrl+L` para pe
 
 CyberViewer conserva hasta 10 rutas de imágenes recientes y 10 rutas de carpetas recientes:
 
-- Accede desde Archivo > Imágenes recientes o Archivo > Carpetas recientes.
+- Accede desde Archivo > Archivos recientes o Archivo > Carpetas recientes.
 - La bandeja del sistema puede mostrar la misma lista de imágenes recientes.
 - Borra el historial de imágenes, de carpetas o de la bandeja desde el menú correspondiente o desde Configuración.
 - Los archivos y carpetas que ya no existen se eliminan cuando CyberViewer detecta que no están disponibles.

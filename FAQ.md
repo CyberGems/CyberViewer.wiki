@@ -14,7 +14,7 @@ CyberViewer is a Windows viewer for images, local video and audio, and YouTube v
 
 ### Is CyberViewer free?
 
-Yes. CyberViewer is free and open source under the GPLv3 license. See the [Donate section](https://github.com/CyberGems/CyberViewer#-donate) if you would like to support the project.
+Yes. CyberViewer is free and open source under the GNU General Public License v3.0 only (SPDX: GPL-3.0-only). See the [Donate section](https://github.com/CyberGems/CyberViewer#-donate) if you would like to support the project.
 
 ### What image formats are supported?
 

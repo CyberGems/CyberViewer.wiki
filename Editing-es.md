@@ -49,8 +49,8 @@ Usa los botones Deshacer y Rehacer junto a los controles de rotación, o los ata
 
 | Acción | Atajo |
 |---|---|
-| **Deshacer** | `Ctrl+Z` o `Cmd+Z` |
-| **Rehacer** | `Ctrl+Y`, `Cmd+Y` o `Ctrl/Cmd+Mayús+Z` |
+| **Deshacer** | `Ctrl+Z` |
+| **Rehacer** | `Ctrl+Y` o `Ctrl+Mayús+Z` |
 
 - Cada pestaña tiene un historial independiente. Cambiar de pestaña no mueve ni mezcla sus pasos.
 - Los pasos de rotación reutilizan la misma imagen de origen comprimida y solo guardan cambios de orientación, por lo que los giros repetidos no vuelven a comprimir los píxeles.

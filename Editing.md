@@ -49,8 +49,8 @@ Use the Undo and Redo buttons beside the rotation controls, or the keyboard shor
 
 | Action | Shortcut |
 |---|---|
-| **Undo** | `Ctrl+Z` or `Cmd+Z` |
-| **Redo** | `Ctrl+Y`, `Cmd+Y`, or `Ctrl/Cmd+Shift+Z` |
+| **Undo** | `Ctrl+Z` |
+| **Redo** | `Ctrl+Y` or `Ctrl+Shift+Z` |
 
 - Each tab has an independent history. Switching tabs does not move or mix its steps.
 - Rotation steps reuse the same compressed source image and store only orientation changes, so repeated turns do not recompress the pixels.

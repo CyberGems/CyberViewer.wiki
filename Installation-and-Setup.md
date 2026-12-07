@@ -84,7 +84,7 @@ npm run lint
 npm run i18n:sync
 ```
 
-`npm run i18n:sync` regenerates the runtime localization loader after changing `i18n/ui.json`.
+`npm run i18n:sync` regenerates `i18n/ui.json`, `i18n/ui.js`, `i18n/menu.json` and `i18n/tray.js` from `i18n/locales/<code>.json`. Edit the catalogs only.
 
 ### Production Builds
 

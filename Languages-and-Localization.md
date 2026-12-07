@@ -2,17 +2,17 @@
 
 # Languages and localization in CyberViewer
 
-CyberViewer can display its interface in several languages. This page explains the language target, how to switch, and what the translations cover.
+CyberViewer ships six interface languages: English, Spanish, German, French, Italian and Portuguese (Brazil). This page explains how to switch and what the translations cover.
 
-The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Every app with a language catalog ships all six.
+English is the reference locale and the fallback. German, French, Italian and Portuguese (Brazil) have complete catalogs but no native-speaker review yet. Every app in the suite with a language catalog ships the same six.
 
 ---
 
 ## Change the interface language
 
-1. Open **Settings** in CyberViewer.
-2. Select **Interface language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+1. Open Settings in CyberViewer.
+2. On the General tab, choose Language.
+3. Select Automatic (system) to follow Windows, or pick one of the six languages. The change applies immediately; no restart is needed.
 
 The chosen language is stored in the app settings and stays active after the app closes.
 

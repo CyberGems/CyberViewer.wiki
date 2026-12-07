@@ -2,7 +2,7 @@
 
 # Viewing
 
-CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes. Images, local videos, and audio open in media tabs with optional session restore; YouTube videos and playlists use an isolated player.
+CyberViewer opens supported images quickly and keeps folder navigation responsive with a thumbnail sidebar, zoom, pan, and fullscreen modes. Images, local videos, and audio open in media tabs with optional session restore; YouTube videos and playlists play in the official embedded player inside a sandboxed view.
 
 ---
 
@@ -342,7 +342,7 @@ Choose **Open YouTube link** in the main menu or press `Ctrl+L` to paste a video
 
 CyberViewer keeps up to 10 recent image paths and 10 recent folder paths:
 
-- Access them from File > Recent images or File > Recent folders.
+- Access them from File > Recent files or File > Recent folders.
 - The system tray can show the same recent image list.
 - Clear image history, folder history, or tray recents from the relevant menu or Settings.
 - Missing files and folders are removed when CyberViewer detects that they are no longer available.

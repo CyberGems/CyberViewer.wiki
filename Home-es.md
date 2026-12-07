@@ -6,11 +6,11 @@
 
 <h1 align="center">¡Bienvenido al wiki de CyberViewer!</h1>
 
-**CyberViewer** es un visor de imágenes, video y audio rápido y ligero para Windows, con una interfaz neon moderna. Abre imágenes mediante un protocolo de transmisión propio, recorre carpetas con miniaturas, reproduce archivos multimedia locales y videos o playlists aisladas de YouTube en pestañas dedicadas, e incluye herramientas de edición prácticas para el día a día.
+**CyberViewer** es un visor de imágenes, video y audio rápido y ligero para Windows, con una interfaz neon moderna. Abre imágenes mediante un protocolo de transmisión propio, recorre carpetas con miniaturas, reproduce archivos multimedia locales en pestañas dedicadas y reproduce videos o playlists de YouTube en el reproductor oficial incrustado en una vista aislada. Las herramientas de edición prácticas cubren el día a día.
 
 > ¿Eres nuevo? Empieza con [¿Cómo se usa CyberViewer?](How-Do-You-Use-es) para ver ejemplos sencillos del día a día.
 
-CyberViewer es software libre y de código abierto bajo la licencia GPLv3. La interfaz está disponible en inglés, español, alemán, francés, italiano y portugués.
+CyberViewer es software libre y de código abierto bajo la Licencia Pública General GNU v3.0 solo (identificador SPDX: GPL-3.0-only). La interfaz incluye seis idiomas: inglés, español, alemán, francés, italiano y portugués (Brasil).
 
 ---
 
@@ -19,7 +19,7 @@ CyberViewer es software libre y de código abierto bajo la licencia GPLv3. La in
 | Área | Qué ofrece CyberViewer |
 |---|---|
 | **Visualización** | Carga rápida de imágenes, navegación por pestañas con restauración opcional de la sesión, exploración de carpetas, miniaturas, zoom, desplazamiento, pantalla completa, reproducción de GIF animados y compatibilidad con AVIF |
-| **Reproducción multimedia** | Video local (MP4, M4V, WebM, MOV, MKV) y audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) con controles compartidos, visualizaciones reactivas y editor integrado de etiquetas ID3v1/ID3v2 y carátulas MP3, además de videos y playlists de YouTube en un reproductor aislado |
+| **Reproducción multimedia** | Video local (MP4, M4V, WebM, MOV, MKV) y audio (MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, M4A) con controles compartidos, visualizaciones reactivas y editor integrado de etiquetas ID3v1/ID3v2 y carátulas MP3, además de videos y playlists de YouTube en el reproductor oficial incrustado en una vista aislada |
 | **Edición** | Rotar, recortar, redimensionar, voltear, brillo, contraste, saturación, desenfoque, escala de grises e invertir |
 | **Presentaciones** | Controles de presentación, intervalos de 2 / 3 / 5 / 10 s, modo loop e inicio opcional en pantalla completa |
 | **Flujo de archivos** | Guardar, Guardar Como, copiar al portapapeles, rutas de archivos, Papelera de reciclaje, exportar a PDF, imprimir, favoritos, historial reciente y estilos de fondo de pantalla |

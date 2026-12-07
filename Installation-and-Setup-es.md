@@ -84,7 +84,7 @@ npm run lint
 npm run i18n:sync
 ```
 
-`npm run i18n:sync` regenera el cargador de localización en tiempo de ejecución después de cambiar `i18n/ui.json`.
+`npm run i18n:sync` regenera `i18n/ui.json`, `i18n/ui.js`, `i18n/menu.json` e `i18n/tray.js` desde `i18n/locales/<code>.json`. Edita solo los catálogos.
 
 ### Compilaciones de producción
 
