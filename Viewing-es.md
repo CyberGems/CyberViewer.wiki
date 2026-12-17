@@ -16,7 +16,7 @@ CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la naveg
 | **Arrastrar y soltar** | Suelta una imagen o una carpeta sobre el visor. |
 | **Ctrl+V** | Pega una imagen desde el portapapeles. |
 | **Línea de comandos** | Ejecuta `CyberViewer.exe "ruta\a\imagen.png"`. |
-| **Menú contextual del Explorador** | Haz clic derecho en una imagen compatible y elige CyberViewer. |
+| **Menú contextual del Explorador** | Haz clic derecho en una imagen compatible y elige la entrada de vista previa para abrirla en CyberViewer. |
 
 ### Pantalla de bienvenida
 

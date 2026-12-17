@@ -134,7 +134,7 @@ Consulta [Bandeja del sistema](System-Tray-es) para la tarjeta de la bandeja, to
 
 ## Menú contextual del Explorador
 
-Abre **Configuración > Sistema > Menú contextual** para añadir una acción de CyberViewer al menú contextual del Explorador de Windows para archivos de imagen compatibles. La integración se guarda para el usuario actual de Windows y se puede desactivar desde el mismo ajuste.
+Abre **Configuración > Sistema > Menú contextual** para añadir una acción de CyberViewer al menú contextual del Explorador de Windows para archivos de imagen compatibles. Al hacer clic derecho en uno aparece una entrada de vista previa con una miniatura, el icono de la app y una etiqueta en el idioma de la interfaz; al elegirla se abre el archivo en CyberViewer. La integración se guarda para el usuario actual de Windows y se puede desactivar desde el mismo ajuste.
 
 ---
 

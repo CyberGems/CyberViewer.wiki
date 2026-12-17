@@ -27,7 +27,7 @@ Abre la configuración desde el botón de engranaje de la barra de título o pul
 | Tema | Descripción |
 |---|---|
 | **CyberViewer** | Interfaz oscura con acento de color (predeterminado) |
-| **Gris** | Solo escala de grises, sin color |
+| **Gris** | Escala de grises sobria que conserva el tinte de acento elegido; Plata le da un aspecto monocromático |
 | **Claro** | Interfaz clara con acento de color |
 
 ### Color de acento
@@ -44,6 +44,7 @@ Elige el acento usado en toda la interfaz:
 | **Azul** | `#4d8dff` |
 | **Rojo** | `#ff5c6c` |
 | **Menta** | `#45e0c0` |
+| **Plata** | `#c9c9c9` |
 
 ### Fondo de transparencia
 

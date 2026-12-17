@@ -155,7 +155,7 @@ For an installed build, try launching it again after closing any stale process a
 
 ### File associations are not working
 
-Re-run the installer or choose CyberViewer manually under **Windows Settings > Apps > Default apps**. For the Explorer right-click entry, enable **Settings > System > Context menu**.
+Re-run the installer or choose CyberViewer manually under **Windows Settings > Apps > Default apps**. For the Explorer right-click preview entry, enable **Settings > System > Context menu**.
 
 ---
 

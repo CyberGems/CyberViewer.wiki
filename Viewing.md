@@ -16,7 +16,7 @@ CyberViewer opens supported images quickly and keeps folder navigation responsiv
 | **Drag and drop** | Drop an image or folder onto the viewer. |
 | **Ctrl+V** | Paste an image from the clipboard. |
 | **Command line** | Launch `CyberViewer.exe "path\to\image.png"`. |
-| **Explorer context menu** | Right-click a supported image and choose CyberViewer. |
+| **Explorer context menu** | Right-click a supported image, then choose the preview entry to open it in CyberViewer. |
 
 ### Welcome Screen
 

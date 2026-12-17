@@ -27,7 +27,7 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 | Theme | Description |
 |---|---|
 | **CyberViewer** | Dark interface with an accent color (default) |
-| **Gray** | Grayscale only, without color |
+| **Gray** | Refined grayscale that keeps the selected accent tint; Silver gives it a monochrome look |
 | **Light** | Light interface with an accent color |
 
 ### Accent Color
@@ -44,6 +44,7 @@ Choose the accent used throughout the interface:
 | **Blue** | `#4d8dff` |
 | **Red** | `#ff5c6c` |
 | **Mint** | `#45e0c0` |
+| **Silver** | `#c9c9c9` |
 
 ### Transparency Background
 

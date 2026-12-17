@@ -155,7 +155,7 @@ En una instalación, inténtalo de nuevo después de cerrar cualquier proceso re
 
 ### Las asociaciones de archivos no funcionan
 
-Vuelve a ejecutar el instalador o elige CyberViewer manualmente en **Configuración de Windows > Aplicaciones > Aplicaciones predeterminadas**. Para la entrada del menú contextual del Explorador, activa **Configuración > Sistema > Menú contextual**.
+Vuelve a ejecutar el instalador o elige CyberViewer manualmente en **Configuración de Windows > Aplicaciones > Aplicaciones predeterminadas**. Para la entrada de vista previa del menú contextual del Explorador, activa **Configuración > Sistema > Menú contextual**.
 
 ---
 
