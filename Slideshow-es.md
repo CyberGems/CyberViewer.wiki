@@ -36,6 +36,10 @@ La navegación manual omite las imágenes ocultas de la barra lateral. Cambiar e
 
 La barra de presentación y los demás controles flotantes se desvanecen tras un periodo de inactividad. Mueve el puntero sobre el visor para volver a mostrarlos. Mantener el puntero sobre la barra de presentación la deja visible mientras usas sus controles.
 
+![Presentación en ventana pausada con la barra de presentación visible sobre la imagen actual](images/wiki-slideshow-es.png)
+
+*Presentación en ventana pausada con la barra de presentación y sus controles de reproducción visibles.*
+
 Durante una presentación activa, el clic derecho sobre el visor abre un menú de presentación con acciones de reproducción, navegación, loop, intervalo y salida.
 
 ---

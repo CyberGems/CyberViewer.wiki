@@ -36,6 +36,10 @@ Manual navigation skips images hidden from the sidebar. Changing the interval wh
 
 The presentation bar and other floating controls fade out after inactivity. Move the pointer over the viewer to reveal them again. Hovering the presentation bar keeps it visible while you use its controls.
 
+![Windowed slideshow paused with the presentation bar visible over the current image](images/wiki-slideshow-en.png)
+
+*Windowed slideshow paused with the presentation bar and its playback controls visible.*
+
 During an active slideshow, right-clicking the viewer opens a presentation menu with playback, navigation, loop, interval, and exit actions.
 
 ---
