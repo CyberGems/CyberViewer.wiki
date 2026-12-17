@@ -12,6 +12,10 @@ Abre la configuración desde el botón de engranaje de la barra de título o pul
 
 El campo de búsqueda está fijo en la parte superior de la barra lateral de configuración y filtra las seis pestañas a la vez sin dejar de permitir editar los controles coincidentes. Los resultados se agrupan bajo la pestaña y la sección a las que pertenecen, y un recuento en vivo indica cuántos ajustes coinciden.
 
+![Búsqueda de ajustes filtrando todas las pestañas con resultados agrupados por pestaña y sección](images/wiki-settings-search-es.png)
+
+*Búsqueda en todas las pestañas desde el campo fijo de la barra lateral; los controles coincidentes siguen siendo editables y los resultados conservan las cabeceras de pestaña y sección.*
+
 - Escribe para filtrar en el sitio; se buscan etiquetas, descripciones, nombres de sección, nombres de pestaña y etiquetas de opciones, nunca valores actuales, rutas ni datos guardados.
 - `Ctrl+F` enfoca y selecciona el campo de búsqueda mientras la configuración está abierta.
 - `Escape` borra primero una consulta no vacía; con la consulta vacía cierra la configuración como siempre.
