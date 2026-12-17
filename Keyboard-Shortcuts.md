@@ -44,6 +44,8 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 
 | Shortcut | Action |
 |---|---|
+| `Ctrl+T` | Open the welcome screen in a new tab. |
+| `Ctrl+K` | Open or close the searchable tab list. |
 | `Ctrl+Tab` | Switch to the next tab. |
 | `Ctrl+Shift+Tab` | Switch to the previous tab. |
 | `Ctrl+W` | Close the current tab. |

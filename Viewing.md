@@ -135,7 +135,7 @@ Multiple images open side by side in tabs:
 
 The tab context menu and switcher footer offer **Close duplicate tabs**, which removes one tab per file group. When the strip overflows, the mouse wheel scrolls it smoothly and the edge arrows remain available. Tab tooltips close when a context menu opens.
 
-The tab strip itself is full-featured: double-click the empty strip to open more files, right-click it for reopen-closed-tab and close-all, and open the list button for a searchable switcher.
+The tab strip itself is full-featured: the **+** button opens the welcome screen in a new tab (`Ctrl+T`) and opening a file from it replaces the placeholder, double-clicking the empty strip opens more files, right-clicking it offers reopen-closed-tab and close-all, and the list button (`Ctrl+K`) opens the searchable switcher. Arrow keys, `Home`, `End`, and `Delete` move through the strip when a tab has focus.
 
 Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 

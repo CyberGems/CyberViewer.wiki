@@ -135,7 +135,7 @@ Varias imágenes se abren lado a lado en pestañas:
 
 El menú contextual de las pestañas y el pie del selector ofrecen **Cerrar pestañas duplicadas**, que elimina una pestaña por grupo de archivos. Cuando la barra desborda, la rueda del ratón la desplaza suavemente y las flechas de los bordes siguen disponibles. Los tooltips de las pestañas se cierran al abrir un menú contextual.
 
-La barra de pestañas también ofrece más funciones: haz doble clic en la zona vacía para abrir más archivos, clic derecho para reabrir una pestaña cerrada o cerrar todas, y abre el botón de lista para un selector con búsqueda.
+La barra de pestañas también ofrece más funciones: el botón **+** abre la pantalla de bienvenida en una pestaña nueva (`Ctrl+T`) y abrir un archivo desde ella reemplaza el marcador, el doble clic en la zona vacía abre más archivos, el clic derecho reabre una pestaña cerrada o las cierra todas, y el botón de lista (`Ctrl+K`) abre el selector con búsqueda. Con una pestaña enfocada, las flechas, `Inicio`, `Fin` y `Delete` recorren la barra.
 
 Los atajos de las pestañas están en [Atajos de teclado](Keyboard-Shortcuts-es).
 

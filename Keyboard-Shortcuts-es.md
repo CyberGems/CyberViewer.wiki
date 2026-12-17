@@ -44,6 +44,8 @@ Para cambiarlo, abre **Configuración > Sistema**, haz clic en **Atajo de altern
 
 | Atajo | Acción |
 |---|---|
+| `Ctrl+T` | Abre la pantalla de bienvenida en una pestaña nueva. |
+| `Ctrl+K` | Abre o cierra la lista de pestañas con búsqueda. |
 | `Ctrl+Tab` | Cambia a la pestaña siguiente. |
 | `Ctrl+Shift+Tab` | Cambia a la pestaña anterior. |
 | `Ctrl+W` | Cierra la pestaña actual. |
