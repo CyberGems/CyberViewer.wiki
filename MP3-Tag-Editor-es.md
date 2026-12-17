@@ -32,6 +32,10 @@ Las pestañas de etiquetas y las herramientas de carátula aparecen automáticam
 
 Las pestañas que ya tienen etiquetas en disco muestran un punto indicador discreto. Dentro de **ID3v2**, haz clic en **Campos desconocidos...** para revisar y marcar para borrado marcos adicionales no estándar.
 
+![Modal de Propiedades con el editor de etiquetas ID3v2 abierto y metadatos de ejemplo](images/wiki-mp3-tag-editor-es.png)
+
+*Modal de Propiedades con la pestaña ID3v2 abierta y etiquetas rellenas.*
+
 ---
 
 ## Editar la carátula

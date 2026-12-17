@@ -32,6 +32,10 @@ The tag tabs and cover tools appear automatically for local `.mp3` files, while 
 
 Tabs that already contain tags on disk display a subtle indicator dot. Inside **ID3v2**, click **Unknown fields...** to view and optionally mark extra non-standard frames for deletion.
 
+![Properties modal with the ID3v2 tag editor open and sample metadata](images/wiki-mp3-tag-editor-en.png)
+
+*Properties modal with the ID3v2 tab open and populated tags.*
+
 ---
 
 ## Editing Cover Art
