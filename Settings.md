@@ -8,6 +8,17 @@ Open settings from the gear button in the title bar, or press `Ctrl+,`.
 
 ---
 
+## Searching settings
+
+The search field sits at the top of the settings sidebar and filters every tab at once while keeping the matching controls editable. Results are grouped under the tab and section they belong to, and a live count shows how many settings matched.
+
+- Type to filter in place; matching labels, descriptions, section names, tab names and option labels are searched, never current values, paths or saved data.
+- `Ctrl+F` focuses and selects the search field while Settings is open.
+- `Escape` clears a non-empty query first; with an empty query it closes Settings as usual.
+- The clear button or clearing the field restores the previous tab and scroll position.
+
+---
+
 ## General
 
 | Setting | Description |

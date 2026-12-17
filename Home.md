@@ -24,7 +24,7 @@ CyberViewer is free and open source under the GNU General Public License v3.0 on
 | **Presentations** | Slideshow controls, 2s / 3s / 5s / 10s intervals, loop mode, and optional fullscreen start |
 | **File workflow** | Save, Save As, clipboard copy, file paths, Recycle Bin, PDF export, printing, favorites, recent history, and wallpaper styles |
 | **Desktop integration** | System tray, recent images in the tray, auto-start, configurable global hotkey, Explorer context menu, file associations with a per-format status panel, and scheduled automatic backups |
-| **Customization** | Appearance themes (dark, gray, and light) with accent tints, theme-following transparency backgrounds, interface visibility, fullscreen behavior, and settings backup |
+| **Customization** | Appearance themes (dark, gray, and light) with accent tints, theme-following transparency backgrounds, interface visibility, fullscreen behavior, settings backup, and settings search across all tabs |
 
 Supported image formats are JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO, and AVIF. Videos open through MP4, M4V, WebM, MOV, and MKV files; audio supports MP3, WAV, FLAC, Ogg, OGA, Opus, AAC, and M4A. Compatibility depends on the codecs inside each file.
 
@@ -59,7 +59,7 @@ The full per-app statement, including the list of automatic connections and how 
 
 ### Configuration
 
-- [Settings](Settings) : Configure appearance, interface behavior, slideshow options, system integration, and backup data.
+- [Settings](Settings) : Configure appearance, interface behavior, slideshow options, system integration, and backup data, and search every setting across tabs.
 - [Keyboard Shortcuts](Keyboard-Shortcuts) : Complete keyboard and navigation reference.
 - [Installation & Setup](Installation-and-Setup) : Install, build, configure auto-start, and integrate with Windows.
 

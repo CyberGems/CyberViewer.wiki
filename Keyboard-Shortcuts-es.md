@@ -35,7 +35,7 @@ Para cambiarlo, abre **Configuración > Sistema**, haz clic en **Atajo de altern
 | `Win+Abajo` | Minimiza la ventana (gesto de Windows). |
 | `Win+Arriba` | Maximiza o restaura la ventana (gesto de Windows). |
 | `Alt+F4` | Cierra la app, incluso si la X está configurada para ocultarla en la bandeja. |
-| `Ctrl+F` | Alterna la pantalla completa. |
+| `Ctrl+F` | Alterna la pantalla completa; dentro de la configuración, enfoca y selecciona el campo de búsqueda. |
 | `Intro` / `G` | Alterna la pantalla completa. |
 
 ---
@@ -168,7 +168,8 @@ Consulta [Presentación](Slideshow-es) para los intervalos, el comportamiento de
 2. Cancela el modo recorte.
 3. Descarta una rotación pendiente.
 4. Detiene una presentación activa.
-5. Sale de pantalla completa o cierra un modal abierto.
+5. Borra una consulta de búsqueda no vacía en la configuración y mantiene la configuración abierta.
+6. Sale de pantalla completa o cierra un modal abierto.
 
 ---
 

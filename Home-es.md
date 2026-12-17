@@ -24,7 +24,7 @@ CyberViewer es software libre y de código abierto bajo la Licencia Pública Gen
 | **Presentaciones** | Controles de presentación, intervalos de 2 / 3 / 5 / 10 s, modo loop e inicio opcional en pantalla completa |
 | **Flujo de archivos** | Guardar, Guardar Como, copiar al portapapeles, rutas de archivos, Papelera de reciclaje, exportar a PDF, imprimir, favoritos, historial reciente y estilos de fondo de pantalla |
 | **Integración con Windows** | Bandeja del sistema, imágenes recientes en la bandeja, inicio automático, atajo global configurable, menú contextual del Explorador, asociaciones de archivos con un panel de estado por formato y copias de seguridad automáticas programadas |
-| **Personalización** | Temas de apariencia (oscuro, gris y claro) con tintes de acento, fondos de transparencia que siguen al tema, visibilidad de la interfaz, comportamiento en pantalla completa y respaldo de la configuración |
+| **Personalización** | Temas de apariencia (oscuro, gris y claro) con tintes de acento, fondos de transparencia que siguen al tema, visibilidad de la interfaz, comportamiento en pantalla completa, respaldo de la configuración y búsqueda de ajustes en todas las pestañas |
 
 Los formatos de imagen compatibles son JPG, JPEG, PNG, GIF, WebP, BMP, TIFF, TIF, ICO y AVIF. Los videos se abren desde archivos MP4, M4V, WebM, MOV y MKV; el audio admite MP3, WAV, FLAC, Ogg, OGA, Opus, AAC y M4A. La compatibilidad depende de los códecs dentro de cada archivo.
 
@@ -59,7 +59,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 
 ### Configuración
 
-- [Configuración](Settings-es) : ajusta la apariencia, el comportamiento de la interfaz, la presentación, la integración con el sistema y los datos de respaldo.
+- [Configuración](Settings-es) : ajusta la apariencia, el comportamiento de la interfaz, la presentación, la integración con el sistema y los datos de respaldo, y busca cualquier ajuste entre pestañas.
 - [Atajos de teclado](Keyboard-Shortcuts-es) : referencia completa de atajos y navegación.
 - [Instalación y configuración](Installation-and-Setup-es) : instala, compila, configura el inicio automático e integra la app con Windows.
 

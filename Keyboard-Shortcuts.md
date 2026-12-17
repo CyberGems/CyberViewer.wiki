@@ -30,7 +30,7 @@ To change it, open **Settings > System**, click **Toggle hotkey**, and press the
 | `Ctrl+S` | Open **Save As** for the current image. |
 | `Ctrl+P` | Open the Print / Export PDF panel. |
 | `Ctrl+,` | Open Settings. |
-| `Ctrl+F` | Toggle fullscreen. |
+| `Ctrl+F` | Toggle fullscreen; inside Settings, focus and select the search field. |
 | `Enter` / `G` | Toggle fullscreen. |
 | `F1` | Open the About panel. |
 | `?` | Show or hide the shortcut guide. |
@@ -168,7 +168,8 @@ See [Slideshow](Slideshow) for intervals, loop behavior, and presentation contro
 2. Cancel crop mode.
 3. Discard a pending rotation.
 4. Stop an active slideshow.
-5. Leave fullscreen or close an open modal.
+5. Clear a non-empty Settings search query while keeping Settings open.
+6. Leave fullscreen or close an open modal.
 
 ---
 
