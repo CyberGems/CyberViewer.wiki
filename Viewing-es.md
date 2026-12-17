@@ -78,6 +78,10 @@ CyberViewer comprueba el tamaño y las fechas de la imagen activa cuando la vent
 
 ## Exploración de carpetas
 
+![Visor principal con la barra lateral de miniaturas, pestañas de imágenes y barra de estado](images/wiki-viewing-workspace-es.png)
+
+*Visor principal con la barra lateral de miniaturas abierta, tres pestañas de imágenes y la barra de estado.*
+
 ### Barra lateral de miniaturas
 
 La barra lateral de miniaturas ofrece:

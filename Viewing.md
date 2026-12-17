@@ -78,6 +78,10 @@ CyberViewer checks the active image's size and timestamps when the window regain
 
 ## Folder Browsing
 
+![Main viewer with the thumbnail sidebar, image tabs and status bar](images/wiki-viewing-workspace-en.png)
+
+*Main viewer with the thumbnail sidebar open, three image tabs and the status bar.*
+
 ### Thumbnail Sidebar
 
 The thumbnail sidebar provides:
