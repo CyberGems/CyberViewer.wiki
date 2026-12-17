@@ -27,6 +27,10 @@ Rotation is previewed on the current image and remains pending until you save or
 
 The save operation renders the rotated image at full resolution. A 90° or 270° rotation swaps the output width and height.
 
+![Pending rotation with the floating Save and Discard controls](images/wiki-editing-rotate-en.png)
+
+*Pending rotation with the floating Save and Discard controls.*
+
 ### Optional Autosave
 
 Enable **Settings > Interface > Save Rotations Automatically** to save each 90° turn immediately, without the pending controls. This setting is off by default and is remembered between sessions. When it is on, there is no uncommitted preview to save or discard.
@@ -79,6 +83,10 @@ Use the Undo and Redo buttons beside the rotation controls, or the keyboard shor
 3. Drag inside the frame to move it, or drag a handle to resize it.
 4. Click **Apply**, or press `Enter` when the crop is valid.
 5. Press `Escape` to cancel the crop mode.
+
+![Crop frame with the eight resize handles and the Apply and Cancel actions](images/wiki-editing-crop-en.png)
+
+*Crop frame with the eight resize handles and the Apply and Cancel actions.*
 
 ### Crop Handles
 
@@ -169,6 +177,10 @@ The resize panel provides:
 5. Use **Reset** to return all controls to their neutral values.
 
 The A/B control is momentary. The original is shown while the button is held with the mouse, Space, or Enter, and the edited preview returns when released.
+
+![Adjust panel with the live preview enabled](images/wiki-editing-adjust-en.png)
+
+*Adjust panel with the live preview enabled.*
 
 ### Apply Workflow
 

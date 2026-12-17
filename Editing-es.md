@@ -27,6 +27,10 @@ La rotación se previsualiza sobre la imagen actual y queda pendiente hasta que 
 
 El guardado renderiza la imagen rotada a resolución completa. Una rotación de 90° o 270° intercambia el ancho y el alto de salida.
 
+![Rotación pendiente con los botones flotantes Guardar y Descartar](images/wiki-editing-rotate-es.png)
+
+*Rotación pendiente con los botones flotantes Guardar y Descartar.*
+
 ### Autoguardado opcional
 
 Activa **Configuración > Interfaz > Guardar rotaciones automáticamente** para guardar cada giro de 90° de inmediato, sin los controles pendientes. Este ajuste está desactivado por defecto y se recuerda entre sesiones. Cuando está activo, no hay una vista previa sin confirmar que guardar o descartar.
@@ -79,6 +83,10 @@ Usa los botones Deshacer y Rehacer junto a los controles de rotación, o los ata
 3. Arrastra dentro del marco para moverlo o arrastra un tirador para cambiar su tamaño.
 4. Haz clic en **Aplicar** o pulsa `Intro` cuando el recorte sea válido.
 5. Pulsa `Escape` para cancelar el modo recorte.
+
+![Marco de recorte con los ocho tiradores y las acciones Aplicar y Cancelar](images/wiki-editing-crop-es.png)
+
+*Marco de recorte con los ocho tiradores y las acciones Aplicar y Cancelar.*
 
 ### Tiradores del recorte
 
@@ -169,6 +177,10 @@ El panel de redimensionado ofrece:
 5. Usa **Restablecer** para devolver todos los controles a sus valores neutros.
 
 El control A/B es momentáneo. El original se muestra mientras mantienes el botón con el ratón, Espacio o Intro, y la vista previa editada vuelve al soltarlo.
+
+![Panel de ajustes con la vista previa en vivo activada](images/wiki-editing-adjust-es.png)
+
+*Panel de ajustes con la vista previa en vivo activada.*
 
 ### Flujo de aplicación
 
