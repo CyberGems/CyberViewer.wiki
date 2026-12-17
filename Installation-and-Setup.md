@@ -136,6 +136,10 @@ See [System Tray](System-Tray) for the tray card, every menu entry and the tray 
 
 Open **Settings > System > Context menu** to add a CyberViewer action to the Windows Explorer right-click menu for supported image files. Right-clicking one shows a preview entry with a thumbnail, the app icon and a label in the interface language; choosing it opens the file in CyberViewer. The integration is stored for the current Windows user and can be disabled from the same setting.
 
+![Explorer context menu preview entry with a CyberGems thumbnail](images/wiki-explorer-preview-en.png)
+
+*The CyberViewer preview entry in the Explorer context menu.*
+
 ---
 
 ## File Associations
