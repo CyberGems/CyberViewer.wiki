@@ -60,6 +60,10 @@ You need to send, print, or set one as wallpaper.
 
 Tip: deleted files go to the Recycle Bin, so mistakes are easy to undo.
 
+![Right-click menu over an image with the Set as wallpaper submenu open](images/wiki-how-do-you-use-en.png)
+
+*Right-click menu over an image with the wallpaper styles submenu open.*
+
 Learn more: [File Operations](File-Operations)
 
 ---

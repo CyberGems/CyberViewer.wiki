@@ -60,6 +60,10 @@ Necesitas enviarlas, imprimirlas o poner una de fondo de pantalla.
 
 Truco: los archivos eliminados van a la Papelera de reciclaje, así que los errores se deshacen fácil.
 
+![Menú contextual sobre una imagen con el submenú Establecer como fondo de pantalla abierto](images/wiki-how-do-you-use-es.png)
+
+*Menú contextual sobre una imagen con el submenú de estilos de fondo de pantalla abierto.*
+
 Más información: [Operaciones con archivos](File-Operations-es)
 
 ---
