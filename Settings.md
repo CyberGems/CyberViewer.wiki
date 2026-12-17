@@ -46,6 +46,10 @@ Choose the accent used throughout the interface:
 | **Mint** | `#45e0c0` |
 | **Silver** | `#c9c9c9` |
 
+![Appearance settings with the Gray theme and the Silver accent](images/wiki-appearance-gray-silver-en.png)
+
+*Gray theme with the Silver accent in Settings > Appearance.*
+
 ### Transparency Background
 
 Choose how transparent pixels are shown:

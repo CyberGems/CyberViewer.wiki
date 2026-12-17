@@ -46,6 +46,10 @@ Elige el acento usado en toda la interfaz:
 | **Menta** | `#45e0c0` |
 | **Plata** | `#c9c9c9` |
 
+![Ajustes de apariencia con el tema Gris y el acento Plata](images/wiki-appearance-gray-silver-es.png)
+
+*Tema Gris con el acento Plata en Configuración > Apariencia.*
+
 ### Fondo de transparencia
 
 Elige cómo se muestran los píxeles transparentes:
