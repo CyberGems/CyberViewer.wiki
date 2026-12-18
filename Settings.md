@@ -163,8 +163,8 @@ Manual export and import, and the scheduled backups, are documented in [Backup](
 
 | Action | Result |
 |---|---|
-| **Open data folder** | Open the local folder where CyberViewer stores settings and thumbnail cache. |
-| **Clear thumbnail cache** | Remove generated thumbnails. They are recreated as needed. |
+| **Open data folder** | Open the local folder where CyberViewer stores settings, the thumbnail cache and the Recent preview cache. |
+| **Clear thumbnail cache** | Remove generated thumbnails, including Recent previews. They are recreated as needed. |
 | **Clear recent history** | Clear recent files, links and folders without changing favorites or real files. |
 
 ### Restore Factory Settings

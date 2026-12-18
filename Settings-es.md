@@ -163,8 +163,8 @@ La exportación e importación manual, y las copias programadas, están document
 
 | Acción | Resultado |
 |---|---|
-| **Abrir carpeta de datos** | Abre la carpeta local donde CyberViewer guarda la configuración y la caché de miniaturas. |
-| **Limpiar caché de miniaturas** | Elimina las miniaturas generadas. Se vuelven a crear cuando hacen falta. |
+| **Abrir carpeta de datos** | Abre la carpeta local donde CyberViewer guarda la configuración, la caché de miniaturas y la caché de vistas previas de Recientes. |
+| **Limpiar caché de miniaturas** | Elimina las miniaturas generadas, incluidas las vistas previas de Recientes. Se vuelven a crear cuando hacen falta. |
 | **Limpiar historial reciente** | Borra archivos, enlaces y carpetas recientes sin cambiar favoritos ni archivos reales. |
 
 ### Restablecer ajustes de fábrica
