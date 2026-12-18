@@ -29,6 +29,7 @@ CyberViewer can stay in the notification area so images open faster. Right-click
 | Item | Action |
 |---|---|
 | **Pin icon to taskbar...** | Opens the tray pin guidance with a shortcut to the Windows taskbar-icon settings. |
+| **Keyboard shortcuts** | Restores the CyberViewer window and opens the shortcut guide. |
 | **Documentation (Wiki)** | Opens the CyberViewer wiki. |
 | **Frequently asked questions** | Opens the wiki FAQ. |
 | **Changelog** | Opens the release list. |

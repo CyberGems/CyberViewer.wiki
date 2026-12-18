@@ -29,6 +29,7 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 | Elemento | Acción |
 |---|---|
 | **Fijar icono a la barra de tareas...** | Abre la guía de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
+| **Atajos de teclado** | Restaura la ventana de CyberViewer y abre la guía de atajos. |
 | **Documentación (Wiki)** | Abre el wiki de CyberViewer. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
 | **Registro de cambios** | Abre la lista de versiones. |
