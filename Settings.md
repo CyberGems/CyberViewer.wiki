@@ -29,7 +29,7 @@ The search field sits at the top of the settings sidebar and filters every tab a
 |---|---|
 | **Language** | Choose English, Spanish, German, French, Italian or Portuguese for the interface, or Automatic to follow the Windows language. English is used when the system language is not shipped. |
 | **Target Monitor** | Use the last monitor or force a specific connected display when opening the app. |
-| **Restore previous session** | Recover the previous tabs, views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
+| **Restore previous session** | Recover the previous tabs (including a welcome tab), views, and pending rotations when CyberViewer starts. See [Viewing](Viewing). |
 | **Remember playback state between tabs** | Enabled by default. A playing video, audio track, or YouTube item resumes when you return to its tab; a paused item stays paused. With this option off, returning to a tab always leaves the media paused. |
 | **When dropping files in the viewer** | Choose whether a drop in the viewer center opens new tabs (default) or replaces the current tab. Drops on the tab strip always open at the release position. |
 

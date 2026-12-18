@@ -20,11 +20,12 @@ CyberViewer opens supported images quickly and keeps folder navigation responsiv
 
 ### Welcome Screen
 
-With no files open, the viewer shows the welcome screen, which gathers the main entry points in one place:
+With no files open, or in a tab opened with **+** or `Ctrl+T`, the viewer shows the welcome screen. The tab is labeled **Home** and gathers the main entry points in one place:
 
 - The large **drop icon** opens the file dialog, and hovering or focusing it reveals a flyout with the supported formats grouped into image, video, and audio badges.
 - **Paste image** (`Ctrl+V`) loads an image from the clipboard. When the clipboard holds a YouTube link and no image, the button relabels to **Paste YouTube link** and opens the link in the YouTube viewer.
 - **YouTube link** (`Ctrl+L`) opens the YouTube link dialog, so a video or playlist can be watched without opening any file. The dedicated button hides while the paste button is in link mode, since both do the same job.
+- When recent files exist, a collapsible **Recent files** panel appears beside the welcome card. Select an entry to reopen it, or collapse the panel to recenter the card.
 - The sidebar toggle stays hidden on this screen because there are no files to list yet.
 
 ### Unavailable Files
@@ -135,7 +136,9 @@ Multiple images open side by side in tabs:
 
 The tab context menu and switcher footer offer **Close duplicate tabs**, which removes one tab per file group. When the strip overflows, the mouse wheel scrolls it smoothly and the edge arrows remain available. Tab tooltips close when a context menu opens.
 
-The tab strip itself is full-featured: the **+** button opens the welcome screen in a new tab (`Ctrl+T`) and opening a file from it replaces the placeholder, double-clicking the empty strip opens more files, right-clicking it offers reopen-closed-tab and close-all, and the list button (`Ctrl+K`) opens the searchable switcher. Arrow keys, `Home`, `End`, and `Delete` move through the strip when a tab has focus.
+The tab strip itself is full-featured: the **+** button opens the welcome screen in a new tab (`Ctrl+T`, labeled **Home**) and opening a file from it replaces the placeholder, while the list button (`Ctrl+K`) opens the searchable switcher.
+Double-clicking the empty strip opens more files; right-clicking a tab offers Add to Favorites, close and close-duplicates actions; right-clicking the empty strip offers new-tab, find-tab, reopen-closed-tab and close-all.
+Arrow keys, `Home`, `End`, and `Delete` move through the strip when a tab has focus.
 
 Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
 
@@ -348,6 +351,7 @@ CyberViewer keeps up to 10 recent image paths and 10 recent folder paths:
 
 - Access them from File > Recent files or File > Recent folders.
 - The system tray can show the same recent image list.
+- The welcome screen can show the recent files list in its collapsible side panel.
 - Clear image history, folder history, or tray recents from the relevant menu or Settings.
 - Missing files and folders are removed when CyberViewer detects that they are no longer available.
 
@@ -355,6 +359,6 @@ CyberViewer keeps up to 10 recent image paths and 10 recent folder paths:
 
 Mark images as favorites for quick access:
 
-- Use `F`, the Favorites menu, or a thumbnail context menu.
+- Use `F`, the Favorites menu, a tab context menu, or a thumbnail context menu.
 - Use the Favorites menu to add, remove, or view favorites.
 - The sidebar can filter the current collection to favorite images.

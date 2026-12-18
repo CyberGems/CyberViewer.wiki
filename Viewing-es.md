@@ -20,11 +20,12 @@ CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la naveg
 
 ### Pantalla de bienvenida
 
-Sin archivos abiertos, el visor muestra la pantalla de bienvenida, que reúne los puntos de entrada principales en un solo lugar:
+Sin archivos abiertos, o en una pestaña abierta con **+** o `Ctrl+T`, el visor muestra la pantalla de bienvenida. La pestaña se etiqueta **Inicio** y reúne los puntos de entrada principales en un solo lugar:
 
 - El gran **icono de soltar** abre el diálogo de archivos, y al pasar el cursor por él o enfocarlo se despliega un flyout con los formatos compatibles agrupados en insignias de imagen, video y audio.
 - **Pegar imagen** (`Ctrl+V`) carga una imagen desde el portapapeles. Cuando el portapapeles contiene un enlace de YouTube y ninguna imagen, el botón pasa a llamarse **Pegar enlace de YouTube** y abre el enlace en el visor de YouTube.
 - **Enlace de YouTube** (`Ctrl+L`) abre el diálogo de enlaces de YouTube, así puedes ver un video o una playlist sin abrir ningún archivo. El botón dedicado se oculta mientras el botón de pegar está en modo enlace, porque ambos hacen lo mismo.
+- Cuando hay archivos recientes, junto a la tarjeta de bienvenida aparece un panel colapsable de **Archivos recientes**. Selecciona una entrada para reabrirla o contrae el panel para volver a centrar la tarjeta.
 - El toggle de la barra lateral permanece oculto en esta pantalla porque aún no hay archivos que listar.
 
 ### Archivos no disponibles
@@ -135,7 +136,9 @@ Varias imágenes se abren lado a lado en pestañas:
 
 El menú contextual de las pestañas y el pie del selector ofrecen **Cerrar pestañas duplicadas**, que elimina una pestaña por grupo de archivos. Cuando la barra desborda, la rueda del ratón la desplaza suavemente y las flechas de los bordes siguen disponibles. Los tooltips de las pestañas se cierran al abrir un menú contextual.
 
-La barra de pestañas también ofrece más funciones: el botón **+** abre la pantalla de bienvenida en una pestaña nueva (`Ctrl+T`) y abrir un archivo desde ella reemplaza el marcador, el doble clic en la zona vacía abre más archivos, el clic derecho reabre una pestaña cerrada o las cierra todas, y el botón de lista (`Ctrl+K`) abre el selector con búsqueda. Con una pestaña enfocada, las flechas, `Inicio`, `Fin` y `Delete` recorren la barra.
+La barra de pestañas también ofrece más funciones: el botón **+** abre la pantalla de bienvenida en una pestaña nueva (`Ctrl+T`, etiquetada **Inicio**) y abrir un archivo desde ella reemplaza el marcador, mientras que el botón de lista (`Ctrl+K`) abre el selector con búsqueda.
+El doble clic en la zona vacía abre más archivos; el clic derecho en una pestaña ofrece Añadir a Favoritos, cerrar y cerrar duplicadas; el clic derecho en la zona vacía ofrece nueva pestaña, buscar pestaña, reabrir una pestaña cerrada o cerrarlas todas.
+Con una pestaña enfocada, las flechas, `Inicio`, `Fin` y `Delete` recorren la barra.
 
 Los atajos de las pestañas están en [Atajos de teclado](Keyboard-Shortcuts-es).
 
@@ -348,6 +351,7 @@ CyberViewer conserva hasta 10 rutas de imágenes recientes y 10 rutas de carpeta
 
 - Accede desde Archivo > Archivos recientes o Archivo > Carpetas recientes.
 - La bandeja del sistema puede mostrar la misma lista de imágenes recientes.
+- La pantalla de bienvenida puede mostrar la lista de archivos recientes en su panel lateral colapsable.
 - Borra el historial de imágenes, de carpetas o de la bandeja desde el menú correspondiente o desde Configuración.
 - Los archivos y carpetas que ya no existen se eliminan cuando CyberViewer detecta que no están disponibles.
 
@@ -355,6 +359,6 @@ CyberViewer conserva hasta 10 rutas de imágenes recientes y 10 rutas de carpeta
 
 Marca imágenes como favoritas para acceder rápido a ellas:
 
-- Usa `F`, el menú Favoritos o el menú contextual de una miniatura.
+- Usa `F`, el menú Favoritos, el menú contextual de una pestaña o el menú contextual de una miniatura.
 - Usa el menú Favoritos para añadir, quitar o ver favoritos.
 - La barra lateral puede filtrar la colección actual y mostrar solo las imágenes favoritas.

@@ -29,7 +29,7 @@ El campo de búsqueda está fijo en la parte superior de la barra lateral de con
 |---|---|
 | **Idioma** | Elige inglés, español, alemán, francés, italiano o portugués para la interfaz, o Automático para seguir el idioma de Windows. Se usa inglés cuando el idioma del sistema no está incluido. |
 | **Monitor de apertura** | Usa el último monitor o fuerza una pantalla conectada concreta al abrir la app. |
-| **Restaurar sesión anterior** | Recupera las pestañas, las vistas y las rotaciones pendientes al iniciar CyberViewer. Consulta [Visualización](Viewing-es). |
+| **Restaurar sesión anterior** | Recupera las pestañas anteriores (incluida una de bienvenida), las vistas y las rotaciones pendientes al iniciar CyberViewer. Consulta [Visualización](Viewing-es). |
 | **Recordar el estado de reproducción entre pestañas** | Activado por defecto. Un video, una pista de audio o un elemento de YouTube en reproducción continúa al volver a su pestaña; uno pausado sigue pausado. Con esta opción desactivada, al volver a una pestaña el medio siempre queda pausado. |
 | **Al soltar archivos en el visor** | Decide si soltar en el centro abre nuevas pestañas (predeterminado) o reemplaza la pestaña actual. Soltar sobre la barra de pestañas siempre abre en la posición donde se suelta. |
 
