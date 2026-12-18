@@ -45,6 +45,10 @@ El campo de búsqueda está fijo en la parte superior de la barra lateral de con
 | **Gris** | Escala de grises sobria que conserva el tinte de acento elegido; Plata le da un aspecto monocromático |
 | **Claro** | Interfaz clara con acento de color |
 
+![Ajustes de apariencia con el tema Claro y el acento Cian](images/wiki-settings-light-es.png)
+
+*Tema Claro con el acento Cian en Configuración > Apariencia.*
+
 ### Color de acento
 
 Elige el acento usado en toda la interfaz:

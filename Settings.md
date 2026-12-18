@@ -45,6 +45,10 @@ The search field sits at the top of the settings sidebar and filters every tab a
 | **Gray** | Refined grayscale that keeps the selected accent tint; Silver gives it a monochrome look |
 | **Light** | Light interface with an accent color |
 
+![Appearance settings with the Light theme and the Cyan accent](images/wiki-settings-light-en.png)
+
+*Light theme with the Cyan accent in Settings > Appearance.*
+
 ### Accent Color
 
 Choose the accent used throughout the interface:
