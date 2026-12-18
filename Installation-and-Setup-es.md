@@ -8,12 +8,15 @@ Esta guía cubre la instalación de CyberViewer en Windows, la ejecución desde 
 
 ## Requisitos del sistema
 
-| Requisito | Configuración compatible |
+| Requisito | Mínimo |
 |---|---|
-| **Sistema operativo** | Windows 10 o Windows 11. |
-| **Arquitectura** | x64 de 64 bits. |
-| **Runtime instalado** | Ninguno. El instalador y la versión portable incluyen Electron. |
-
+| **Sistema operativo** | Windows 10 u 11 de 64 bits |
+| **Arquitectura** | x64 |
+| **Procesador** | Doble núcleo a 2 GHz o equivalente |
+| **Memoria** | 4 GB |
+| **Espacio en disco** | ~250 MB |
+| **Entorno de ejecución** | Ninguno (Electron incluye todas las dependencias) |
+| **Privilegios** | Usuario estándar |
 ---
 
 ## Métodos de instalación
