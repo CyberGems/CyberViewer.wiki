@@ -13,7 +13,7 @@ Puedes consultar los datos técnicos del archivo, editar metadatos y letras de c
 Abre **Propiedades** mientras reproduces o inspeccionas un archivo `.mp3` local:
 
 - Pulsa `P` desde cualquier parte del visor.
-- Haz clic en el botón **Propiedades** en la barra de título.
+- Haz clic en el botón **Propiedades** de la barra de herramientas del visor.
 - Haz clic derecho sobre el lienzo de audio y elige **Propiedades**.
 - Haz clic directamente en la carátula, el título de la pista o el subtítulo de artista/álbum sobre el lienzo de audio.
 

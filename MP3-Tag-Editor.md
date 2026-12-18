@@ -13,7 +13,7 @@ You can inspect technical file details, edit metadata and song lyrics, replace o
 Open **Properties** while playing or inspecting a local `.mp3` file:
 
 - Press `P` anywhere in the viewer.
-- Click the **Properties** button in the title bar.
+- Click the **Properties** button in the viewer toolbar.
 - Right-click the audio canvas and choose **Properties**.
 - Click the embedded cover art, track title, or artist/album subtitle directly on the audio canvas.
 

@@ -95,8 +95,7 @@ The thumbnail sidebar provides:
 - **Compact Sidebar Cards**, available in **Settings > Interface** and the thumbnail context menu, hides the name strips so more files fit. Hovering a card reveals its full name.
 - **Remember the sidebar state per tab**, enabled by default in **Settings > Interface**, keeps each tab's panel open or closed and avoids unnecessary folder scans.
 - Sliding open and closed transitions. Tabs whose sidebar is collapsed carry a marker with an explanatory tooltip.
-- A Favorites filter for showing only marked images.
-- A visibility toggle in the interface and View menu.
+- A Favorites view listing marked images in the panel. Open or close it from the star toggle in the title bar or the Favorites menu; closing it returns to the folder image you were viewing before.
 
 ### Navigation
 
@@ -137,7 +136,7 @@ Multiple images open side by side in tabs:
 The tab context menu and switcher footer offer **Close duplicate tabs**, which removes one tab per file group. When the strip overflows, the mouse wheel scrolls it smoothly and the edge arrows remain available. Tab tooltips close when a context menu opens.
 
 The tab strip itself is full-featured: the **+** button opens the welcome screen in a new tab (`Ctrl+T`, labeled **Home**) and opening a file from it replaces the placeholder, while the list button (`Ctrl+K`) opens the searchable switcher.
-Double-clicking the empty strip opens more files; right-clicking a tab offers Add to Favorites, close and close-duplicates actions; right-clicking the empty strip offers new-tab, find-tab, reopen-closed-tab and close-all.
+Double-clicking the empty strip opens more files; right-clicking a tab offers Add to Favorites, Copy File Path, Show in Explorer, close, close-left, close-right and close-duplicates actions, while right-clicking the empty strip offers new-tab, find-tab, reopen-closed-tab and close-all.
 Arrow keys, `Home`, `End`, and `Delete` move through the strip when a tab has focus.
 
 Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).
@@ -361,4 +360,4 @@ Mark images as favorites for quick access:
 
 - Use `F`, the Favorites menu, a tab context menu, or a thumbnail context menu.
 - Use the Favorites menu to add, remove, or view favorites.
-- The sidebar can filter the current collection to favorite images.
+- Use the star toggle in the title bar or the Favorites menu to open Favorites view; leaving it returns to the folder image that was active before you entered it.

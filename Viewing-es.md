@@ -95,8 +95,7 @@ La barra lateral de miniaturas ofrece:
 - **Tarjetas compactas en la barra lateral**, disponible en **Configuración > Interfaz** y en el menú contextual de una miniatura, oculta las franjas de nombre para que quepan más archivos. Al pasar el cursor sobre una tarjeta aparece su nombre completo.
 - **Mantener el estado del panel por pestaña**, activado por defecto en **Configuración > Interfaz**, conserva el panel abierto o cerrado en cada pestaña y evita escaneos innecesarios.
 - Transiciones deslizantes al abrir y cerrar. Las pestañas con la barra lateral cerrada llevan un marcador con un tooltip explicativo.
-- Un filtro de Favoritos para mostrar solo las imágenes marcadas.
-- Un interruptor de visibilidad en la interfaz y en el menú Vista.
+- Una vista de Favoritos que muestra las imágenes marcadas en el panel. Ábrela o ciérrala desde el interruptor de estrella de la barra de título o el menú Favoritos; al cerrarla vuelves a la imagen de la carpeta que estabas viendo antes.
 
 ### Navegación
 
@@ -137,7 +136,7 @@ Varias imágenes se abren lado a lado en pestañas:
 El menú contextual de las pestañas y el pie del selector ofrecen **Cerrar pestañas duplicadas**, que elimina una pestaña por grupo de archivos. Cuando la barra desborda, la rueda del ratón la desplaza suavemente y las flechas de los bordes siguen disponibles. Los tooltips de las pestañas se cierran al abrir un menú contextual.
 
 La barra de pestañas también ofrece más funciones: el botón **+** abre la pantalla de bienvenida en una pestaña nueva (`Ctrl+T`, etiquetada **Inicio**) y abrir un archivo desde ella reemplaza el marcador, mientras que el botón de lista (`Ctrl+K`) abre el selector con búsqueda.
-El doble clic en la zona vacía abre más archivos; el clic derecho en una pestaña ofrece Añadir a Favoritos, cerrar y cerrar duplicadas; el clic derecho en la zona vacía ofrece nueva pestaña, buscar pestaña, reabrir una pestaña cerrada o cerrarlas todas.
+El doble clic en la zona vacía abre más archivos; el clic derecho en una pestaña ofrece Añadir a Favoritos, Copiar ruta del archivo, Mostrar en explorador, cerrar, cerrar a la izquierda, cerrar a la derecha y cerrar duplicadas; el clic derecho en la zona vacía ofrece nueva pestaña, buscar pestaña, reabrir una pestaña cerrada o cerrarlas todas.
 Con una pestaña enfocada, las flechas, `Inicio`, `Fin` y `Delete` recorren la barra.
 
 Los atajos de las pestañas están en [Atajos de teclado](Keyboard-Shortcuts-es).
@@ -361,4 +360,4 @@ Marca imágenes como favoritas para acceder rápido a ellas:
 
 - Usa `F`, el menú Favoritos, el menú contextual de una pestaña o el menú contextual de una miniatura.
 - Usa el menú Favoritos para añadir, quitar o ver favoritos.
-- La barra lateral puede filtrar la colección actual y mostrar solo las imágenes favoritas.
+- Usa el interruptor de estrella de la barra de título o el menú Favoritos para abrir la vista de Favoritos; al salir vuelves a la imagen de la carpeta que estaba activa antes de entrar.
