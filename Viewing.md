@@ -26,7 +26,7 @@ With no files open, or in a tab opened with **+** or `Ctrl+T`, the viewer shows 
 - **Paste image** (`Ctrl+V`) loads an image from the clipboard. When the clipboard holds a YouTube link and no image, the button relabels to **Paste YouTube link** and opens the link in the YouTube viewer.
 - **YouTube link** (`Ctrl+L`) opens the YouTube link dialog, so a video or playlist can be watched without opening any file. The dedicated button hides while the paste button is in link mode, since both do the same job.
 - When recent files exist, a collapsible **Recent files** panel appears beside the welcome card. Select an entry to reopen it, or collapse the panel to recenter the card.
-- The sidebar toggle stays hidden on this screen because there are no files to list yet.
+- The sidebar stays closed and its toggle stays hidden on this screen because there are no files to list yet.
 
 ### Unavailable Files
 
@@ -129,14 +129,14 @@ Multiple images open side by side in tabs:
 - Each tab keeps its own zoom, pan, pending rotation, and in-memory Undo/Redo history.
 - Folder navigation stays in the current tab; use the thumbnail context menu or middle-click to open another tab.
 - A tab with unsaved changes stays open when navigating to another image.
-- Optional media type icons distinguish images, video, audio, and YouTube in the tab strip and switcher. Toggle them in **Settings > Interface**.
+- Optional media type icons distinguish images, video, audio, and YouTube in the tab strip and switcher. Toggle them in **Settings > Interface**. The Favorites tab always keeps its star icon in both places.
 - **Settings > General > Remember playback state between tabs** is enabled by default: a playing media tab resumes when you return, while a paused tab stays paused.
 - Center drops open files in new tabs by default; you can change this to replace the current tab. Dropping directly on the tab strip always opens files at the release position.
 
-The tab context menu and switcher footer offer **Close duplicate tabs**, which removes one tab per file group. When the strip overflows, the mouse wheel scrolls it smoothly and the edge arrows remain available. Tab tooltips close when a context menu opens.
+The tab context menu and switcher footer offer **Close duplicate tabs**, which removes one tab per file group. When the strip overflows, the mouse wheel scrolls it smoothly, the edge arrows remain available, and clipped edges fade softly. Tab tooltips close when a context menu opens.
 
 The tab strip itself is full-featured: the **+** button opens the welcome screen in a new tab (`Ctrl+T`, labeled **Home**) and opening a file from it replaces the placeholder, while the list button (`Ctrl+K`) opens the searchable switcher.
-Double-clicking the empty strip opens more files; right-clicking a tab offers Add to Favorites, Copy File Path, Show in Explorer, close, close-left, close-right and close-duplicates actions, while right-clicking the empty strip offers new-tab, find-tab, reopen-closed-tab and close-all.
+Double-clicking the empty strip opens more files; right-clicking a tab offers Add to Favorites, Copy File Name, Copy File Path, Show in Explorer, close, close-left, close-right and close-duplicates actions, while right-clicking the empty strip offers new-tab, find-tab, reopen-closed-tab and close-all.
 Arrow keys, `Home`, `End`, and `Delete` move through the strip when a tab has focus.
 
 Tab shortcuts are listed in [Keyboard Shortcuts](Keyboard-Shortcuts).

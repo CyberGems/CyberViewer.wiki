@@ -26,7 +26,7 @@ Sin archivos abiertos, o en una pestaña abierta con **+** o `Ctrl+T`, el visor 
 - **Pegar imagen** (`Ctrl+V`) carga una imagen desde el portapapeles. Cuando el portapapeles contiene un enlace de YouTube y ninguna imagen, el botón pasa a llamarse **Pegar enlace de YouTube** y abre el enlace en el visor de YouTube.
 - **Enlace de YouTube** (`Ctrl+L`) abre el diálogo de enlaces de YouTube, así puedes ver un video o una playlist sin abrir ningún archivo. El botón dedicado se oculta mientras el botón de pegar está en modo enlace, porque ambos hacen lo mismo.
 - Cuando hay archivos recientes, junto a la tarjeta de bienvenida aparece un panel colapsable de **Archivos recientes**. Selecciona una entrada para reabrirla o contrae el panel para volver a centrar la tarjeta.
-- El toggle de la barra lateral permanece oculto en esta pantalla porque aún no hay archivos que listar.
+- La barra lateral permanece cerrada y su botón permanece oculto en esta pantalla porque aún no hay archivos que listar.
 
 ### Archivos no disponibles
 
@@ -129,14 +129,14 @@ Varias imágenes se abren lado a lado en pestañas:
 - Cada pestaña conserva su propio zoom, desplazamiento, rotación pendiente e historial de Deshacer/Rehacer en memoria.
 - La navegación por carpetas se queda en la pestaña actual; usa el menú contextual de las miniaturas o el clic central para abrir otra pestaña.
 - Una pestaña con cambios sin guardar permanece abierta al navegar a otra imagen.
-- Los iconos opcionales de tipo multimedia distinguen imágenes, video, audio y YouTube en la barra de pestañas y en el selector. Actívalos en **Configuración > Interfaz**.
+- Los iconos opcionales de tipo multimedia distinguen imágenes, video, audio y YouTube en la barra de pestañas y en el selector. Actívalos en **Configuración > Interfaz**. La pestaña de Favoritos conserva siempre su estrella en ambos lugares.
 - **Configuración > General > Recordar el estado de reproducción entre pestañas** está activado por defecto: una pestaña multimedia en reproducción continúa al volver a ella, mientras que una pausada sigue pausada.
 - Soltar archivos en el centro abre nuevas pestañas por defecto; puedes cambiarlo para reemplazar la pestaña actual. Soltar directamente sobre la barra de pestañas siempre abre los archivos en la posición donde los sueltas.
 
-El menú contextual de las pestañas y el pie del selector ofrecen **Cerrar pestañas duplicadas**, que elimina una pestaña por grupo de archivos. Cuando la barra desborda, la rueda del ratón la desplaza suavemente y las flechas de los bordes siguen disponibles. Los tooltips de las pestañas se cierran al abrir un menú contextual.
+El menú contextual de las pestañas y el pie del selector ofrecen **Cerrar pestañas duplicadas**, que elimina una pestaña por grupo de archivos. Cuando la barra desborda, la rueda del ratón la desplaza suavemente, las flechas de los bordes siguen disponibles y los bordes recortados se difuminan. Los tooltips de las pestañas se cierran al abrir un menú contextual.
 
 La barra de pestañas también ofrece más funciones: el botón **+** abre la pantalla de bienvenida en una pestaña nueva (`Ctrl+T`, etiquetada **Inicio**) y abrir un archivo desde ella reemplaza el marcador, mientras que el botón de lista (`Ctrl+K`) abre el selector con búsqueda.
-El doble clic en la zona vacía abre más archivos; el clic derecho en una pestaña ofrece Añadir a Favoritos, Copiar ruta del archivo, Mostrar en explorador, cerrar, cerrar a la izquierda, cerrar a la derecha y cerrar duplicadas; el clic derecho en la zona vacía ofrece nueva pestaña, buscar pestaña, reabrir una pestaña cerrada o cerrarlas todas.
+El doble clic en la zona vacía abre más archivos; el clic derecho en una pestaña ofrece Añadir a Favoritos, Copiar nombre del archivo, Copiar ruta del archivo, Mostrar en explorador, cerrar, cerrar a la izquierda, cerrar a la derecha y cerrar duplicadas; el clic derecho en la zona vacía ofrece nueva pestaña, buscar pestaña, reabrir una pestaña cerrada o cerrarlas todas.
 Con una pestaña enfocada, las flechas, `Inicio`, `Fin` y `Delete` recorren la barra.
 
 Los atajos de las pestañas están en [Atajos de teclado](Keyboard-Shortcuts-es).
