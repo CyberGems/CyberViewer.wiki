@@ -25,7 +25,7 @@ Sin archivos abiertos, o en una pestaña abierta con **+** o `Ctrl+T`, el visor 
 - El gran **icono de soltar** abre el diálogo de archivos, y al pasar el cursor por él o enfocarlo se despliega un flyout con los formatos compatibles agrupados en insignias de imagen, video y audio.
 - **Pegar imagen** (`Ctrl+V`) carga una imagen desde el portapapeles. Cuando el portapapeles contiene un enlace de YouTube y ninguna imagen, el botón pasa a llamarse **Pegar enlace de YouTube** y abre el enlace en el visor de YouTube.
 - **Enlace de YouTube** (`Ctrl+L`) abre el diálogo de enlaces de YouTube, así puedes ver un video o una playlist sin abrir ningún archivo. El botón dedicado se oculta mientras el botón de pegar está en modo enlace, porque ambos hacen lo mismo.
-- Cuando hay archivos recientes, junto a la tarjeta de bienvenida aparece un panel colapsable de **Archivos recientes**. Selecciona una entrada para reabrirla o contrae el panel para volver a centrar la tarjeta.
+- Cuando hay elementos recientes, junto a la tarjeta de bienvenida aparece un panel colapsable de **Recientes** con imágenes y medios locales, además de videos y playlists de YouTube reproducidos correctamente. Selecciona una entrada para reabrirla o contrae el panel para volver a centrar la tarjeta.
 - La barra lateral permanece cerrada y su botón permanece oculto en esta pantalla porque aún no hay archivos que listar.
 
 ### Archivos no disponibles
@@ -344,14 +344,14 @@ Elige **Abrir enlace de YouTube** en el menú principal o pulsa `Ctrl+L` para pe
 
 ## Historial reciente
 
-### Archivos y carpetas recientes
+### Elementos y carpetas recientes
 
-CyberViewer conserva hasta 10 rutas de imágenes recientes y 10 rutas de carpetas recientes:
+CyberViewer conserva hasta 10 elementos recientes (imágenes y medios locales, además de videos y playlists de YouTube reproducidos correctamente) y 10 rutas de carpetas recientes:
 
-- Accede desde Archivo > Archivos recientes o Archivo > Carpetas recientes.
+- Accede desde Archivo > Recientes o Archivo > Carpetas recientes.
 - La bandeja del sistema puede mostrar la misma lista de imágenes recientes.
-- La pantalla de bienvenida puede mostrar la lista de archivos recientes en su panel lateral colapsable.
-- Borra el historial de imágenes, de carpetas o de la bandeja desde el menú correspondiente o desde Configuración.
+- La pantalla de bienvenida puede mostrar la lista de recientes en su panel lateral colapsable.
+- Borra el historial reciente, el de carpetas o el de la bandeja desde el menú correspondiente o desde Configuración.
 - Los archivos y carpetas que ya no existen se eliminan cuando CyberViewer detecta que no están disponibles.
 
 ### Favoritos

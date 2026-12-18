@@ -165,11 +165,11 @@ La exportación e importación manual, y las copias programadas, están document
 |---|---|
 | **Abrir carpeta de datos** | Abre la carpeta local donde CyberViewer guarda la configuración y la caché de miniaturas. |
 | **Limpiar caché de miniaturas** | Elimina las miniaturas generadas. Se vuelven a crear cuando hacen falta. |
-| **Limpiar historial reciente** | Borra archivos y carpetas recientes sin cambiar favoritos ni archivos reales. |
+| **Limpiar historial reciente** | Borra archivos, enlaces y carpetas recientes sin cambiar favoritos ni archivos reales. |
 
 ### Restablecer ajustes de fábrica
 
-**Restablecer** devuelve las preferencias de la aplicación a sus valores predeterminados. Se conservan los favoritos y los archivos recientes. Confirma la acción en el diálogo antes de continuar.
+**Restablecer** devuelve las preferencias de la aplicación a sus valores predeterminados. Se conservan los favoritos y la lista de recientes. Confirma la acción en el diálogo antes de continuar.
 
 ---
 

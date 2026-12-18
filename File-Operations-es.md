@@ -21,7 +21,7 @@ También puedes arrastrar archivos o carpetas compatibles al visor. El diálogo 
 
 - Soltar en el centro abre nuevos archivos en pestañas por defecto o puede reemplazar la pestaña actual.
 - Soltar sobre la barra de pestañas abre los archivos en la posición donde los sueltas.
-- Las imágenes y carpetas abiertas recientemente están en **Archivo > Archivos recientes** y **Archivo > Carpetas recientes**. Cada lista conserva hasta 10 entradas y las rutas que ya no existen se eliminan al seleccionarlas.
+- Las imágenes, medios locales, enlaces de YouTube y carpetas abiertas recientemente están en **Archivo > Recientes** y **Archivo > Carpetas recientes**. Cada lista conserva hasta 10 entradas y las rutas que ya no existen se eliminan al seleccionarlas.
 
 Consulta [Visualización](Viewing-es) para la lista completa de formatos compatibles y métodos de apertura.
 

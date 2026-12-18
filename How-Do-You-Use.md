@@ -76,7 +76,7 @@ Someone sends you an image in chat and you want a quick look or edit.
 2. Zoom, rotate, or crop as needed.
 3. Save it only if it is worth keeping.
 
-Tip: recent images and folders stay in File, Recent, and in the tray menu for quick reopen.
+Tip: recent items and folders stay in File, Recent, in the welcome screen, and in the tray menu for quick reopen.
 
 Learn more: [Viewing](Viewing)
 

@@ -25,7 +25,7 @@ With no files open, or in a tab opened with **+** or `Ctrl+T`, the viewer shows 
 - The large **drop icon** opens the file dialog, and hovering or focusing it reveals a flyout with the supported formats grouped into image, video, and audio badges.
 - **Paste image** (`Ctrl+V`) loads an image from the clipboard. When the clipboard holds a YouTube link and no image, the button relabels to **Paste YouTube link** and opens the link in the YouTube viewer.
 - **YouTube link** (`Ctrl+L`) opens the YouTube link dialog, so a video or playlist can be watched without opening any file. The dedicated button hides while the paste button is in link mode, since both do the same job.
-- When recent files exist, a collapsible **Recent files** panel appears beside the welcome card. Select an entry to reopen it, or collapse the panel to recenter the card.
+- When recent items exist, a collapsible **Recent** panel appears beside the welcome card, listing local images and media plus YouTube videos and playlists after successful playback. Select an entry to reopen it, or collapse the panel to recenter the card.
 - The sidebar stays closed and its toggle stays hidden on this screen because there are no files to list yet.
 
 ### Unavailable Files
@@ -344,14 +344,14 @@ Choose **Open YouTube link** in the main menu or press `Ctrl+L` to paste a video
 
 ## Recent History
 
-### Recent Files and Folders
+### Recent Items and Folders
 
-CyberViewer keeps up to 10 recent image paths and 10 recent folder paths:
+CyberViewer keeps up to 10 recent items (local images and media, plus YouTube videos and playlists that played successfully) and 10 recent folder paths:
 
-- Access them from File > Recent files or File > Recent folders.
+- Access them from File > Recent or File > Recent folders.
 - The system tray can show the same recent image list.
-- The welcome screen can show the recent files list in its collapsible side panel.
-- Clear image history, folder history, or tray recents from the relevant menu or Settings.
+- The welcome screen can show the recent list in its collapsible side panel.
+- Clear recent history, folder history, or tray recents from the relevant menu or Settings.
 - Missing files and folders are removed when CyberViewer detects that they are no longer available.
 
 ### Favorites

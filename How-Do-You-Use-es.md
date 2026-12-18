@@ -76,7 +76,7 @@ Te envían una imagen por chat y quieres verla o editarla rápido.
 2. Amplía, rota o recorta según lo que necesites.
 3. Guárdala solo si merece conservarse.
 
-Truco: las imágenes y carpetas recientes quedan en Archivo, Recientes y en el menú de la bandeja para reabrirlas rápido.
+Truco: los elementos y carpetas recientes quedan en Archivo, Recientes, en la pantalla de bienvenida y en el menú de la bandeja para reabrirlos rápido.
 
 Más información: [Visualización](Viewing-es)
 
