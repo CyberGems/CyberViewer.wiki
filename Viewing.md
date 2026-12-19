@@ -100,6 +100,7 @@ The thumbnail sidebar provides:
 - **Compact Sidebar Cards**, available in **Settings > Interface** and the thumbnail context menu, hides the name strips so more files fit. Hovering a card reveals its full name.
 - **Remember the sidebar state per tab**, enabled by default in **Settings > Interface**, keeps each tab's panel open or closed and avoids unnecessary folder scans.
 - **Folder order**, switched on the fly from the select and the direction button at the bottom of the sidebar, orders the folder by name, date modified, date created, size, or file type (extension), in ascending or descending order. The same options live in **Settings > Interface**. The order drives both the sidebar cards and previous/next navigation, and the open file stays selected when you change it.
+- Right-clicking a card highlights it with the active accent colour and opens the card's context menu. **Properties** there opens the Properties panel for that card's file without changing the image currently open.
 - Sliding open and closed transitions. Tabs whose sidebar is collapsed carry a marker with an explanatory tooltip.
 - A Favorites view listing marked images in the panel. Open or close it from the star toggle in the title bar or the Favorites menu; closing it returns to the folder image you were viewing before.
 
@@ -183,7 +184,7 @@ CyberViewer plays MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC, and M4A files without c
 
 ## Media Properties
 
-Open **Properties** for images, local videos, audio, or YouTube items to inspect the source and relevant metadata. Local video previews use a frame from the file, and YouTube previews show the thumbnail when available. Playlist properties include the current position and total count when known. Copy actions are available for the source path or link and a concise summary.
+Open **Properties** for images, local videos, audio, or YouTube items to inspect the source and relevant metadata. You can also open it from a sidebar card's context menu to inspect that card's file without switching the open image. Local video previews use a frame from the file, and YouTube previews show the thumbnail when available. Playlist properties include the current position and total count when known. Copy actions are available for the source path or link and a concise summary.
 
 ---
 

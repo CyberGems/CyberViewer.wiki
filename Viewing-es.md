@@ -100,6 +100,7 @@ La barra lateral de miniaturas ofrece:
 - **Tarjetas compactas en la barra lateral**, disponible en **Configuración > Interfaz** y en el menú contextual de una miniatura, oculta las franjas de nombre para que quepan más archivos. Al pasar el cursor sobre una tarjeta aparece su nombre completo.
 - **Mantener el estado del panel por pestaña**, activado por defecto en **Configuración > Interfaz**, conserva el panel abierto o cerrado en cada pestaña y evita escaneos innecesarios.
 - **Orden de la carpeta**, que se cambia al vuelo desde el selector y el botón de dirección al pie de la barra lateral, ordena la carpeta por nombre, fecha de modificación, fecha de creación, tamaño o tipo de archivo (extensión), en orden ascendente o descendente. Las mismas opciones están en **Configuración > Interfaz**. El orden rige tanto las tarjetas de la barra lateral como la navegación anterior/siguiente, y el archivo abierto sigue seleccionado al cambiarlo.
+- El clic derecho sobre una tarjeta la resalta con el color de acento activo y abre el menú contextual de la tarjeta. **Propiedades** abre el panel de Propiedades para el archivo de esa tarjeta sin cambiar la imagen abierta.
 - Transiciones deslizantes al abrir y cerrar. Las pestañas con la barra lateral cerrada llevan un marcador con un tooltip explicativo.
 - Una vista de Favoritos que muestra las imágenes marcadas en el panel. Ábrela o ciérrala desde el interruptor de estrella de la barra de título o el menú Favoritos; al cerrarla vuelves a la imagen de la carpeta que estabas viendo antes.
 
@@ -183,7 +184,7 @@ CyberViewer reproduce archivos MP3, WAV, FLAC, Ogg Vorbis, Opus, AAC y M4A sin c
 
 ## Propiedades multimedia
 
-Abre **Propiedades** para imágenes, videos locales, audio o elementos de YouTube y consulta el origen y los metadatos relevantes. Las vistas previas de video local usan un fotograma del archivo y las de YouTube muestran la miniatura cuando está disponible. Las propiedades de una playlist incluyen la posición actual y el total cuando se conocen. Hay acciones para copiar la ruta o el enlace de origen y un resumen conciso.
+Abre **Propiedades** para imágenes, videos locales, audio o elementos de YouTube y consulta el origen y los metadatos relevantes. También puedes abrirlo desde el menú contextual de una tarjeta de la barra lateral para consultar el archivo de esa tarjeta sin cambiar la imagen abierta. Las vistas previas de video local usan un fotograma del archivo y las de YouTube muestran la miniatura cuando está disponible. Las propiedades de una playlist incluyen la posición actual y el total cuando se conocen. Hay acciones para copiar la ruta o el enlace de origen y un resumen conciso.
 
 ---
 
