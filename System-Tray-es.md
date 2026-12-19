@@ -14,7 +14,7 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 | **Fila de estado** | Indica si CyberViewer está en pantalla o guardado en la bandeja. |
 | **Mostrar / Ocultar** | Alterna la ventana principal del visor. Junto al elemento se muestra el atajo. |
 | **Abrir archivo...** | Elige imágenes, vídeos o audio con el diálogo de apertura. |
-| **Archivos recientes** | Los cuatro archivos más recientes, con miniatura y la ruta completa en una información emergente. |
+| **Archivos recientes** | Los tres archivos más recientes, con miniatura y la ruta completa en una información emergente. |
 | **Ver todos (n)** | Abre un panel con hasta diez archivos recientes. |
 | **Limpiar lista reciente** | Vacía la lista de recientes desde el menú. |
 | **Configuración** | Abre la configuración de CyberViewer. |

@@ -14,7 +14,7 @@ CyberViewer can stay in the notification area so images open faster. Right-click
 | **Status row** | Shows whether CyberViewer is on screen or hidden in the tray. |
 | **Show / Hide** | Toggles the main viewer window. The hotkey is shown next to it. |
 | **Open file...** | Picks images, videos or audio with the open dialog. |
-| **Recent Files** | The four latest files, with thumbnails and the full path in a tooltip. |
+| **Recent Files** | The three latest files, with thumbnails and the full path in a tooltip. |
 | **View all (n)** | Opens a flyout with up to ten recent files. |
 | **Clear recent list** | Empties the recent list from the menu. |
 | **Settings** | Opens CyberViewer settings. |
