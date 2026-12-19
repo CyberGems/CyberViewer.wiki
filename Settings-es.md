@@ -98,6 +98,8 @@ Ajusta el oscurecimiento detrás de los diálogos entre el 40 % y el 95 %; el va
 |---|---|
 | **Panel Lateral** | Muestra el panel de miniaturas al iniciar la app. Desactivado por defecto. |
 | **Mantener el estado del panel por pestaña** | Activado por defecto. Cada pestaña recuerda si el panel está abierto o cerrado, evitando escaneos innecesarios. |
+| **Orden de archivos en la carpeta** | Ordena los archivos de una carpeta por nombre, fecha de modificación, fecha de creación, tamaño o tipo. El selector al pie de la barra lateral lo cambia al vuelo. |
+| **Orden descendente** | Invierte el orden de la carpeta: de Z a A, del más reciente al más antiguo o del archivo más grande al primero. |
 | **Tarjetas compactas en la barra lateral** | Oculta la franja del nombre para que quepan más archivos; al pasar el cursor aparece el nombre completo. |
 | **Barra de Estado** | Muestra dimensiones de la imagen, tamaño de archivo, zoom y estado del escaneo de miniaturas. Activada por defecto. |
 | **Iconos de tipo en las pestañas** | Identifica imágenes, videos, audio y YouTube en la barra de pestañas y en el selector. Activado por defecto. |

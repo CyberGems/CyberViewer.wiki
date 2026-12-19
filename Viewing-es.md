@@ -99,6 +99,7 @@ La barra lateral de miniaturas ofrece:
 - El nombre del archivo bajo cada vista previa. El tooltip de la tarjeta muestra la ruta completa; si el nombre no cabe, se desplaza al pasar el cursor y la preferencia de movimiento reducido desactiva ese desplazamiento.
 - **Tarjetas compactas en la barra lateral**, disponible en **Configuración > Interfaz** y en el menú contextual de una miniatura, oculta las franjas de nombre para que quepan más archivos. Al pasar el cursor sobre una tarjeta aparece su nombre completo.
 - **Mantener el estado del panel por pestaña**, activado por defecto en **Configuración > Interfaz**, conserva el panel abierto o cerrado en cada pestaña y evita escaneos innecesarios.
+- **Orden de la carpeta**, que se cambia al vuelo desde el selector y el botón de dirección al pie de la barra lateral, ordena la carpeta por nombre, fecha de modificación, fecha de creación, tamaño o tipo de archivo (extensión), en orden ascendente o descendente. Las mismas opciones están en **Configuración > Interfaz**. El orden rige tanto las tarjetas de la barra lateral como la navegación anterior/siguiente, y el archivo abierto sigue seleccionado al cambiarlo.
 - Transiciones deslizantes al abrir y cerrar. Las pestañas con la barra lateral cerrada llevan un marcador con un tooltip explicativo.
 - Una vista de Favoritos que muestra las imágenes marcadas en el panel. Ábrela o ciérrala desde el interruptor de estrella de la barra de título o el menú Favoritos; al cerrarla vuelves a la imagen de la carpeta que estabas viendo antes.
 
@@ -111,7 +112,7 @@ La barra lateral de miniaturas ofrece:
 | **Controles Ir al Principio / Ir al Final** | Saltar a la primera o a la última imagen. |
 | **Espacio** | Ir a la imagen siguiente, o reproducir y pausar una presentación. |
 
-Las imágenes se ordenan de forma natural, así que nombres como `image2` e `image10` aparecen en el orden esperado.
+Por defecto, las imágenes se ordenan de forma natural, así que nombres como `image2` e `image10` aparecen en el orden esperado. Elegir otro orden de carpeta reordena la barra lateral y la secuencia anterior/siguiente sin volver a abrir el archivo actual.
 
 ### Caché de miniaturas
 

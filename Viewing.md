@@ -99,6 +99,7 @@ The thumbnail sidebar provides:
 - A file name under every preview. The card tooltip shows the full path; a name that does not fit scrolls while hovered, and reduced-motion preferences disable that scrolling.
 - **Compact Sidebar Cards**, available in **Settings > Interface** and the thumbnail context menu, hides the name strips so more files fit. Hovering a card reveals its full name.
 - **Remember the sidebar state per tab**, enabled by default in **Settings > Interface**, keeps each tab's panel open or closed and avoids unnecessary folder scans.
+- **Folder order**, switched on the fly from the select and the direction button at the bottom of the sidebar, orders the folder by name, date modified, date created, size, or file type (extension), in ascending or descending order. The same options live in **Settings > Interface**. The order drives both the sidebar cards and previous/next navigation, and the open file stays selected when you change it.
 - Sliding open and closed transitions. Tabs whose sidebar is collapsed carry a marker with an explanatory tooltip.
 - A Favorites view listing marked images in the panel. Open or close it from the star toggle in the title bar or the Favorites menu; closing it returns to the folder image you were viewing before.
 
@@ -111,7 +112,7 @@ The thumbnail sidebar provides:
 | **Start / End controls** | Jump to the first or last image. |
 | **Space** | Move to the next image, or play and pause a slideshow. |
 
-Images are sorted naturally, so names such as `image2` and `image10` appear in the expected order.
+By default, images are sorted naturally, so names such as `image2` and `image10` appear in the expected order. Choosing another folder order reorders the sidebar and the previous/next sequence without reopening the current file.
 
 ### Thumbnail Cache
 
