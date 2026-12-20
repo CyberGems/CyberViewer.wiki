@@ -14,6 +14,8 @@ Press `?` or choose the keyboard button in the title bar to open the shortcut gu
 
 Its search field filters the visible sheet as you type, ignores case and accents, and matches shortcut keys, labels and section headings. The clear button or `Escape` clears the query first; a second `Escape` closes the guide.
 
+![Shortcut guide with a search query filtered to the Ctrl shortcuts](images/wiki-shortcuts-guide-en.png)
+
 ## Global Window Shortcut
 
 The global shortcut works even when another application has focus:

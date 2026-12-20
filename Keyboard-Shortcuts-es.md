@@ -14,6 +14,8 @@ Pulsa `?` o elige el botón de teclado de la barra de título para abrir la guí
 
 Su campo de búsqueda filtra la hoja visible mientras escribes, ignora mayúsculas y acentos, y coincide con teclas, etiquetas y títulos de sección. El botón de borrar o `Escape` limpia primero la consulta; un segundo `Escape` cierra la guía.
 
+![Guía de atajos con una búsqueda filtrada a los atajos con Ctrl](images/wiki-shortcuts-guide-es.png)
+
 ## Atajo global de ventana
 
 El atajo global funciona incluso cuando otra aplicación tiene el foco:
