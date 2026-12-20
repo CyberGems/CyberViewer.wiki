@@ -168,6 +168,19 @@ See [Slideshow](Slideshow) for intervals, loop behavior, and presentation contro
 
 ---
 
+## Context Menus
+
+| Shortcut | Action |
+|---|---|
+| `Shift+F10` / `Menu` | Open the context menu for the focused surface: a tab, a text field, the viewer, or the active sidebar card. |
+| `Up Arrow` / `Down Arrow` | Move through the menu. The header action strip comes first. |
+| `Home` / `End` | Jump to the first or last entry. |
+| `Enter` / `Space` | Run the focused entry. |
+| Letter badge | Run the matching header action (`C`, `P`, `F`, `E`...). The badge follows the translated label, so it changes with the language. |
+| `Escape` / `Tab` | Close the menu and return focus. |
+
+---
+
 ## Context-Sensitive Escape
 
 `Escape` closes or cancels the highest-priority active surface:

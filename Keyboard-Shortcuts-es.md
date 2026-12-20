@@ -168,6 +168,19 @@ Consulta [Presentación](Slideshow-es) para los intervalos, el comportamiento de
 
 ---
 
+## Menús contextuales
+
+| Atajo | Acción |
+|---|---|
+| `Shift+F10` / `Menú` | Abre el menú contextual de la superficie enfocada: una pestaña, un campo de texto, el visor o la tarjeta activa de la barra lateral. |
+| `Flecha arriba` / `Flecha abajo` | Recorre el menú. La franja de acciones del encabezado va primero. |
+| `Inicio` / `Fin` | Salta a la primera o última entrada. |
+| `Intro` / `Espacio` | Ejecuta la entrada enfocada. |
+| Insignia de letra | Ejecuta la acción correspondiente del encabezado (`C`, `P`, `F`, `E`...). La insignia sigue la etiqueta traducida, así que cambia con el idioma. |
+| `Escape` / `Tab` | Cierra el menú y devuelve el foco. |
+
+---
+
 ## Escape según el contexto
 
 `Escape` cierra o cancela la superficie activa de mayor prioridad:

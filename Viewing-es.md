@@ -29,7 +29,7 @@ Sin archivos abiertos, o en una pestaña abierta con **+** o `Ctrl+T`, el visor 
 - El gran **icono de soltar** abre el diálogo de archivos, y al pasar el cursor por él o enfocarlo se despliega un flyout con los formatos compatibles agrupados en insignias de imagen, video y audio.
 - **Pegar imagen** (`Ctrl+V`) carga una imagen desde el portapapeles. Cuando el portapapeles contiene un enlace de YouTube y ninguna imagen, el botón pasa a llamarse **Pegar enlace de YouTube** y abre el enlace en el visor de YouTube.
 - **Enlace de YouTube** (`Ctrl+L`) abre el diálogo de enlaces de YouTube, así puedes ver un video o una playlist sin abrir ningún archivo. El botón dedicado se oculta mientras el botón de pegar está en modo enlace, porque ambos hacen lo mismo.
-- Cuando hay elementos recientes, junto a la tarjeta de bienvenida aparece un panel colapsable de **Recientes** con imágenes y medios locales, además de videos y playlists de YouTube reproducidos correctamente. Cada fila muestra una miniatura cuando está disponible, y las playlists usan el título real resuelto desde YouTube. Selecciona una entrada para reabrirla o contrae el panel para volver a centrar la tarjeta.
+- Cuando hay elementos recientes, junto a la tarjeta de bienvenida aparece un panel colapsable de **Recientes** con imágenes y medios locales, además de videos y playlists de YouTube reproducidos correctamente. Cada fila muestra una miniatura cuando está disponible, y las playlists usan el título real resuelto desde YouTube. Selecciona una entrada para reabrirla o contrae el panel para volver a centrar la tarjeta. El panel alterna entre **Archivos** y **Cerradas**: la segunda lista muestra las pestañas cerradas hace poco y reabre la seleccionada, y cada lista tiene su propia acción de limpieza con confirmación inline. El panel completo se puede ocultar desde Configuración.
 - Las vistas previas recientes tienen su propia carpeta de caché: se depura cuando las entradas salen de la lista, se limpia al iniciar y se incluye al borrar la caché de miniaturas.
 - La barra lateral permanece cerrada y su botón permanece oculto en esta pantalla porque aún no hay archivos que listar.
 
@@ -357,7 +357,7 @@ CyberViewer conserva hasta 10 elementos recientes (imágenes y medios locales, a
 
 - Accede desde Archivo > Recientes o Archivo > Carpetas recientes.
 - La bandeja del sistema puede mostrar la misma lista de imágenes recientes.
-- La pantalla de bienvenida puede mostrar la lista de recientes en su panel lateral colapsable, con un icono o miniatura para cada entrada y el título real de las playlists de YouTube.
+- La pantalla de bienvenida puede mostrar la lista de recientes en su panel lateral colapsable, con un icono o miniatura para cada entrada y el título real de las playlists de YouTube. El mismo panel tiene una lista **Cerradas** con las pestañas cerradas hace poco, ambas listas se limpian por separado y el panel se puede ocultar desde Configuración.
 - Las vistas previas recientes tienen su propia carpeta de caché, depurada cuando las entradas salen de la lista y borrada con la caché de miniaturas.
 - Borra el historial reciente, el de carpetas o el de la bandeja desde el menú correspondiente o desde Configuración.
 - Los archivos y carpetas que ya no existen se eliminan cuando CyberViewer detecta que no están disponibles.

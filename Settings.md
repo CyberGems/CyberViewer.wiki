@@ -101,6 +101,7 @@ Adjust the dimming behind dialogs from 40% to 95%; 84% is the default. Settings,
 | **Folder sort order** | Order the files of a folder by name, date modified, date created, size, or type. The select at the bottom of the sidebar switches it on the fly. |
 | **Descending order** | Reverse the folder order: Z to A, newest first, or largest file first. |
 | **Compact Sidebar Cards** | Hide name strips so more files fit; hovering reveals the full name. |
+| **Recent Panel on Home** | Show the collapsible recent files and closed tabs list beside the welcome card. On by default. |
 | **Status Bar** | Show image dimensions, file size, zoom, and thumbnail scan status. On by default. |
 | **Type icons in tabs** | Identify images, videos, audio, and YouTube in the tab strip and tab switcher. Enabled by default. |
 | **Open new tabs next to the current tab** | Place a new tab beside the active one. Enabled by default. |

@@ -29,7 +29,7 @@ With no files open, or in a tab opened with **+** or `Ctrl+T`, the viewer shows 
 - The large **drop icon** opens the file dialog, and hovering or focusing it reveals a flyout with the supported formats grouped into image, video, and audio badges.
 - **Paste image** (`Ctrl+V`) loads an image from the clipboard. When the clipboard holds a YouTube link and no image, the button relabels to **Paste YouTube link** and opens the link in the YouTube viewer.
 - **YouTube link** (`Ctrl+L`) opens the YouTube link dialog, so a video or playlist can be watched without opening any file. The dedicated button hides while the paste button is in link mode, since both do the same job.
-- When recent items exist, a collapsible **Recent** panel appears beside the welcome card, listing local images and media plus YouTube videos and playlists after successful playback. Each row shows a thumbnail when available, and playlist entries use the playlist title resolved from YouTube. Select an entry to reopen it, or collapse the panel to recenter the card.
+- When recent items exist, a collapsible **Recent** panel appears beside the welcome card, listing local images and media plus YouTube videos and playlists after successful playback. Each row shows a thumbnail when available, and playlist entries use the playlist title resolved from YouTube. Select an entry to reopen it, or collapse the panel to recenter the card. The panel switches between **Files** and **Closed**: the second list shows recently closed tabs and reopens the selected one, and each list has its own clear action with an inline confirmation. The whole panel can be hidden from Settings.
 - Recent previews have their own cache folder: it is pruned as entries leave the list, cleaned on startup, and included when clearing the thumbnail cache.
 - The sidebar stays closed and its toggle stays hidden on this screen because there are no files to list yet.
 
@@ -357,7 +357,7 @@ CyberViewer keeps up to 10 recent items (local images and media, plus YouTube vi
 
 - Access them from File > Recent or File > Recent folders.
 - The system tray can show the same recent image list.
-- The welcome screen can show the recent list in its collapsible side panel, with an icon or thumbnail for each entry and the real title for YouTube playlists.
+- The welcome screen can show the recent list in its collapsible side panel, with an icon or thumbnail for each entry and the real title for YouTube playlists. The same panel has a **Closed** list for recently closed tabs, both lists clear independently, and the panel can be hidden from Settings.
 - Recent previews have their own cache folder, pruned as entries leave the list and cleared with the thumbnail cache.
 - Clear recent history, folder history, or tray recents from the relevant menu or Settings.
 - Missing files and folders are removed when CyberViewer detects that they are no longer available.
