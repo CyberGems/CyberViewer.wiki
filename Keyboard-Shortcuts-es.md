@@ -8,6 +8,12 @@ Esta página recoge los atajos de teclado disponibles en CyberViewer. Los atajos
 
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, salvo las que los usuarios de Windows ya conocen: las de pestañas, **Ctrl+Mayús+Tab** para retroceder y **Ctrl+Mayús+T** para reabrir una pestaña cerrada, y **Ctrl+Mayús+I** para las herramientas de desarrollo.
 
+## Guía de atajos
+
+Pulsa `?` o elige el botón de teclado de la barra de título para abrir la guía de atajos. La guía muestra los atajos que corresponden al tipo de contenido actual: imágenes, video o audio.
+
+Su campo de búsqueda filtra la hoja visible mientras escribes, ignora mayúsculas y acentos, y coincide con teclas, etiquetas y títulos de sección. El botón de borrar o `Escape` limpia primero la consulta; un segundo `Escape` cierra la guía.
+
 ## Atajo global de ventana
 
 El atajo global funciona incluso cuando otra aplicación tiene el foco:
@@ -166,7 +172,7 @@ Consulta [Presentación](Slideshow-es) para los intervalos, el comportamiento de
 
 `Escape` cierra o cancela la superficie activa de mayor prioridad:
 
-1. Cierra la guía de atajos o el menú principal.
+1. Borra una búsqueda no vacía de la guía de atajos, o cierra la guía o el menú principal.
 2. Cancela el modo recorte.
 3. Descarta una rotación pendiente.
 4. Detiene una presentación activa.

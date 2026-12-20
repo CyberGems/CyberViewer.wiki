@@ -8,6 +8,12 @@ This page lists the keyboard shortcuts available in CyberViewer. Shortcuts that 
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for hotkeys that work from any app, apart from the ones Windows users already know: the tab combinations, **Ctrl+Shift+Tab** to step back and **Ctrl+Shift+T** to reopen a closed tab, and **Ctrl+Shift+I** for the developer tools.
 
+## Shortcut guide
+
+Press `?` or choose the keyboard button in the title bar to open the shortcut guide. The guide shows the shortcuts that match the current media type: images, video or audio.
+
+Its search field filters the visible sheet as you type, ignores case and accents, and matches shortcut keys, labels and section headings. The clear button or `Escape` clears the query first; a second `Escape` closes the guide.
+
 ## Global Window Shortcut
 
 The global shortcut works even when another application has focus:
@@ -166,7 +172,7 @@ See [Slideshow](Slideshow) for intervals, loop behavior, and presentation contro
 
 `Escape` closes or cancels the highest-priority active surface:
 
-1. Close the shortcut guide or main menu.
+1. Clear a non-empty shortcut guide search, or close the guide or main menu.
 2. Cancel crop mode.
 3. Discard a pending rotation.
 4. Stop an active slideshow.
