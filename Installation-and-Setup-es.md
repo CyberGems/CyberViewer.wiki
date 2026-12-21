@@ -60,6 +60,18 @@ Ejecuta un archivo descargado solo después de comprobar que procede de la pági
 
 ---
 
+## Primer arranque
+
+En el primer inicio con un perfil nuevo, CyberViewer abre una guía de bienvenida de tres pasos:
+
+1. **Bienvenida**: elige el idioma de la interfaz, el tema de apariencia y el color de acento
+2. **Sistema**: elige si al cerrar CyberViewer permanece en la bandeja del sistema, activa la opción del menú contextual del Explorador de Windows, restaura la sesión anterior al iniciar y abre Aplicaciones predeterminadas de Windows si quieres usar CyberViewer como visor multimedia predeterminado
+3. **Listo**: consejos rápidos para abrir un archivo, recorrer una carpeta, usar pantalla completa y mostrar u ocultar la ventana
+
+Usa **Omitir** o el botón de cerrar para terminar antes; los perfiles existentes omiten la guía automáticamente. Para volver a abrirla, usa **Configuración → General → Guía de bienvenida → Abrir guía**.
+
+---
+
 ## Compilar desde el código fuente
 
 ### Prerrequisitos

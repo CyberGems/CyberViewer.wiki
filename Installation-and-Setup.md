@@ -59,6 +59,18 @@ Only run a downloaded file after verifying that it came from the official [GitHu
 
 ---
 
+## First run
+
+On the first launch with a new profile, CyberViewer opens a three-step welcome guide:
+
+1. **Welcome**: choose the interface language, the appearance theme and the accent color
+2. **System**: choose whether closing keeps CyberViewer in the system tray, enable the Windows Explorer context menu option, restore the previous session at startup, and open Windows Default Apps if you want CyberViewer as your default media viewer
+3. **Ready**: quick tips for opening a file, browsing a folder, fullscreen and showing or hiding the window
+
+Use **Skip** or the close button to finish early; existing profiles skip the guide automatically. To reopen it, use **Settings → General → Welcome guide → Open guide**.
+
+---
+
 ## Building from Source
 
 ### Prerequisites
