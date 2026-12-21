@@ -51,18 +51,19 @@ El campo de búsqueda está fijo en la parte superior de la barra lateral de con
 
 ### Color de acento
 
-Elige el acento usado en toda la interfaz:
+Elige el acento usado en toda la interfaz. Cada círculo muestra su nombre en un tooltip, y las selecciones antiguas Naranja, Menta y los tonos previos de Fucsia y Rojo pasan a los actuales:
 
 | Color | Hex |
 |---|---|
 | **Cian** | `#00d4ff` |
-| **Rosa** | `#ff2d78` |
-| **Verde** | `#a8ff3e` |
-| **Naranja** | `#ffae00` |
-| **Violeta** | `#b967ff` |
 | **Azul** | `#4d8dff` |
-| **Rojo** | `#ff5c6c` |
-| **Menta** | `#45e0c0` |
+| **Violeta** | `#b967ff` |
+| **Fucsia** | `#e467a6` |
+| **Rosa** | `#ffadbb` |
+| **Rojo** | `#ff5757` |
+| **Coral** | `#d67c5c` |
+| **Ámbar** | `#ffae00` |
+| **Verde** | `#a8ff3e` |
 | **Plata** | `#c9c9c9` |
 
 ![Ajustes de apariencia con el tema Gris y el acento Plata](images/wiki-appearance-gray-silver-es.png)

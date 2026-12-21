@@ -51,18 +51,19 @@ The search field sits at the top of the settings sidebar and filters every tab a
 
 ### Accent Color
 
-Choose the accent used throughout the interface:
+Choose the accent used throughout the interface. Each swatch shows its name in a tooltip, and older Orange, Mint and previous Pink and Red selections resolve to the current choices:
 
 | Color | Hex |
 |---|---|
 | **Cyan** | `#00d4ff` |
-| **Pink** | `#ff2d78` |
-| **Green** | `#a8ff3e` |
-| **Orange** | `#ffae00` |
-| **Violet** | `#b967ff` |
 | **Blue** | `#4d8dff` |
-| **Red** | `#ff5c6c` |
-| **Mint** | `#45e0c0` |
+| **Violet** | `#b967ff` |
+| **Pink** | `#e467a6` |
+| **Rose** | `#ffadbb` |
+| **Red** | `#ff5757` |
+| **Coral** | `#d67c5c` |
+| **Amber** | `#ffae00` |
+| **Green** | `#a8ff3e` |
 | **Silver** | `#c9c9c9` |
 
 ![Appearance settings with the Gray theme and the Silver accent](images/wiki-appearance-gray-silver-en.png)
