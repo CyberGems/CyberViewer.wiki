@@ -22,9 +22,9 @@ CyberViewer abre las imágenes compatibles con rapidez y mantiene ágil la naveg
 
 Sin archivos abiertos, o en una pestaña abierta con **+** o `Ctrl+T`, el visor muestra la pantalla de bienvenida. La pestaña se etiqueta **Inicio** y reúne los puntos de entrada principales en un solo lugar:
 
-![Pestaña Inicio con los botones Abrir, Pegar imagen y Enlace de YouTube y el panel Recientes con miniaturas de archivos](images/wiki-viewing-home-es.png)
+![Pestaña Inicio con los botones Abrir, Pegar imagen y Enlace de YouTube y el panel Recientes con pestañas Archivos y Cerradas y miniaturas de archivos](images/wiki-viewing-home-es.png)
 
-*Pestaña Inicio con los accesos Abrir, Pegar imagen y Enlace de YouTube y el panel Recientes con miniaturas de archivos.*
+*Pestaña Inicio con los accesos Abrir, Pegar imagen y Enlace de YouTube y el panel Recientes con pestañas Archivos y Cerradas y miniaturas de archivos.*
 
 - El gran **icono de soltar** abre el diálogo de archivos, y al pasar el cursor por él o enfocarlo se despliega un flyout con los formatos compatibles agrupados en insignias de imagen, video y audio.
 - **Pegar imagen** (`Ctrl+V`) carga una imagen desde el portapapeles. Cuando el portapapeles contiene un enlace de YouTube y ninguna imagen, el botón pasa a llamarse **Pegar enlace de YouTube** y abre el enlace en el visor de YouTube.

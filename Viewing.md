@@ -22,9 +22,9 @@ CyberViewer opens supported images quickly and keeps folder navigation responsiv
 
 With no files open, or in a tab opened with **+** or `Ctrl+T`, the viewer shows the welcome screen. The tab is labeled **Home** and gathers the main entry points in one place:
 
-![Home tab with the Open, Paste image and YouTube link buttons and the Recent panel showing file thumbnails](images/wiki-viewing-home-en.png)
+![Home tab with the Open, Paste image and YouTube link buttons and the Recent panel with Files and Closed tabs showing file thumbnails](images/wiki-viewing-home-en.png)
 
-*Home tab with the Open, Paste image and YouTube link actions and the Recent panel showing file thumbnails.*
+*Home tab with the Open, Paste image and YouTube link actions and the Recent panel with Files and Closed tabs showing file thumbnails.*
 
 - The large **drop icon** opens the file dialog, and hovering or focusing it reveals a flyout with the supported formats grouped into image, video, and audio badges.
 - **Paste image** (`Ctrl+V`) loads an image from the clipboard. When the clipboard holds a YouTube link and no image, the button relabels to **Paste YouTube link** and opens the link in the YouTube viewer.
