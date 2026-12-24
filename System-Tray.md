@@ -28,7 +28,7 @@ CyberViewer can stay in the notification area so images open faster. Right-click
 
 | Item | Action |
 |---|---|
-| **Pin icon to taskbar...** | Opens the tray pin guidance with a shortcut to the Windows taskbar-icon settings. |
+| **Pin icon to taskbar...** | Opens the standalone floating tray pin tip above the tray with a shortcut to Windows taskbar-icon settings. |
 | **Keyboard shortcuts** | Restores the CyberViewer window and opens the shortcut guide. |
 | **Documentation (Wiki)** | Opens the CyberViewer wiki. |
 | **Frequently asked questions** | Opens the wiki FAQ. |
@@ -47,7 +47,7 @@ CyberViewer can stay in the notification area so images open faster. Right-click
 - **Close image on tray hide** unloads the current image while keeping its path in Recent images.
 - **Recent images in tray** controls the recent list in the menu and can clear it.
 - The first time you close the window with **Close to tray** disabled, the app asks whether to minimize to the tray or quit, and can remember the answer.
-- The tray icon can be managed through Windows notification area settings if it is hidden in the overflow.
+- The tray icon can be managed through Windows notification area settings if it is hidden in the overflow. A standalone floating tip appears once automatically after onboarding and can be reopened anytime from **Help → Pin icon to taskbar...**.
 
 ---
 

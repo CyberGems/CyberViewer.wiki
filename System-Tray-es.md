@@ -28,7 +28,7 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 
 | Elemento | Acción |
 |---|---|
-| **Fijar icono a la barra de tareas...** | Abre la guía de anclaje con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
+| **Fijar icono a la barra de tareas...** | Abre la ventana flotante independiente de guía sobre la bandeja con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
 | **Atajos de teclado** | Restaura la ventana de CyberViewer y abre la guía de atajos. |
 | **Documentación (Wiki)** | Abre el wiki de CyberViewer. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
@@ -47,7 +47,7 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 - **Cerrar imagen al ocultar en la bandeja** descarga la imagen actual y conserva su ruta en Imágenes recientes.
 - **Imágenes recientes en la bandeja** controla la lista de recientes del menú y permite vaciarla.
 - La primera vez que cierras la ventana con **Cerrar a la bandeja** desactivado, la app pregunta si minimizar a la bandeja o salir, y puede recordar la respuesta.
-- El icono de la bandeja se puede gestionar desde la configuración del área de notificación de Windows si está oculto en la flecha.
+- El icono de la bandeja se puede gestionar desde la configuración del área de notificación de Windows si está oculto en la flecha. Un aviso flotante independiente aparece una sola vez de forma automática al terminar la bienvenida y puede reabrirse en cualquier momento desde **Ayuda → Fijar icono a la barra de tareas...**.
 
 ---
 
