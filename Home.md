@@ -12,6 +12,10 @@
 
 CyberViewer is free and open source under the GNU General Public License v3.0 only (SPDX: GPL-3.0-only). The interface ships six languages: English, Spanish, German, French, Italian and Portuguese (Brazil).
 
+![CyberViewer workspace with thumbnail sidebar, tabbed media view and CyberGems sample artwork](images/main-en.png)
+
+*Tabbed media viewer with the thumbnail sidebar and CyberGems sample artwork.*
+
 ---
 
 ## Features at a Glance

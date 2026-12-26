@@ -12,6 +12,10 @@
 
 CyberViewer es software libre y de código abierto bajo la Licencia Pública General GNU v3.0 solo (identificador SPDX: GPL-3.0-only). La interfaz incluye seis idiomas: inglés, español, alemán, francés, italiano y portugués (Brasil).
 
+![Espacio de trabajo de CyberViewer con barra de miniaturas, vista de medios en pestañas y arte de muestra de CyberGems](images/main-es.png)
+
+*Visor de medios en pestañas con barra de miniaturas y arte de muestra de CyberGems.*
+
 ---
 
 ## Funciones de un vistazo
