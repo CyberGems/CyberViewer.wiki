@@ -26,18 +26,24 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 
 ## Ayuda
 
+El flyout de Ayuda de la bandeja y el flyout de Ayuda del menú de la barra de título comparten el mismo orden del estándar, textos y destinos.
+
 | Elemento | Acción |
 |---|---|
-| **Fijar icono a la barra de tareas...** | Abre la ventana flotante independiente de guía sobre la bandeja con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
 | **Atajos de teclado** | Restaura la ventana de CyberViewer y abre la guía de atajos. |
-| **Documentación (Wiki)** | Abre el wiki de CyberViewer. |
+| **Documentación online** | Abre el wiki de CyberViewer. |
 | **Preguntas frecuentes** | Abre las FAQ del wiki. |
-| **Registro de cambios** | Abre la lista de versiones. |
+| **Registro de cambios** | Abre `CHANGELOG.md` en la rama `main` del repositorio. |
+| **Reportar un problema** | Abre la página de Issues del repositorio para reportar un problema. |
+| **Copiar info de diagnóstico** | Copia al portapapeles el resumen de diagnóstico de app, Electron, Chrome, Node y sistema operativo. |
 | **Dar una estrella en GitHub** | Da una estrella al repositorio cuando es posible o abre GitHub para completar la acción. |
-| **Sitio web** | Abre cybergems.org. |
+| **Sitio web oficial** | Abre cybergems.org. |
 | **Donar** | Abre la sección de donaciones del repositorio. |
+| **Mantener visible en la bandeja...** | Abre la ventana flotante independiente de guía sobre la bandeja con un acceso directo a la configuración de iconos de la barra de tareas de Windows. |
+| **Buscar actualizaciones...** | Busca una versión nueva a petición. |
 | **Acerca de CyberViewer...** | Abre el diálogo Acerca de. |
-| **Buscar actualizaciones** | Busca una versión nueva a petición. |
+
+La fila de guía de la bandeja (y sus separadores) se oculta del flyout de Ayuda de la app cuando las acciones de bandeja no aplican.
 
 ---
 
@@ -47,7 +53,7 @@ CyberViewer puede permanecer en el área de notificación para que las imágenes
 - **Cerrar imagen al ocultar en la bandeja** descarga la imagen actual y conserva su ruta en Imágenes recientes.
 - **Imágenes recientes en la bandeja** controla la lista de recientes del menú y permite vaciarla.
 - La primera vez que cierras la ventana con **Cerrar a la bandeja** desactivado, la app pregunta si minimizar a la bandeja o salir, y puede recordar la respuesta.
-- El icono de la bandeja se puede gestionar desde la configuración del área de notificación de Windows si está oculto en la flecha. Un aviso flotante independiente aparece una sola vez de forma automática al terminar la bienvenida y puede reabrirse en cualquier momento desde **Ayuda → Fijar icono a la barra de tareas...**.
+- El icono de la bandeja se puede gestionar desde la configuración del área de notificación de Windows si está oculto en la flecha. Un aviso flotante independiente aparece una sola vez de forma automática al terminar la bienvenida y puede reabrirse en cualquier momento desde **Ayuda → Mantener visible en la bandeja...**.
 
 ---
 
